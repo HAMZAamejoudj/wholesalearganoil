@@ -294,7 +294,7 @@ export default function ContactClient({
                     <div>
                       <strong>{copy.info.emailLabel}</strong>
                       <p>
-                        <a href="mailto:orders@moroccanorganica.com">orders@moroccanorganica.com</a>
+                        <a href="mailto:order@wholesalearganoil.com">order@wholesalearganoil.com</a>
                       </p>
                     </div>
                   </div>
@@ -407,7 +407,7 @@ export default function ContactClient({
               </li>
               <li>
                 <i className="fas fa-envelope"></i>
-                <a href="mailto:orders@moroccanorganica.com">orders@moroccanorganica.com</a>
+                <a href="mailto:order@wholesalearganoil.com">order@wholesalearganoil.com</a>
               </li>
             </ul>
           </div>

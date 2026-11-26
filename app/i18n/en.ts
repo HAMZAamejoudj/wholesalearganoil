@@ -207,7 +207,7 @@ export const en = {
     panelTitle: "Export desk",
     responseTime: "Response within 24 hours on business days.",
     whatsappCta: "Message on WhatsApp",
-    emailLabel: "orders@moroccanorganica.com",
+    emailLabel: "order@wholesalearganoil.com",
     whatsappLabel: "0641517831",
   },
 

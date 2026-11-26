@@ -240,7 +240,7 @@ export default function BlogPostClient({
               <li><i className="fas fa-phone-alt"></i> 0641517831</li>
               <li>
                 <i className="fas fa-envelope"></i>
-                <a href="mailto:orders@moroccanorganica.com">orders@moroccanorganica.com</a>
+                <a href="mailto:order@wholesalearganoil.com">order@wholesalearganoil.com</a>
               </li>
             </ul>
           </div>

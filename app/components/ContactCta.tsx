@@ -47,10 +47,10 @@ export default function ContactCta({
                 <i className="fab fa-whatsapp"></i> 0641517831
               </a>
               <a
-                href="mailto:orders@moroccanorganica.com"
+                href="mailto:order@wholesalearganoil.com"
                 className="contact-cta__link"
               >
-                <i className="fas fa-envelope"></i> orders@moroccanorganica.com
+                <i className="fas fa-envelope"></i> order@wholesalearganoil.com
               </a>
             </div>
             <a

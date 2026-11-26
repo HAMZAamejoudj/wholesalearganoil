@@ -4,7 +4,7 @@ export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 export const PHONE_E164 = "+212641517831";
 export const PHONE_DISPLAY = "0641517831";
-export const EMAIL = "orders@moroccanorganica.com";
+export const EMAIL = "order@wholesalearganoil.com";
 export const LOGO_URL = `${SITE_URL}/assets/img/logo.png`;
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/assets/img/cosmetic-argan-bottles.jpg`;
 

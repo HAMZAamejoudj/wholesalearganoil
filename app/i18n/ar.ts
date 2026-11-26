@@ -207,7 +207,7 @@ export const ar: Dictionary = {
     panelTitle: "مكتب التصدير",
     responseTime: "الرد خلال 24 ساعة في أيام العمل الرسمية.",
     whatsappCta: "مراسلة عبر واتساب",
-    emailLabel: "orders@moroccanorganica.com",
+    emailLabel: "order@wholesalearganoil.com",
     whatsappLabel: "0641517831",
   },
 

@@ -837,6 +837,8 @@ export const en = {
       lede: "Fill out the specifications below and our commercial export division will prepare a tailored offer within 24 hours.",
       successTitle: "Quote request submitted successfully!",
       successBody: "Thank you for reaching out. An export advisor has been assigned to your request and will contact you shortly.",
+      errorTitle: "Could not send your request",
+      errorBody: "Please try again in a moment, or contact us directly via WhatsApp or order@wholesalearganoil.com.",
       nameLabel: "Full Name *",
       namePlaceholder: "e.g. Sarah Jenkins",
       emailLabel: "Business Email *",

@@ -837,6 +837,8 @@ export const fr: Dictionary = {
       lede: "Renseignez vos besoins techniques ci-dessous. Notre équipe commerciale export vous adressera une proposition sur-mesure sous 24 heures.",
       successTitle: "Demande de devis transmise avec succès !",
       successBody: "Merci pour votre intérêt. Un conseiller export a été assigné à votre demande et prendra contact avec vous très rapidement.",
+      errorTitle: "Échec de l'envoi de votre demande",
+      errorBody: "Veuillez réessayer dans quelques instants, ou contactez-nous directement sur WhatsApp ou à order@wholesalearganoil.com.",
       nameLabel: "Nom Complet *",
       namePlaceholder: "ex. Sophie Laurent",
       emailLabel: "Email Professionnel *",

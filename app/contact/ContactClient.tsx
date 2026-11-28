@@ -7,6 +7,10 @@ import "./contact.css";
 import { HTML_LANG, isRtl, type Locale } from "../i18n/config";
 import { en, type Dictionary } from "../i18n/en";
 
+const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
+const WEB3FORMS_ACCESS_KEY =
+  process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || "cce71d6b-9979-4415-a583-526ef615b75e";
+
 interface ContactClientProps {
   locale?: Locale;
   dict?: Dictionary;
@@ -37,6 +41,8 @@ export default function ContactClient({
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [botcheck, setBotcheck] = useState(false);
 
   useEffect(() => {
     const html = document.documentElement;
@@ -76,23 +82,65 @@ export default function ContactClient({
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setIsSubmitted(false);
+    setErrorMessage(null);
 
-    setTimeout(() => {
+    if (!WEB3FORMS_ACCESS_KEY || WEB3FORMS_ACCESS_KEY === "YOUR_WEB3FORMS_ACCESS_KEY_HERE") {
+      console.error("Missing NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY in .env.local");
+      setErrorMessage(copy.form.errorBody);
       setIsSubmitting(false);
-      setIsSubmitted(true);
-      setFormData({
-        name: "",
-        email: "",
-        company: "",
-        country: "",
-        interest: "Bulk Raw Oil",
-        quantity: "5L - 25L",
-        message: "",
+      return;
+    }
+
+    try {
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `New Wholesale Inquiry: ${formData.interest} (${formData.quantity}) — ${formData.company}`,
+          from_name: "Wholesale Argan Oil Website",
+          replyto: formData.email,
+          name: formData.name,
+          email: formData.email,
+          company: formData.company,
+          country: formData.country,
+          interest: formData.interest,
+          quantity: formData.quantity,
+          language: locale.toUpperCase(),
+          message: formData.message,
+          botcheck,
+        }),
       });
-    }, 1200);
+
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        setIsSubmitted(true);
+        setFormData({
+          name: "",
+          email: "",
+          company: "",
+          country: "",
+          interest: "Bulk Raw Oil",
+          quantity: "5L - 25L",
+          message: "",
+        });
+        setBotcheck(false);
+      } else {
+        setErrorMessage(copy.form.errorBody);
+      }
+    } catch {
+      setErrorMessage(copy.form.errorBody);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -125,7 +173,7 @@ export default function ContactClient({
                 <p>{copy.form.lede}</p>
 
                 {isSubmitted && (
-                  <div className="contact-form__success-msg">
+                  <div className="contact-form__success-msg" role="status">
                     <i className="fas fa-check-circle"></i>
                     <div>
                       <strong>{copy.form.successTitle}</strong>
@@ -136,7 +184,30 @@ export default function ContactClient({
                   </div>
                 )}
 
+                {errorMessage && (
+                  <div className="contact-form__error-msg" role="alert">
+                    <i className="fas fa-exclamation-circle"></i>
+                    <div>
+                      <strong>{copy.form.errorTitle}</strong>
+                      <p style={{ margin: "0.25rem 0 0 0", fontSize: "0.9rem", color: "#9b1c1c" }}>
+                        {errorMessage}
+                      </p>
+                    </div>
+                  </div>
+                )}
+
                 <form onSubmit={handleSubmit}>
+                  {/* Honeypot anti-spam field for Web3Forms */}
+                  <input
+                    type="checkbox"
+                    name="botcheck"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    checked={botcheck}
+                    onChange={(e) => setBotcheck(e.target.checked)}
+                    style={{ display: "none" }}
+                    aria-hidden="true"
+                  />
                   <div className="contact-form__row">
                     <div className="contact-form__group">
                       <label htmlFor="name">{copy.form.nameLabel}</label>

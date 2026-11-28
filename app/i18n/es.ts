@@ -837,6 +837,8 @@ export const es: Dictionary = {
       lede: "Complete el formulario con sus especificaciones y nuestro departamento comercial de exportación le responderá con una propuesta a medida en 24 horas.",
       successTitle: "¡Solicitud de presupuesto enviada correctamente!",
       successBody: "Gracias por contactarnos. Un especialista de exportación ha sido asignado a su solicitud y se pondrá en contacto muy pronto.",
+      errorTitle: "No se pudo enviar su solicitud",
+      errorBody: "Por favor, inténtelo de nuevo en unos momentos o contáctenos directamente por WhatsApp o en order@wholesalearganoil.com.",
       nameLabel: "Nombre Completo *",
       namePlaceholder: "ej. Carlos Morales",
       emailLabel: "Correo Electrónico de Empresa *",

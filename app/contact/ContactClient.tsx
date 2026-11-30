@@ -16,6 +16,15 @@ interface ContactClientProps {
   dict?: Dictionary;
 }
 
+const MAPS_URL = "https://www.google.com/maps/search/?api=1&query=JW8W%2BXC8%20Rue%20El%20Bayrouni%2C%20Marrakech%2040150";
+
+const CONTACT_EXTRA_UI: Record<Locale, { online: string; directions: string; reply: string }> = {
+  en: { online: "Export desk online", directions: "Get directions", reply: "Average reply time: under 24 hours on business days." },
+  fr: { online: "Service export en ligne", directions: "Itinéraire", reply: "Délai de réponse moyen : moins de 24 h les jours ouvrés." },
+  es: { online: "Departamento de exportación en línea", directions: "Cómo llegar", reply: "Tiempo medio de respuesta: menos de 24 h en días laborables." },
+  ar: { online: "قسم التصدير متصل", directions: "الاتجاهات", reply: "متوسط مدة الرد: أقل من 24 ساعة في أيام العمل." },
+};
+
 export default function ContactClient({
   locale = "en",
   dict = en,
@@ -25,6 +34,7 @@ export default function ContactClient({
   const [showScrollTop, setShowScrollTop] = useState(false);
 
   const copy = dict.contact;
+  const extraUi = CONTACT_EXTRA_UI[locale];
   const footerCopy = dict.home.footer;
   const popupCopy = dict.home.popup;
 
@@ -333,77 +343,82 @@ export default function ContactClient({
             </div>
 
             {/* Right Column: Information & Direct Contacts */}
-            <div className="contact-info__wrap">
-              <div className="contact-info__card">
+            <aside className="cinfo" aria-label={copy.info.title}>
+              <div className="cinfo__head">
+                <span className="cinfo__badge">
+                  <span className="cinfo__pulse" aria-hidden="true"></span>
+                  {extraUi.online}
+                </span>
                 <h3>{copy.info.title}</h3>
                 <p>{copy.info.lede}</p>
-
-                <div className="contact-info__items">
-                  <div className="contact-info__item">
-                    <div className="contact-info__icon">
-                      <i className="fab fa-whatsapp"></i>
-                    </div>
-                    <div>
-                      <strong>{copy.info.whatsappLabel}</strong>
-                      <p>
-                        <a
-                          href="https://wa.me/212641517831"
-                          target="_blank"
-                          rel="noreferrer"
-                          style={{ color: "#25D366", fontWeight: "700" }}
-                        >
-                          +212 641 517 831
-                        </a>
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="contact-info__item">
-                    <div className="contact-info__icon">
-                      <i className="fas fa-envelope"></i>
-                    </div>
-                    <div>
-                      <strong>{copy.info.emailLabel}</strong>
-                      <p>
-                        <a href="mailto:order@wholesalearganoil.com">order@wholesalearganoil.com</a>
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="contact-info__item">
-                    <div className="contact-info__icon">
-                      <i className="fas fa-map-marker-alt"></i>
-                    </div>
-                    <div>
-                      <strong>{copy.info.locationLabel}</strong>
-                      <p>{copy.info.locationValue}</p>
-                    </div>
-                  </div>
-
-                  <div className="contact-info__item">
-                    <div className="contact-info__icon">
-                      <i className="fas fa-clock"></i>
-                    </div>
-                    <div>
-                      <strong>{copy.info.hoursLabel}</strong>
-                      <p>{copy.info.hoursValue}</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div style={{ marginTop: "2rem" }}>
-                  <a
-                    href="https://wa.me/212641517831"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn btn--primary"
-                    style={{ width: "100%", justifyContent: "center" }}
-                  >
-                    <i className="fab fa-whatsapp"></i> {copy.info.whatsappCta}
-                  </a>
-                </div>
               </div>
-            </div>
+
+              <ul className="cinfo__list">
+                <li>
+                  <a className="cinfo__item cinfo__item--wa" href="https://wa.me/212641517831" target="_blank" rel="noreferrer">
+                    <span className="cinfo__icon"><i className="fab fa-whatsapp"></i></span>
+                    <span className="cinfo__text">
+                      <small>{copy.info.whatsappLabel}</small>
+                      <strong dir="ltr">+212 641 517 831</strong>
+                    </span>
+                    <i className="fas fa-arrow-right cinfo__go x-flip" aria-hidden="true"></i>
+                  </a>
+                </li>
+                <li>
+                  <a className="cinfo__item" href="mailto:order@wholesalearganoil.com">
+                    <span className="cinfo__icon"><i className="fas fa-envelope"></i></span>
+                    <span className="cinfo__text">
+                      <small>{copy.info.emailLabel}</small>
+                      <strong>order@wholesalearganoil.com</strong>
+                    </span>
+                    <i className="fas fa-arrow-right cinfo__go x-flip" aria-hidden="true"></i>
+                  </a>
+                </li>
+                <li>
+                  <a className="cinfo__item" href={MAPS_URL} target="_blank" rel="noreferrer">
+                    <span className="cinfo__icon"><i className="fas fa-map-marker-alt"></i></span>
+                    <span className="cinfo__text">
+                      <small>{copy.info.locationLabel}</small>
+                      <strong>{copy.info.locationValue}</strong>
+                    </span>
+                    <i className="fas fa-arrow-right cinfo__go x-flip" aria-hidden="true"></i>
+                  </a>
+                </li>
+                <li>
+                  <div className="cinfo__item cinfo__item--static">
+                    <span className="cinfo__icon"><i className="fas fa-clock"></i></span>
+                    <span className="cinfo__text">
+                      <small>{copy.info.hoursLabel}</small>
+                      <strong>{copy.info.hoursValue}</strong>
+                    </span>
+                  </div>
+                </li>
+              </ul>
+
+              <div className="cinfo__map">
+                <iframe
+                  title={copy.info.locationLabel}
+                  src="https://maps.google.com/maps?q=31.6174,-8.0539&z=15&output=embed"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                ></iframe>
+                <a className="cinfo__map-link" href={MAPS_URL} target="_blank" rel="noreferrer">
+                  <i className="fas fa-directions"></i> {extraUi.directions}
+                </a>
+              </div>
+
+              <a
+                href="https://wa.me/212641517831"
+                target="_blank"
+                rel="noreferrer"
+                className="cinfo__cta"
+              >
+                <i className="fab fa-whatsapp"></i> {copy.info.whatsappCta}
+              </a>
+              <p className="cinfo__note">
+                <i className="fas fa-bolt"></i> {extraUi.reply}
+              </p>
+            </aside>
           </div>
         </section>
       </main>

@@ -5,6 +5,8 @@ import JsonLd from "./components/JsonLd";
 import ProductCard from "./components/ProductCard";
 import SiteHeader from "./components/SiteHeader";
 import BulkPopup from "./components/BulkPopup";
+import { FactoryGallery, PackagingFormats, QuickFaq, SpecsSection } from "./components/ExtraSections";
+import { getExtra } from "./i18n/extra";
 import { HTML_LANG, SCHEMA_LANG, isRtl, localePath, type Locale } from "./i18n/config";
 import type { Dictionary } from "./i18n/en";
 import { PRODUCTS } from "./lib/products";
@@ -26,6 +28,7 @@ export default function HomeClient({ locale, dict }: HomeClientProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [showScrollTop, setShowScrollTop] = useState(false);
   const copy = dict.home;
+  const hero = getExtra(locale).hero;
   const homePath = localePath(locale);
 
   useEffect(() => {
@@ -121,43 +124,94 @@ export default function HomeClient({ locale, dict }: HomeClientProps) {
       />
 
       <main>
-        <section id="hero" className="hero">
-          <div className="container hero__grid">
-            <div className="hero__text reveal" data-delay="0s">
-              <span className="eyebrow">{copy.hero.eyebrow}</span>
-              <h1>{copy.hero.h1}</h1>
-              <p>{copy.hero.p1}</p>
-              <p style={{ marginTop: "0.5rem" }}>{copy.hero.p2}</p>
-              <div className="hero__trust" aria-label={copy.hero.trustLabel}>
-                {copy.hero.chips.map((chip) => (
-                  <span key={chip}>{chip}</span>
+        <section id="hero" className="hero2">
+          <div className="hero2__glow" aria-hidden="true"></div>
+          <div className="container hero2__grid">
+            <div className="hero2__text reveal" data-delay="0s">
+              <span className="hero2__eyebrow">
+                <span className="hero2__dot" aria-hidden="true"></span>
+                {hero.eyebrow}
+              </span>
+              <h1>
+                {hero.h1Lead} <span className="hero2__accent">{hero.h1Accent}</span>
+              </h1>
+              <p className="hero2__lede">{hero.lede}</p>
+              <ul className="hero2__chips" aria-label={copy.hero.trustLabel}>
+                {hero.chips.map((chip) => (
+                  <li key={chip}>
+                    <i className="fas fa-check-circle" aria-hidden="true"></i> {chip}
+                  </li>
                 ))}
-              </div>
-              <div className="hero__actions">
+              </ul>
+              <div className="hero2__actions">
                 <a className="btn btn--primary" href="#contact">
-                  {copy.hero.primaryCta}
+                  {hero.primaryCta} <i className="fas fa-arrow-right x-flip" aria-hidden="true"></i>
                 </a>
-                <a className="btn btn--ghost" href="#quality">
-                  {copy.hero.secondaryCta}
+                <a className="btn hero2__btn-light" href="#packaging">
+                  {hero.secondaryCta}
+                </a>
+                <a
+                  className="hero2__wa"
+                  href="https://wa.me/212641517831"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <i className="fab fa-whatsapp" aria-hidden="true"></i> {hero.whatsappCta}
                 </a>
               </div>
             </div>
-            <div className="hero__visual reveal" data-delay="0.15s">
-              <div className="hero__orb"></div>
-              <img
-                src="/assets/img/cosmetic-argan-bottles.jpg"
-                alt={copy.hero.imageAlt}
-                className="hero__img"
-              />
-              <div className="hero__stats">
-                {copy.stats.map((stat) => (
-                  <div className="stat" key={stat.label}>
-                    <strong>{stat.strong}</strong>
-                    {stat.label}
-                  </div>
-                ))}
+
+            <div className="hero2__visual reveal" data-delay="0.15s">
+              <div className="hero2__mosaic">
+                <img
+                  className="hero2__img hero2__img--main"
+                  src="/assets/img/factory/argan-oil-dropper-bottles-bulk-batch.webp"
+                  alt={hero.imageAlts[0]}
+                  fetchPriority="high"
+                  width={1146}
+                  height={1200}
+                />
+                <img
+                  className="hero2__img hero2__img--a"
+                  src="/assets/img/factory/argan-oil-ibc-container-1000l-pallet.webp"
+                  alt={hero.imageAlts[1]}
+                  width={675}
+                  height={900}
+                />
+                <img
+                  className="hero2__img hero2__img--b"
+                  src="/assets/img/factory/argan-oil-hydraulic-cold-press.webp"
+                  alt={hero.imageAlts[2]}
+                  width={675}
+                  height={900}
+                />
+              </div>
+              <div className="hero2__float hero2__float--top">
+                <i className="fas fa-industry" aria-hidden="true"></i>
+                <div>
+                  <strong>{hero.floatTop.title}</strong>
+                  <span>{hero.floatTop.body}</span>
+                </div>
+              </div>
+              <div className="hero2__float hero2__float--bottom">
+                <i className="fas fa-vial" aria-hidden="true"></i>
+                <div>
+                  <strong>{hero.floatBottom.title}</strong>
+                  <span>{hero.floatBottom.body}</span>
+                </div>
               </div>
             </div>
+          </div>
+
+          <div className="container">
+            <dl className="hero2__stats">
+              {hero.stats.map((stat) => (
+                <div className="hero2__stat" key={stat.label}>
+                  <dt>{stat.label}</dt>
+                  <dd>{stat.value}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </section>
 
@@ -252,6 +306,8 @@ export default function HomeClient({ locale, dict }: HomeClientProps) {
             </div>
           </div>
         </section>
+
+        <PackagingFormats locale={locale} />
 
         <section id="applications" className="section wholesale">
           <div className="container">
@@ -359,6 +415,8 @@ export default function HomeClient({ locale, dict }: HomeClientProps) {
           </div>
         </section>
 
+        <FactoryGallery locale={locale} />
+
         <section className="section About">
           <div className="container">
             <div className="section-title center">
@@ -399,6 +457,8 @@ export default function HomeClient({ locale, dict }: HomeClientProps) {
           </div>
         </section>
 
+        <SpecsSection locale={locale} />
+
         <section id="about-us" className="section about">
           <div className="container">
             <div className="about__grid" style={{ alignItems: "center", gap: "3rem" }}>
@@ -433,6 +493,8 @@ export default function HomeClient({ locale, dict }: HomeClientProps) {
             </div>
           </div>
         </section>
+
+        <QuickFaq locale={locale} path={homePath} />
 
         <section id="contact" className="section wholesale">
           <div className="container">

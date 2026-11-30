@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import SiteHeader from "../components/SiteHeader";
 import ContactCta from "../components/ContactCta";
+import { PackagingFormats } from "../components/ExtraSections";
 import BulkPopup from "../components/BulkPopup";
 import { HTML_LANG, isRtl, localePath, type Locale } from "../i18n/config";
 import { en, type Dictionary } from "../i18n/en";
@@ -426,6 +427,8 @@ export default function PrivateLabelClient({
             </div>
           </div>
         </section>
+
+        <PackagingFormats locale={locale} />
 
         <ContactCta
           eyebrow={ctaCopy.eyebrow}

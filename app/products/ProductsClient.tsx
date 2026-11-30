@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import SiteHeader from "../components/SiteHeader";
 import ProductCard from "../components/ProductCard";
 import ContactCta from "../components/ContactCta";
+import { PackagingFormats, SpecsSection } from "../components/ExtraSections";
 import BulkPopup from "../components/BulkPopup";
 import { PRODUCTS } from "../lib/products";
 import { HTML_LANG, isRtl, localePath, type Locale } from "../i18n/config";
@@ -148,6 +149,10 @@ export default function ProductsClient({
             </div>
           </div>
         </section>
+
+        <PackagingFormats locale={locale} />
+
+        <SpecsSection locale={locale} />
 
         <ContactCta
           eyebrow={ctaCopy.eyebrow}

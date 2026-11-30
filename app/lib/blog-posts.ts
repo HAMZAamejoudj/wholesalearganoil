@@ -1,3 +1,5 @@
+import { EXTRA_BLOG_POSTS } from "./blog-posts-extra";
+
 export type BlogCategory = "buy" | "use";
 
 export type BlogPoint = {
@@ -36,7 +38,7 @@ export type BlogPost = {
   ctaDescription: string;
 };
 
-export const BLOG_POSTS: BlogPost[] = [
+const BASE_BLOG_POSTS: BlogPost[] = [
   {
     slug: "cosmetic-argan-oil",
     category: "buy",
@@ -1033,6 +1035,11 @@ export const BLOG_POSTS: BlogPost[] = [
     ctaDescription:
       "Cosmetic-grade Moroccan argan oil is available in retail bottles and bulk. Request a sample and a wholesale quote.",
   },
+];
+
+export const BLOG_POSTS: BlogPost[] = [
+  ...EXTRA_BLOG_POSTS.map((post) => post.en),
+  ...BASE_BLOG_POSTS,
 ];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {

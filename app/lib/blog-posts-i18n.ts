@@ -1,5 +1,6 @@
 import { BLOG_POSTS, type BlogPost, type BlogCategory } from "./blog-posts";
 import type { Locale } from "../i18n/config";
+import { EXTRA_BLOG_POSTS } from "./blog-posts-extra";
 
 type BlogPostLocalization = Partial<Omit<BlogPost, "slug" | "category" | "image">>;
 
@@ -449,6 +450,12 @@ const AR_POSTS: Record<string, BlogPostLocalization> = {
 export function getLocalizedBlogPost(slug: string, locale: Locale = "en"): BlogPost | undefined {
   const basePost = BLOG_POSTS.find((p) => p.slug === slug);
   if (!basePost) return undefined;
+
+  const extra = EXTRA_BLOG_POSTS.find((p) => p.en.slug === slug);
+  if (extra) {
+    if (locale === "en") return extra.en;
+    return { ...extra.en, ...extra[locale] };
+  }
 
   let localizedOverlay: BlogPostLocalization | undefined;
   if (locale === "fr") localizedOverlay = FR_POSTS[slug];

@@ -33,22 +33,22 @@ const SEARCH_PLACEHOLDER: Record<Locale, string> = {
 const SUPPORT_COPY: Record<Locale, { title: string; desc: string; cta: string }> = {
   en: {
     title: "Still have questions about ordering in bulk?",
-    desc: "Our export specialists in Agadir are available on WhatsApp to assist with specs, COA, and custom quotes.",
+    desc: "Our export specialists in Marrakech are available on WhatsApp to assist with specs, COA, and custom quotes.",
     cta: "Chat on WhatsApp",
   },
   fr: {
     title: "Vous avez d'autres questions sur la commande en gros ?",
-    desc: "Nos spécialistes à Agadir sont disponibles sur WhatsApp pour vous fournir les analyses COA et un devis sur-mesure.",
+    desc: "Nos spécialistes à Marrakech sont disponibles sur WhatsApp pour vous fournir les analyses COA et un devis sur-mesure.",
     cta: "Discuter sur WhatsApp",
   },
   es: {
     title: "¿Tienes más preguntas sobre pedidos al por mayor?",
-    desc: "Nuestros especialistas en Agadir están disponibles en WhatsApp para especificaciones, COA y cotizaciones.",
+    desc: "Nuestros especialistas en Marrakech están disponibles en WhatsApp para especificaciones, COA y cotizaciones.",
     cta: "Chatear en WhatsApp",
   },
   ar: {
     title: "هل لديك استفسارات إضافية حول طلبيات الجملة؟",
-    desc: "فريق التصدير في أكادير جاهز للتواصل الفوري عبر واتساب لتزويدك بشهادات التحليل COA وعروض الأسعار المخصصة.",
+    desc: "فريق التصدير في مراكش جاهز للتواصل الفوري عبر واتساب لتزويدك بشهادات التحليل COA وعروض الأسعار المخصصة.",
     cta: "تواصل عبر واتساب",
   },
 };

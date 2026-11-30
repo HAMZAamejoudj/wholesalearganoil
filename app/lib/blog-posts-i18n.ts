@@ -91,7 +91,7 @@ const FR_POSTS: Record<string, BlogPostLocalization> = {
   "online-moroccan-exporters": {
     tag: "Export B2B",
     cardTitle: "Exportateurs Directs du Maroc",
-    cardSummary: "Comment sélectionner un partenaire exportateur fiable à Agadir ou Casablanca pour vos commandes B2B.",
+    cardSummary: "Comment sélectionner un partenaire exportateur fiable à Marrakech ou Casablanca pour vos commandes B2B.",
     h1: "Travailler avec un Exportateur d'Huile d'Argan : Critères et Contrats",
     lede: "Pour importer légalement, vous avez besoin d'Incoterms clairs, de certificats phytosanitaires et de fiches de sécurité. Guide contractuel B2B.",
     metaTitle: "Exportateurs Huile d'Argan Maroc | Guide Importateur B2B",

@@ -9,12 +9,14 @@ export const LOGO_URL = `${SITE_URL}/assets/img/logo.png`;
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/assets/img/cosmetic-argan-bottles.jpg`;
 
 export const SITE_ADDRESS = {
-  addressLocality: "Agadir",
-  addressRegion: "Souss-Massa",
+  streetAddress: "JW8W+XC8, Rue El Bayrouni",
+  addressLocality: "Marrakech",
+  postalCode: "40150",
+  addressRegion: "Marrakech-Safi",
   addressCountry: "MA",
 };
 
 export const SITE_GEO = {
-  latitude: 30.4278,
-  longitude: -9.5981,
+  latitude: 31.6174,
+  longitude: -8.0539,
 };

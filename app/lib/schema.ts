@@ -29,7 +29,9 @@ export function organizationSchema(): SchemaObject {
     telephone: PHONE_E164,
     address: {
       "@type": "PostalAddress",
+      streetAddress: SITE_ADDRESS.streetAddress,
       addressLocality: SITE_ADDRESS.addressLocality,
+      postalCode: SITE_ADDRESS.postalCode,
       addressRegion: SITE_ADDRESS.addressRegion,
       addressCountry: SITE_ADDRESS.addressCountry,
     },
@@ -63,7 +65,7 @@ export function websiteSchema(): SchemaObject {
     url: SITE_URL,
     name: SITE_NAME,
     description:
-      "Argan oil wholesale from Morocco. Bulk cosmetic and food-grade oil, private label, ECOCERT and USDA Organic, shipped worldwide from Agadir.",
+      "Argan oil wholesale from Morocco. Bulk cosmetic and food-grade oil, private label, ECOCERT and USDA Organic, shipped worldwide from Marrakech.",
     publisher: { "@id": ORGANIZATION_ID },
     inLanguage: "en-US",
     potentialAction: {
@@ -90,7 +92,9 @@ export function localBusinessSchema(): SchemaObject {
     priceRange: "$$",
     address: {
       "@type": "PostalAddress",
+      streetAddress: SITE_ADDRESS.streetAddress,
       addressLocality: SITE_ADDRESS.addressLocality,
+      postalCode: SITE_ADDRESS.postalCode,
       addressRegion: SITE_ADDRESS.addressRegion,
       addressCountry: SITE_ADDRESS.addressCountry,
     },
@@ -183,7 +187,7 @@ export function productSchema(product?: {
       `${SITE_URL}/assets/img/bulk-drums-morocco.jpg`,
     ],
     description:
-      "100% pure cold-pressed Moroccan argan oil wholesale. Cosmetic and food grade, ECOCERT and USDA Organic, bulk drums and private label from Agadir.",
+      "100% pure cold-pressed Moroccan argan oil wholesale. Cosmetic and food grade, ECOCERT and USDA Organic, bulk drums and private label from Marrakech.",
     brand: {
       "@type": "Brand",
       name: SITE_NAME,
@@ -225,7 +229,7 @@ export function wholesaleServiceSchema(): SchemaObject {
     provider: { "@id": ORGANIZATION_ID },
     areaServed: "Worldwide",
     description:
-      "Argan oil wholesale from Agadir: bulk drums, private label, ECOCERT, USDA Organic, COA, SDS/MSDS, and worldwide shipping.",
+      "Argan oil wholesale from Marrakech: bulk drums, private label, ECOCERT, USDA Organic, COA, SDS/MSDS, and worldwide shipping.",
     offers: {
       "@type": "Offer",
       url: `${SITE_URL}/contact`,
@@ -255,7 +259,7 @@ export function contactPageSchema(): SchemaObject {
     url: `${SITE_URL}/contact`,
     name: "Buy Argan Oil Wholesale | Request a Quote",
     description:
-      "Request argan oil wholesale pricing, bulk drums, private label catalogs, samples, COA and SDS from Agadir, Morocco.",
+      "Request argan oil wholesale pricing, bulk drums, private label catalogs, samples, COA and SDS from Marrakech, Morocco.",
     isPartOf: { "@id": WEBSITE_ID },
     mainEntity: { "@id": ORGANIZATION_ID },
   };
@@ -360,7 +364,7 @@ export const FAQ_SCHEMA_ENTITIES = [
   {
     question: "How do you ship wholesale argan oil worldwide from Morocco?",
     answer:
-      "We ship worldwide from Agadir and Casablanca via DHL, FedEx, Chronopost for express delivery, air freight for medium orders, and ocean cargo (LCL/FCL) for high-volume bulk shipments.",
+      "We ship worldwide from Marrakech and Casablanca via DHL, FedEx, Chronopost for express delivery, air freight for medium orders, and ocean cargo (LCL/FCL) for high-volume bulk shipments.",
   },
   {
     question: "What payment terms do you support for wholesale transactions?",

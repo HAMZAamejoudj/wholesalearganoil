@@ -73,7 +73,7 @@ export const PRODUCTS: Product[] = [
     lede: "Mechanically cold pressed from unroasted argan kernels in southwestern Morocco. This cosmetic-grade oil keeps vitamin E, essential fatty acids, and a light golden color intact — ready for serums, hair oils, and private label filling.",
     metaTitle: "Bulk Cold Pressed Argan Oil | Wholesale Cosmetic Grade",
     metaDescription:
-      "Buy bulk cold-pressed Moroccan argan oil wholesale. Unrefined cosmetic grade for serums and hair oils. COA, factory-direct packing from Agadir.",
+      "Buy bulk cold-pressed Moroccan argan oil wholesale. Unrefined cosmetic grade for serums and hair oils. COA, factory-direct packing from Marrakech.",
     keywords: [
       "argan oil wholesale",
       "cold pressed argan oil wholesale",
@@ -355,7 +355,7 @@ export const PRODUCTS: Product[] = [
     lede: "Export-ready Moroccan argan oil packed to the volume you actually run: sample bottles, 5-liter jerrycans, 200-liter drums, and 1000-liter IBC totes. Same oil, same lot documents, scaled to startups and factories.",
     metaTitle: "Bulk Argan Oil Wholesale | 1L, 5L, 200L Drums & IBC Totes",
     metaDescription:
-      "Order wholesale Moroccan argan oil in 1-liter bottles, 5L jerrycans, 200L drums, and 1000L IBC totes. Export-ready packaging from Agadir, Morocco.",
+      "Order wholesale Moroccan argan oil in 1-liter bottles, 5L jerrycans, 200L drums, and 1000L IBC totes. Export-ready packaging from Marrakech, Morocco.",
     keywords: [
       "bulk argan oil wholesale",
       "argan oil IBC tote",
@@ -368,13 +368,13 @@ export const PRODUCTS: Product[] = [
       { label: "MOQ", value: "From 5 liters wholesale" },
       { label: "Formats", value: "1 L, 5 L, 200 L, 1000 L" },
       { label: "Freight", value: "Air, express, or sea cargo" },
-      { label: "Lead time", value: "Packed to order from Agadir" },
+      { label: "Lead time", value: "Packed to order from Marrakech" },
     ],
     overview: {
       title: "Packaging that matches how you manufacture",
       paragraphs: [
         "Bulk argan oil buyers rarely need a single bottle size. A formulator testing a serum wants liters. A contract manufacturer filling a national SKU wants drums. A large private label program may move IBC totes. We pack the same cold pressed Moroccan oil across that range so you do not change supplier as you scale.",
-        "Containers are chosen for export: food-grade or industrial-grade as specified, sealed, labeled with lot number, and stacked for air or ocean freight from Agadir or Casablanca. Palletization and IBC cages are available for high-volume orders.",
+        "Containers are chosen for export: food-grade or industrial-grade as specified, sealed, labeled with lot number, and stacked for air or ocean freight from Marrakech or Casablanca. Palletization and IBC cages are available for high-volume orders.",
         "Every format ships with the same documentation standard — certificate of analysis, SDS, and origin papers — so your incoming QC can match the lot on the drum to the file in your ERP.",
       ],
       quote:
@@ -637,7 +637,7 @@ export const PRODUCTS: Product[] = [
     lede: "Argan oil purchased at origin from Amazigh women's cooperatives in the Agadir region — not from anonymous traders. Direct sourcing keeps the oil authentic, the supply chain short, and more value with the communities that crack the kernels.",
     metaTitle: "Argan Oil Supplier Morocco | Berber Cooperatives Wholesale",
     metaDescription:
-      "Argan oil supplier in Morocco working with Berber women cooperatives. Factory-direct wholesale export from Agadir, Souss-Massa.",
+      "Argan oil supplier in Morocco working with Berber women cooperatives. Factory-direct wholesale export from Marrakech, Souss-Massa.",
     keywords: [
       "argan oil supplier Morocco",
       "Berber cooperative argan oil",
@@ -779,7 +779,7 @@ export const PRODUCTS: Product[] = [
       "Factory-direct, retail-ready 100% pure cold-pressed Moroccan argan oil bottled under your brand. Available in 30ml, 50ml, and 100ml amber or clear glass droppers with custom foil labels, tamper-evident seals, and full batch COA compliance.",
     metaTitle: "100% Pure Moroccan Argan Oil | Private Label & Wholesale",
     metaDescription:
-      "Buy wholesale private label 100% pure Moroccan argan oil. 30ml, 50ml, 100ml dropper bottles. Low MOQ from 100 units. Direct Agadir export with COA.",
+      "Buy wholesale private label 100% pure Moroccan argan oil. 30ml, 50ml, 100ml dropper bottles. Low MOQ from 100 units. Direct Marrakech export with COA.",
     keywords: [
       "100 pure argan oil",
       "private label argan oil",
@@ -798,7 +798,7 @@ export const PRODUCTS: Product[] = [
       paragraphs: [
         "Pure Moroccan argan oil (INCI: Argania Spinosa Kernel Oil) remains the undisputed gold standard in botanical single-ingredient beauty. Sourced directly from our certified women's cooperatives in the Souss-Massa valley, each batch is cold-pressed from unroasted kernels to ensure maximum tocopherol (Vitamin E) and essential fatty acid retention.",
         "For indie brands, dermatologists, salons, and established cosmetics houses, this SKU represents the fastest route to market. We deliver turn-key bottles filled, capped with your choice of matte black, bamboo, or metallic gold droppers, and labelled with your custom brand artwork.",
-        "Whether you require virgin cold-pressed oil with its authentic delicate nutty aroma or lightly steam-filtered deodorized oil for scent-neutral formulations, our Agadir facility accommodates your exact brand specs.",
+        "Whether you require virgin cold-pressed oil with its authentic delicate nutty aroma or lightly steam-filtered deodorized oil for scent-neutral formulations, our Marrakech facility accommodates your exact brand specs.",
       ],
       quote:
         "Zero fillers, zero silicones, zero water. Pure organic liquid gold packaged directly at the Moroccan source.",
@@ -904,7 +904,7 @@ export const PRODUCTS: Product[] = [
     ],
     ctaTitle: "Launch Your Private Label Argan Oil Line",
     ctaDescription:
-      "Request a sample kit or discuss your packaging, labeling, and delivery schedule directly with our Agadir export specialists.",
+      "Request a sample kit or discuss your packaging, labeling, and delivery schedule directly with our Marrakech export specialists.",
   },
   {
     slug: "argan-hair-treatment-serum",
@@ -1445,7 +1445,7 @@ export const PRODUCTS: Product[] = [
     name: "USDA Certified Organic Argan Oil Private Label",
     h1: "USDA & ECOCERT Certified Organic Argan Oil Wholesale",
     lede:
-      "100% certified organic Moroccan argan oil holding dual USDA NOP and ECOCERT Cosmos Organic credentials. Audited from hand-picked wild argan forest groves through cold-mechanical pressing in Agadir. Packaged in premium UV-protective violet or amber glass for top-tier retail compliance.",
+      "100% certified organic Moroccan argan oil holding dual USDA NOP and ECOCERT Cosmos Organic credentials. Audited from hand-picked wild argan forest groves through cold-mechanical pressing in Marrakech. Packaged in premium UV-protective violet or amber glass for top-tier retail compliance.",
     metaTitle: "USDA Organic Argan Oil Wholesale | ECOCERT Certified Private Label",
     metaDescription:
       "USDA Organic & ECOCERT certified pure Moroccan argan oil wholesale. 30ml, 50ml, 100ml violet glass. Full audit traceability. Low MOQ 200 units.",
@@ -1499,7 +1499,7 @@ export const PRODUCTS: Product[] = [
     processIntro:
       "Strict separation, audited harvesting, and zero-chemical pressing protocol.",
     processImage: "/assets/img/wholesale-argan-oil.jpg",
-    processImageAlt: "USDA organic argan oil production and testing in Agadir",
+    processImageAlt: "USDA organic argan oil production and testing in Marrakech",
     process: [
       {
         title: "Certified Forest Harvest",

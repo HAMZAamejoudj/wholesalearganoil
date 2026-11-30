@@ -5,7 +5,7 @@ export const fr: Dictionary = {
     // Backward compatibility for HomeClient
     title: "Huile d'Argan en Gros | Vrac & Marque Blanche | Maroc",
     description:
-      "Huile d'argan bio marocaine en gros. Fûts en vrac & marque blanche depuis Agadir. Certifiée ECOCERT & USDA Organic avec COA. Expédition mondiale.",
+      "Huile d'argan bio marocaine en gros. Fûts en vrac & marque blanche depuis Marrakech. Certifiée ECOCERT & USDA Organic avec COA. Expédition mondiale.",
     keywords: [
       "huile d'argan en gros",
       "huile d'argan vrac",
@@ -20,15 +20,15 @@ export const fr: Dictionary = {
     ],
     ogTitle: "Huile d'Argan en Gros | Vrac & Marque Blanche | Maroc",
     ogDescription:
-      "Huile d'argan marocaine bio en gros. Pressée à froid, vrac et marque blanche depuis Agadir. ECOCERT, USDA Organic, COA, expédition mondiale.",
+      "Huile d'argan marocaine bio en gros. Pressée à froid, vrac et marque blanche depuis Marrakech. ECOCERT, USDA Organic, COA, expédition mondiale.",
     twitterTitle: "Huile d'Argan en Gros | Vrac et Marque Blanche du Maroc",
     twitterDescription:
-      "Huile d'argan marocaine 100 % pure, pressée à froid. ECOCERT, USDA Organic, fûts en vrac, marque blanche, départ usine à Agadir.",
+      "Huile d'argan marocaine 100 % pure, pressée à froid. ECOCERT, USDA Organic, fûts en vrac, marque blanche, départ usine à Marrakech.",
 
     home: {
       title: "Huile d'Argan en Gros | Vrac & Marque Blanche | Maroc",
       description:
-        "Huile d'argan bio marocaine en gros. Fûts en vrac & marque blanche depuis Agadir. Certifiée ECOCERT & USDA Organic avec COA. Expédition mondiale.",
+        "Huile d'argan bio marocaine en gros. Fûts en vrac & marque blanche depuis Marrakech. Certifiée ECOCERT & USDA Organic avec COA. Expédition mondiale.",
       keywords: [
         "huile d'argan en gros",
         "huile d'argan vrac",
@@ -43,15 +43,15 @@ export const fr: Dictionary = {
       ],
       ogTitle: "Huile d'Argan en Gros | Vrac & Marque Blanche | Maroc",
       ogDescription:
-        "Huile d'argan marocaine bio en gros. Pressée à froid, vrac et marque blanche depuis Agadir. ECOCERT, USDA Organic, COA, expédition mondiale.",
+        "Huile d'argan marocaine bio en gros. Pressée à froid, vrac et marque blanche depuis Marrakech. ECOCERT, USDA Organic, COA, expédition mondiale.",
       twitterTitle: "Huile d'Argan en Gros | Vrac et Marque Blanche du Maroc",
       twitterDescription:
-        "Huile d'argan marocaine 100 % pure, pressée à froid. ECOCERT, USDA Organic, fûts en vrac, marque blanche, départ usine à Agadir.",
+        "Huile d'argan marocaine 100 % pure, pressée à froid. ECOCERT, USDA Organic, fûts en vrac, marque blanche, départ usine à Marrakech.",
     },
     about: {
       title: "Fournisseur Huile d'Argan Maroc | Coopératives d'Agadir",
       description:
-        "Fournisseur d'huile d'argan marocaine en gros à Agadir. Huile pure en vrac en direct des coopératives berbères du Souss-Massa, certifiée ECOCERT & USDA Organic.",
+        "Fournisseur d'huile d'argan marocaine en gros à Marrakech. Huile pure en vrac en direct des coopératives berbères du Souss-Massa, certifiée ECOCERT & USDA Organic.",
       keywords: [
         "fournisseur huile d'argan Maroc",
         "huile d'argan wholesale Agadir",
@@ -103,7 +103,7 @@ export const fr: Dictionary = {
       ],
       ogTitle: "Huile d'Argan Marque Blanche | Façonnage & Grossiste Maroc",
       ogDescription:
-        "Service clé en main de fabrication en marque blanche au Maroc. Flacons en verre de luxe, étiquetage conforme, faible MOQ, départ usine à Agadir.",
+        "Service clé en main de fabrication en marque blanche au Maroc. Flacons en verre de luxe, étiquetage conforme, faible MOQ, départ usine à Marrakech.",
       twitterTitle: "Fabrication d'Huile d'Argan Marque Blanche | Maroc",
       twitterDescription:
         "Fabrication d'huile d'argan marocaine en marque blanche et private label. Certification ECOCERT, packaging de luxe, MOQ accessible.",
@@ -149,7 +149,7 @@ export const fr: Dictionary = {
     contact: {
       title: "Acheter Huile d'Argan en Gros | Devis Export Direct Maroc",
       description:
-        "Demandez vos tarifs d'huile d'argan wholesale à Agadir. Fûts en vrac, marque blanche, échantillons, COA, ECOCERT et USDA Organic. Réponse sous 24h.",
+        "Demandez vos tarifs d'huile d'argan wholesale à Marrakech. Fûts en vrac, marque blanche, échantillons, COA, ECOCERT et USDA Organic. Réponse sous 24h.",
       keywords: [
         "acheter huile d'argan en gros",
         "devis huile d'argan wholesale",
@@ -160,7 +160,7 @@ export const fr: Dictionary = {
       ogTitle: "Acheter Huile d'Argan en Gros | Devis Export Direct Maroc",
       ogDescription:
         "Contactez notre bureau d'exportation à Agadir. Devis rapides sous 24 heures pour fûts en vrac, cuves IBC et commandes en marque blanche.",
-      twitterTitle: "Demande de Devis Huile d'Argan en Gros | Agadir Maroc",
+      twitterTitle: "Demande de Devis Huile d'Argan en Gros | Marrakech Maroc",
       twitterDescription:
         "Contactez notre division export commerciale pour vos cotations en vrac et marque blanche. Échantillons rapides et livraison mondiale.",
     },
@@ -215,7 +215,7 @@ export const fr: Dictionary = {
     hero: {
       eyebrow: "Huile d'argan en gros • Vrac et marque blanche depuis le Maroc",
       h1: "Huile d'Argan Marocaine Premium en Gros et Marque Blanche",
-      p1: "Huile d'argan 100 % pure, pressée à froid et non raffinée, en gros, directement auprès des coopératives de femmes berbères de la région Souss-Massa. Nous livrons les marques B2B aux USA, en UE, au CCG et dans le monde : huile cosmétique et alimentaire en vrac, remplissage marque blanche, export départ usine à Agadir.",
+      p1: "Huile d'argan 100 % pure, pressée à froid et non raffinée, en gros, directement auprès des coopératives de femmes berbères de la région Souss-Massa. Nous livrons les marques B2B aux USA, en UE, au CCG et dans le monde : huile cosmétique et alimentaire en vrac, remplissage marque blanche, export départ usine à Marrakech.",
       p2: "Chaque lot part avec COA et FDS (MSDS), plus les certificats ECOCERT et USDA Organic si vous commandez du bio certifié. MOQ dès 5 litres, échantillons disponibles, Incoterms EXW, FOB Agadir, CIF et DDP.",
       trustLabel: "Preuves wholesale",
       chips: [
@@ -232,7 +232,7 @@ export const fr: Dictionary = {
     stats: [
       { strong: "100 %", label: "Huile pure non raffinée" },
       { strong: "USDA & ECOCERT", label: "Bio certifié" },
-      { strong: "Départ usine", label: "Agadir, Maroc" },
+      { strong: "Départ usine", label: "Marrakech, Maroc" },
     ],
     benefits: {
       eyebrow: "L'or liquide du Maroc",
@@ -319,7 +319,7 @@ export const fr: Dictionary = {
     solutions: {
       eyebrow: "Logistique mondiale et SKU marque blanche",
       h2: "Vrac d'huile d'argan et export marque blanche",
-      lede: "Wholesale départ usine à Agadir pour les USA, l'UE, le CCG et le monde. Devis EXW, FOB Agadir, CIF et DDP avec COA, FDS/MSDS et papiers d'origine à chaque lot.",
+      lede: "Wholesale départ usine à Marrakech pour les USA, l'UE, le CCG et le monde. Devis EXW, FOB Agadir, CIF et DDP avec COA, FDS/MSDS et papiers d'origine à chaque lot.",
       imageAlt: "Gamme cosmétique bio marocaine et produits à l'huile d'argan en marque blanche prêts à l'export",
       badge: "Prêt à l'export",
       h3: "Programmes d'approvisionnement B2B",
@@ -383,7 +383,7 @@ export const fr: Dictionary = {
     },
     contact: {
       eyebrow: "Desk export B2B",
-      h2: "Acheter l'huile d'argan en gros depuis Agadir",
+      h2: "Acheter l'huile d'argan en gros depuis Marrakech",
       lede: "Demandez un devis vrac, des échantillons ou un packing marque blanche. Nous expédions l'huile pressée à froid non raffinée avec COA, FDS/MSDS, ECOCERT et USDA Organic, de 5 litres aux fûts et IBC.",
       pitch: "Huile d'argan en gros depuis le Maroc — vrac départ usine et remplissage marque blanche pour marques cosmétiques et culinaires.",
       terms: "Demandez EXW, FOB Agadir, CIF ou DDP. Acheteurs types : fabricants cosmétiques, marques capillaires, marque blanche, spas et distributeurs.",
@@ -410,12 +410,12 @@ export const fr: Dictionary = {
     keywordsLabel: "Mots-clés SEO",
     footer: {
       blurb:
-        "Huile d'argan en gros depuis Agadir : fûts, marque blanche, ECOCERT, USDA Organic, COA et FDS. Export cosmétique et alimentaire dans le monde.",
+        "Huile d'argan en gros depuis Marrakech : fûts, marque blanche, ECOCERT, USDA Organic, COA et FDS. Export cosmétique et alimentaire dans le monde.",
       logoAlt: "Logo fabricant d'huile d'argan wholesale au Maroc",
       payment: "Moyens de paiement",
       logistics: "Partenaires logistique",
       contact: "Contact export",
-      address: "Zone industrielle, Agadir, Maroc",
+      address: "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Maroc",
       rights: "Wholesale Argan Oil Morocco. Tous droits réservés.",
     },
     popup: {
@@ -434,7 +434,7 @@ export const fr: Dictionary = {
     hero: {
       eyebrow: "À propos de nous",
       h1: "Fournisseur d'Huile d'Argan à Agadir, Maroc",
-      lede: "Huile d'argan en gros directement des coopératives berbères de Souss-Massa. Vrac cosmétique et alimentaire, conditionnement marque blanche, ECOCERT, USDA Organic et documents d'exportation depuis Agadir.",
+      lede: "Huile d'argan en gros directement des coopératives berbères de Souss-Massa. Vrac cosmétique et alimentaire, conditionnement marque blanche, ECOCERT, USDA Organic et documents d'exportation depuis Marrakech.",
       primaryCta: "Nous contacter",
       secondaryCta: "Voir les options vrac",
       imageAlt: "Amandes d'argan et huile d'argan marocaine pressée à froid",
@@ -786,7 +786,7 @@ export const fr: Dictionary = {
     hero: {
       eyebrow: "Base de Connaissances B2B",
       h1: "FAQ Huile d'Argan en Gros",
-      lede: "Retrouvez les réponses claires sur l'achat en vrac, le façonnage en marque blanche, les certificats d'analyse et nos modalités d'expédition mondiale depuis Agadir.",
+      lede: "Retrouvez les réponses claires sur l'achat en vrac, le façonnage en marque blanche, les certificats d'analyse et nos modalités d'expédition mondiale depuis Marrakech.",
     },
     categories: {
       all: "Toutes les Questions",
@@ -830,7 +830,7 @@ export const fr: Dictionary = {
     hero: {
       eyebrow: "Bureau d'Exportation",
       h1: "Acheter de l'Huile d'Argan en Gros — Devis Export",
-      lede: "Collaborez directement avec un producteur et exportateur marocain basé à Agadir. Demandez vos tarifs pour vrac, marque blanche, échantillons, COA, FDS et certifications bio ECOCERT / USDA.",
+      lede: "Collaborez directement avec un producteur et exportateur marocain basé à Marrakech. Demandez vos tarifs pour vrac, marque blanche, échantillons, COA, FDS et certifications bio ECOCERT / USDA.",
     },
     form: {
       title: "Demander un Devis B2B",
@@ -869,11 +869,11 @@ export const fr: Dictionary = {
     },
     info: {
       title: "Canaux Directs B2B",
-      lede: "Vous préférez un échange immédiat ? Contactez directement notre siège export d'Agadir par nos lignes professionnelles :",
+      lede: "Vous préférez un échange immédiat ? Contactez directement notre siège export de Marrakech par nos lignes professionnelles :",
       whatsappLabel: "WhatsApp Professionnel",
       emailLabel: "Contact Exportation",
       locationLabel: "Site d'Exportation",
-      locationValue: "Zone Industrielle, Agadir, Maroc",
+      locationValue: "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Maroc",
       hoursLabel: "Horaires d'Ouverture",
       hoursValue: "Lundi – Vendredi : 8h00 – 18h00 (GMT+1)",
       whatsappCta: "Discuter sur WhatsApp",

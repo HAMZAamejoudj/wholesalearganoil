@@ -24,7 +24,7 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   title: "Argan Oil Wholesale | Bulk & Private Label | Morocco",
-  description: "Buy certified organic Moroccan argan oil wholesale. Cold-pressed bulk oil & private label from Agadir. ECOCERT, USDA Organic, COA. Worldwide export.",
+  description: "Buy certified organic Moroccan argan oil wholesale. Cold-pressed bulk oil & private label from Marrakech. ECOCERT, USDA Organic, COA. Worldwide export.",
   icons: {
     icon: [
       { url: "/assets/img/logo.png" },
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     "culinary argan oil bulk",
     "white label argan oil",
     "argan oil factory Morocco",
-    "argan oil exporter Agadir",
+    "argan oil exporter Marrakech",
     "Berber cooperative argan oil",
     "ECOCERT argan oil",
     "USDA organic argan oil",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Argan Oil Wholesale | Bulk & Private Label | Morocco",
-    description: "Certified organic Moroccan argan oil wholesale. Cold-pressed bulk and private label from Agadir. ECOCERT, USDA Organic, COA, worldwide shipping.",
+    description: "Certified organic Moroccan argan oil wholesale. Cold-pressed bulk and private label from Marrakech. ECOCERT, USDA Organic, COA, worldwide shipping.",
     type: "website",
     locale: "en_US",
     siteName: "Wholesale Argan Oil",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Argan Oil Wholesale | Bulk & Private Label from Morocco",
-    description: "100% pure cold-pressed Moroccan argan oil wholesale. ECOCERT, USDA Organic, bulk drums, private label, factory-direct from Agadir.",
+    description: "100% pure cold-pressed Moroccan argan oil wholesale. ECOCERT, USDA Organic, bulk drums, private label, factory-direct from Marrakech.",
   },
   robots: {
     index: true,

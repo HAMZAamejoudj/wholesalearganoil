@@ -5,7 +5,7 @@ export const es: Dictionary = {
     // Backward compatibility for HomeClient
     title: "Aceite de Argán al Por Mayor | Granel y Marca Blanca | Marruecos",
     description:
-      "Aceite de argán marroquí bio al por mayor. Granel y marca blanca desde Agadir. Certificado ECOCERT, USDA Organic y COA. Exportación mundial.",
+      "Aceite de argán marroquí bio al por mayor. Granel y marca blanca desde Marrakech. Certificado ECOCERT, USDA Organic y COA. Exportación mundial.",
     keywords: [
       "aceite de argán al por mayor",
       "aceite de argán a granel",
@@ -20,15 +20,15 @@ export const es: Dictionary = {
     ],
     ogTitle: "Aceite de Argán al Por Mayor | Granel y Marca Blanca | Marruecos",
     ogDescription:
-      "Aceite de argán marroquí ecológico al por mayor. Prensado en frío, granel y marca blanca desde Agadir. ECOCERT, USDA Organic, COA, envío mundial.",
+      "Aceite de argán marroquí ecológico al por mayor. Prensado en frío, granel y marca blanca desde Marrakech. ECOCERT, USDA Organic, COA, envío mundial.",
     twitterTitle: "Aceite de Argán al Por Mayor | Granel y Marca Blanca de Marruecos",
     twitterDescription:
-      "Aceite de argán marroquí 100 % puro, prensado en frío. ECOCERT, USDA Organic, bidones a granel, marca blanca, salida de fábrica en Agadir.",
+      "Aceite de argán marroquí 100 % puro, prensado en frío. ECOCERT, USDA Organic, bidones a granel, marca blanca, salida de fábrica en Marrakech.",
 
     home: {
       title: "Aceite de Argán al Por Mayor | Granel y Marca Blanca | Marruecos",
       description:
-        "Aceite de argán marroquí bio al por mayor. Granel y marca blanca desde Agadir. Certificado ECOCERT, USDA Organic y COA. Exportación mundial.",
+        "Aceite de argán marroquí bio al por mayor. Granel y marca blanca desde Marrakech. Certificado ECOCERT, USDA Organic y COA. Exportación mundial.",
       keywords: [
         "aceite de argán al por mayor",
         "aceite de argán a granel",
@@ -43,15 +43,15 @@ export const es: Dictionary = {
       ],
       ogTitle: "Aceite de Argán al Por Mayor | Granel y Marca Blanca | Marruecos",
       ogDescription:
-        "Aceite de argán marroquí ecológico al por mayor. Prensado en frío, granel y marca blanca desde Agadir. ECOCERT, USDA Organic, COA, envío mundial.",
+        "Aceite de argán marroquí ecológico al por mayor. Prensado en frío, granel y marca blanca desde Marrakech. ECOCERT, USDA Organic, COA, envío mundial.",
       twitterTitle: "Aceite de Argán al Por Mayor | Granel y Marca Blanca de Marruecos",
       twitterDescription:
-        "Aceite de argán marroquí 100 % puro, prensado en frío. ECOCERT, USDA Organic, bidones a granel, marca blanca, salida de fábrica en Agadir.",
+        "Aceite de argán marroquí 100 % puro, prensado en frío. ECOCERT, USDA Organic, bidones a granel, marca blanca, salida de fábrica en Marrakech.",
     },
     about: {
       title: "Proveedor de Aceite de Argán en Marruecos | Cooperativas Agadir",
       description:
-        "Proveedor mayorista de aceite de argán marroquí en Agadir. Aceite a granel directo de cooperativas bereberes de Souss-Massa, certificado ECOCERT y USDA Organic.",
+        "Proveedor mayorista de aceite de argán marroquí en Marrakech. Aceite a granel directo de cooperativas bereberes de Souss-Massa, certificado ECOCERT y USDA Organic.",
       keywords: [
         "proveedor aceite de argan Marruecos",
         "aceite de argan mayorista Agadir",
@@ -66,7 +66,7 @@ export const es: Dictionary = {
         "Aceite de argán al por mayor directo de cooperativas bereberes en Souss-Massa. Aceite cosmético y alimentario a granel, marca blanca, ECOCERT, USDA y exportación.",
       twitterTitle: "Proveedor Aceite de Argán Marruecos | Cooperativas Agadir",
       twitterDescription:
-        "Aceite de argán al por mayor directo de fábrica en Agadir. Bidones a granel, marca blanca, certificaciones ECOCERT y USDA Organic.",
+        "Aceite de argán al por mayor directo de fábrica en Marrakech. Bidones a granel, marca blanca, certificaciones ECOCERT y USDA Organic.",
     },
     products: {
       title: "Aceite de Argán a Granel y Mayorista | Cosmético y Ecológico",
@@ -103,7 +103,7 @@ export const es: Dictionary = {
       ],
       ogTitle: "Aceite de Argán Marca Blanca | Fabricación y Mayorista Marruecos",
       ogDescription:
-        "Servicio llave en mano de fabricación de marca blanca en Marruecos. Frascos de vidrio de lujo, etiquetado normativo, bajo MOQ, directo de fábrica en Agadir.",
+        "Servicio llave en mano de fabricación de marca blanca en Marruecos. Frascos de vidrio de lujo, etiquetado normativo, bajo MOQ, directo de fábrica en Marrakech.",
       twitterTitle: "Fabricación de Aceite de Argán Marca Blanca | Marruecos",
       twitterDescription:
         "Fabricación de aceite de argán marroquí de marca blanca y private label. Certificado ECOCERT, packaging premium y MOQ accesible.",
@@ -149,7 +149,7 @@ export const es: Dictionary = {
     contact: {
       title: "Comprar Aceite de Argán al Por Mayor | Presupuesto Exportación",
       description:
-        "Solicite precios de aceite de argán al por mayor desde Agadir. Bidones a granel, marca blanca, muestras, COA, ECOCERT y USDA Organic. Respuesta en 24 horas.",
+        "Solicite precios de aceite de argán al por mayor desde Marrakech. Bidones a granel, marca blanca, muestras, COA, ECOCERT y USDA Organic. Respuesta en 24 horas.",
       keywords: [
         "comprar aceite de argan al por mayor",
         "presupuesto aceite de argan wholesale",
@@ -159,7 +159,7 @@ export const es: Dictionary = {
       ],
       ogTitle: "Comprar Aceite de Argán al Por Mayor | Presupuesto Exportación",
       ogDescription:
-        "Contacte con nuestra oficina de exportación en Agadir, Marruecos. Cotizaciones rápidas en 24 horas para bidones a granel, IBC y pedidos de marca blanca.",
+        "Contacte con nuestra oficina de exportación en Marrakech, Marruecos. Cotizaciones rápidas en 24 horas para bidones a granel, IBC y pedidos de marca blanca.",
       twitterTitle: "Solicitar Presupuesto Aceite de Argán al Por Mayor | Agadir",
       twitterDescription:
         "Contacte a nuestro departamento comercial de exportación para pedidos a granel y marca blanca. Muestras rápidas y envíos a todo el mundo.",
@@ -215,7 +215,7 @@ export const es: Dictionary = {
     hero: {
       eyebrow: "Aceite de argán al por mayor • Granel y marca blanca desde Marruecos",
       h1: "Aceite de Argán Marroquí Premium al Por Mayor y Marca Blanca",
-      p1: "Aceite de argán 100 % puro, prensado en frío y sin refinar, al por mayor, directo de cooperativas de mujeres bereberes en la región de Souss-Massa. Suministramos a marcas B2B en EE. UU., UE, CCG y el mundo: aceite cosmético y alimentario a granel, llenado de marca blanca y exportación de fábrica en Agadir.",
+      p1: "Aceite de argán 100 % puro, prensado en frío y sin refinar, al por mayor, directo de cooperativas de mujeres bereberes en la región de Souss-Massa. Suministramos a marcas B2B en EE. UU., UE, CCG y el mundo: aceite cosmético y alimentario a granel, llenado de marca blanca y exportación de fábrica en Marrakech.",
       p2: "Cada lote sale con COA y FDS (MSDS), más certificados ECOCERT y USDA Organic si pide ecológico certificado. MOQ desde 5 litros, muestras disponibles, Incoterms EXW, FOB Agadir, CIF y DDP.",
       trustLabel: "Credenciales mayoristas",
       chips: [
@@ -232,7 +232,7 @@ export const es: Dictionary = {
     stats: [
       { strong: "100 %", label: "Aceite puro sin refinar" },
       { strong: "USDA & ECOCERT", label: "Ecológico certificado" },
-      { strong: "Salida de fábrica", label: "Agadir, Marruecos" },
+      { strong: "Salida de fábrica", label: "Marrakech, Marruecos" },
     ],
     benefits: {
       eyebrow: "El oro líquido de Marruecos",
@@ -319,7 +319,7 @@ export const es: Dictionary = {
     solutions: {
       eyebrow: "Logística global y SKU marca blanca",
       h2: "Suministro a granel y exportación en marca blanca",
-      lede: "Wholesale directo de fábrica en Agadir para EE. UU., UE, CCG y todo el mundo. Cotizamos EXW, FOB Agadir, CIF y DDP con COA, FDS/MSDS y documentos de origen en cada partida.",
+      lede: "Wholesale directo de fábrica en Marrakech para EE. UU., UE, CCG y todo el mundo. Cotizamos EXW, FOB Agadir, CIF y DDP con COA, FDS/MSDS y documentos de origen en cada partida.",
       imageAlt: "Línea cosmética ecológica marroquí y productos de aceite de argán marca blanca listos para exportar",
       badge: "Listo para exportar",
       h3: "Programas de suministro B2B a medida",
@@ -383,7 +383,7 @@ export const es: Dictionary = {
     },
     contact: {
       eyebrow: "Mesa de exportación B2B",
-      h2: "Compre aceite de argán al por mayor desde Agadir",
+      h2: "Compre aceite de argán al por mayor desde Marrakech",
       lede: "Pida presupuesto a granel, muestras o envasado de marca blanca. Expedimos aceite virgen prensado en frío con COA, FDS/MSDS, ECOCERT y USDA Organic, desde 5 litros hasta bidones e IBC.",
       pitch: "Aceite de argán al por mayor desde Marruecos: granel directo de fábrica y envasado en marca blanca para firmas cosméticas y culinarias.",
       terms: "Solicite condiciones EXW, FOB Agadir, CIF o DDP. Clientes habituales: laboratorios cosméticos, marcas de cuidado capilar, firmas private label, spas y mayoristas.",
@@ -410,12 +410,12 @@ export const es: Dictionary = {
     keywordsLabel: "Palabras clave SEO",
     footer: {
       blurb:
-        "Aceite de argán al por mayor desde Agadir: bidones, marca blanca, ECOCERT, USDA Organic, COA y FDS. Exportación cosmética y alimentaria a todo el mundo.",
+        "Aceite de argán al por mayor desde Marrakech: bidones, marca blanca, ECOCERT, USDA Organic, COA y FDS. Exportación cosmética y alimentaria a todo el mundo.",
       logoAlt: "Logo fabricante de aceite de argán al por mayor Marruecos",
       payment: "Métodos de pago",
       logistics: "Socios logísticos",
       contact: "Contacto exportación",
-      address: "Zona Industrial, Agadir, Marruecos",
+      address: "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Marruecos",
       rights: "Wholesale Argan Oil Morocco. Todos los derechos reservados.",
     },
     popup: {
@@ -433,8 +433,8 @@ export const es: Dictionary = {
   about: {
     hero: {
       eyebrow: "Sobre nosotros",
-      h1: "Proveedor de Aceite de Argán en Agadir, Marruecos",
-      lede: "Aceite de argán al por mayor directo de fábrica y de cooperativas bereberes en Souss-Massa. Aceite a granel cosmético y culinario, envasado de marca blanca, ECOCERT, USDA Organic y trámites de exportación desde Agadir.",
+      h1: "Proveedor de Aceite de Argán en Marrakech, Marruecos",
+      lede: "Aceite de argán al por mayor directo de fábrica y de cooperativas bereberes en Souss-Massa. Aceite a granel cosmético y culinario, envasado de marca blanca, ECOCERT, USDA Organic y trámites de exportación desde Marrakech.",
       primaryCta: "Contactar",
       secondaryCta: "Ver opciones a granel",
       imageAlt: "Semillas de argán y aceite de argán marroquí prensado en frío",
@@ -442,7 +442,7 @@ export const es: Dictionary = {
     facts: [
       { strong: "Prensado en frío", label: "Extracción mecánica sin calor" },
       { strong: "USDA y ECOCERT", label: "Certificación ecológica disponible" },
-      { strong: "Origen directo", label: "Cooperativas en Agadir, Marruecos" },
+      { strong: "Origen directo", label: "Cooperativas en Marrakech, Marruecos" },
       { strong: "Listo para exportar", label: "COA, FDS y documentos aduaneros" },
     ],
     heritage: {
@@ -528,7 +528,7 @@ export const es: Dictionary = {
         "Amenities para hoteles de lujo",
         "Distribuidores y mayoristas",
       ],
-      footnote: "Con nuestras instalaciones en Agadir, usted comercializa una gama de calidad superior con origen marroquí verificado.",
+      footnote: "Con nuestras instalaciones en Marrakech, usted comercializa una gama de calidad superior con origen marroquí verificado.",
     },
     market: {
       eyebrow: "Demanda Mundial Consolidada",
@@ -786,7 +786,7 @@ export const es: Dictionary = {
     hero: {
       eyebrow: "Centro de Información B2B",
       h1: "FAQ Aceite de Argán al Por Mayor",
-      lede: "Respuestas directas sobre pedidos a granel, envasado de marca blanca, certificados analíticos de laboratorio y opciones logísticas internacionales desde Agadir.",
+      lede: "Respuestas directas sobre pedidos a granel, envasado de marca blanca, certificados analíticos de laboratorio y opciones logísticas internacionales desde Marrakech.",
     },
     categories: {
       all: "Todas las Preguntas",
@@ -830,7 +830,7 @@ export const es: Dictionary = {
     hero: {
       eyebrow: "División de Exportación",
       h1: "Comprar Aceite de Argán al Por Mayor — Presupuestos",
-      lede: "Asóciese directamente con un productor y exportador marroquí en Agadir. Solicite cotizaciones de aceite a granel, catálogos de marca blanca, muestras, COA, FDS y certificados bio ECOCERT y USDA.",
+      lede: "Asóciese directamente con un productor y exportador marroquí en Marrakech. Solicite cotizaciones de aceite a granel, catálogos de marca blanca, muestras, COA, FDS y certificados bio ECOCERT y USDA.",
     },
     form: {
       title: "Solicitar Presupuesto B2B",
@@ -869,11 +869,11 @@ export const es: Dictionary = {
     },
     info: {
       title: "Canales Directos B2B",
-      lede: "¿Prefiere una respuesta inmediata? Hable directamente con nuestra sede de exportación en Agadir por nuestros canales comerciales:",
+      lede: "¿Prefiere una respuesta inmediata? Hable directamente con nuestra sede de exportación en Marrakech por nuestros canales comerciales:",
       whatsappLabel: "WhatsApp Business",
       emailLabel: "Consultas de Exportación",
       locationLabel: "Instalaciones de Exportación",
-      locationValue: "Zona Industrial, Agadir, Marruecos",
+      locationValue: "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Marruecos",
       hoursLabel: "Horario Comercial",
       hoursValue: "Lunes – Viernes: 8:00 – 18:00 (GMT+1)",
       whatsappCta: "Mensaje por WhatsApp",

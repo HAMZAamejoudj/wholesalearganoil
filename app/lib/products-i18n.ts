@@ -16,7 +16,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
       "Extraite mécaniquement à froid à partir d'amandons non torréfiés du sud-ouest marocain. Ce grade cosmétique haut de gamme conserve intacts la vitamine E et les acides gras essentiels — prêt pour sérums, soins capillaires et marques blanches.",
     metaTitle: "Huile d'Argan Pressée à Froid en Gros | Grade Cosmétique Vrac",
     metaDescription:
-      "Achetez de l'huile d'argan marocaine pressée à froid en gros. Qualité cosmétique non raffinée pour sérums et soins. COA, conditionnement direct usine d'Agadir.",
+      "Achetez de l'huile d'argan marocaine pressée à froid en gros. Qualité cosmétique non raffinée pour sérums et soins. COA, conditionnement direct usine de Marrakech.",
     keywords: [
       "huile argan gros",
       "huile argan pressee a froid vrac",
@@ -211,10 +211,10 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
     name: "Huile d'Argan en Vrac (Fûts & IBC)",
     h1: "Huile d'Argan en Vrac Industriel en Gros",
     lede:
-      "Approvisionnement direct pour marques cosmétiques et usines de fabrication. Conditionnements en jerrycans de 25L, fûts métalliques de 200L et conteneurs IBC de 1 000L au départ d'Agadir.",
+      "Approvisionnement direct pour marques cosmétiques et usines de fabrication. Conditionnements en jerrycans de 25L, fûts métalliques de 200L et conteneurs IBC de 1 000L au départ de Marrakech.",
     metaTitle: "Huile d'Argan en Vrac Industriel | Fûts 200L et Cuves IBC Maroc",
     metaDescription:
-      "Fournisseur d'huile d'argan en vrac industriel. Fûts de 200L et conteneurs IBC 1000L. Expédition maritime et aérienne mondiale depuis Agadir.",
+      "Fournisseur d'huile d'argan en vrac industriel. Fûts de 200L et conteneurs IBC 1000L. Expédition maritime et aérienne mondiale depuis Marrakech.",
     keywords: ["huile argan vrac", "futs huile argan 200l", "cuves ibc argan", "huile argan usine maroc"],
     facts: [
       { label: "Conditionnements", value: "25L, 200L et IBC 1000L" },
@@ -391,7 +391,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
       "Huile d'argan cosmétique pure pressée à froid, conditionnée sous votre marque. Flacons compte-gouttes verre 30ml, 50ml et 100ml avec bouchons dorés, bambou ou noir mat. Certificat d'analyse pour chaque lot.",
     metaTitle: "Huile d'Argan 100% Pure Marque Blanche | Vrac & Flacons",
     metaDescription:
-      "Huile d'argan marocaine 100% pure marque blanche. Flacons compte-gouttes 30ml, 50ml, 100ml. MOQ dès 100 unités. Export direct Agadir avec COA.",
+      "Huile d'argan marocaine 100% pure marque blanche. Flacons compte-gouttes 30ml, 50ml, 100ml. MOQ dès 100 unités. Export direct Marrakech avec COA.",
     keywords: [
       "huile argan pure marque blanche",
       "flacon pipette huile argan gros",
@@ -509,7 +509,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
     ],
     ctaTitle: "Lancez votre gamme d'huile d'argan personnalisée",
     ctaDescription:
-      "Demandez vos échantillons et votre devis de conditionnement sur mesure auprès de nos équipes à Agadir.",
+      "Demandez vos échantillons et votre devis de conditionnement sur mesure auprès de nos équipes à Marrakech.",
   },
   "argan-hair-treatment-serum": {
     chip: "Soin Cheveux",
@@ -1113,7 +1113,7 @@ const ES_PRODUCTS: Record<string, ProductLocalization> = {
       "Prensado mecánicamente en frío a partir de semillas crudas en el suroeste de Marruecos. Grado cosmético virgen con vitamina E y ácidos grasos intactos para sérums y cosmética profesional.",
     metaTitle: "Aceite de Argán Prensado en Frío al Por Mayor | Grado Cosmético",
     metaDescription:
-      "Compre aceite de argán marroquí prensado en frío al por mayor. Calidad cosmética sin refinar para sérums y cabello. COA directo de fábrica en Agadir.",
+      "Compre aceite de argán marroquí prensado en frío al por mayor. Calidad cosmética sin refinar para sérums y cabello. COA directo de fábrica en Marrakech.",
     keywords: [
       "aceite argan por mayor",
       "aceite argan prensado en frio a granel",
@@ -1177,7 +1177,7 @@ const ES_PRODUCTS: Record<string, ProductLocalization> = {
       "Suministro de aceite de argán ecológico certificado para laboratorios y marcas cosméticas con estándares exigentes.",
     metaTitle: "Aceite de Argán Ecológico al Por Mayor | ECOCERT y USDA Marruecos",
     metaDescription:
-      "Compre aceite de argán ecológico certificado al por mayor. Sellos ECOCERT y USDA Organic, bidones directos desde Agadir.",
+      "Compre aceite de argán ecológico certificado al por mayor. Sellos ECOCERT y USDA Organic, bidones directos desde Marrakech.",
     keywords: ["aceite argan ecologico", "aceite argan bio por mayor", "aceite argan ecocert"],
     facts: [
       { label: "Certificación", value: "ECOCERT Greenlife y USDA Organic" },
@@ -1226,7 +1226,7 @@ const ES_PRODUCTS: Record<string, ProductLocalization> = {
     name: "Aceite de Argán a Granel (Bidones e IBC)",
     h1: "Aceite de Argán a Granel Industrial al Por Mayor",
     lede:
-      "Suministro directo para fabricantes y marcas en bidones de 25L, 200L y contenedores IBC de 1.000L desde Agadir.",
+      "Suministro directo para fabricantes y marcas en bidones de 25L, 200L y contenedores IBC de 1.000L desde Marrakech.",
     metaTitle: "Aceite de Argán a Granel Industrial | Bidones 200L e IBC Marruecos",
     metaDescription:
       "Exportador de aceite de argán a granel. Bidones de 200L y contenedores IBC de 1000L con envíos marítimos y aéreos a todo el mundo.",
@@ -1386,7 +1386,7 @@ const ES_PRODUCTS: Record<string, ProductLocalization> = {
       "Aceite de argán cosmético puro prensado en frío, envasado para su marca. Frascos gotero de 30ml, 50ml y 100ml con acabados en bambú, oro o negro mate. Certificado de análisis por lote.",
     metaTitle: "Aceite de Argán 100% Puro Marca Blanca | Mayorista y Frascos",
     metaDescription:
-      "Aceite de argán 100% puro para marca blanca. Frascos gotero 30ml, 50ml, 100ml. MOQ desde 100 unidades. Exportación directa desde Agadir con COA.",
+      "Aceite de argán 100% puro para marca blanca. Frascos gotero 30ml, 50ml, 100ml. MOQ desde 100 unidades. Exportación directa desde Marrakech con COA.",
     keywords: [
       "aceite argan puro marca blanca",
       "frascos gotero argan mayorista",
@@ -1435,7 +1435,7 @@ const ES_PRODUCTS: Record<string, ProductLocalization> = {
     processTitle: "Proceso de envasado y personalización",
     processIntro:
       "Desde la prensa mecánica hasta cajas retail listas para exportar.",
-    processImageAlt: "Línea de envasado cosmético de aceite de argán en Agadir",
+    processImageAlt: "Línea de envasado cosmético de aceite de argán en Marrakech",
     process: [
       {
         title: "Selección de almendras",
@@ -1503,7 +1503,7 @@ const ES_PRODUCTS: Record<string, ProductLocalization> = {
     ],
     ctaTitle: "Lance su propia línea de aceite de argán",
     ctaDescription:
-      "Solicite muestras y cotice el envasado personalizado con nuestro equipo de exportación en Agadir.",
+      "Solicite muestras y cotice el envasado personalizado con nuestro equipo de exportación en Marrakech.",
   },
   "argan-hair-treatment-serum": {
     chip: "Cuidado Capilar",
@@ -2108,7 +2108,7 @@ const AR_PRODUCTS: Record<string, ProductLocalization> = {
       "معصور ميكانيكياً على البارد من لوز الأركان الخام غير المحمص في جنوب غرب المغرب. هذا الصنف التجميلي الفاخر يحافظ على فيتامين E والأحماض الدهنية الأساسية دون أي معالجة حرارية — جاهز للسيرومات ومستحضرات العناية بالشعر والعلامات الخاصة.",
     metaTitle: "زيت أركان معصور على البارد بالجملة | جودة تجميلية خام بالبراميل",
     metaDescription:
-      "اشترِ زيت أركان مغربي معصور على البارد بالجملة. درجة تجميلية بكر غير مكررة للسيرومات ومستحضرات التجميل. شهادات تحليل COA وتعبئة مباشرة من المصنع بأكادير.",
+      "اشترِ زيت أركان مغربي معصور على البارد بالجملة. درجة تجميلية بكر غير مكررة للسيرومات ومستحضرات التجميل. شهادات تحليل COA وتعبئة مباشرة من المصنع بمراكش.",
     keywords: [
       "زيت اركان بالجملة",
       "زيت اركان معصور على البارد",
@@ -2190,7 +2190,7 @@ const AR_PRODUCTS: Record<string, ProductLocalization> = {
       "توريد زيت الأركان العضوي النقي لمختبرات التجميل والمستوردين مع توفير شهادات المعاملات الرسمية وتتبع كامل لمصدر الزيت.",
     metaTitle: "زيت أركان عضوي معتمد بالجملة | ECOCERT و USDA المغرب",
     metaDescription:
-      "اشترِ زيت أركان عضوي معتمد بالجملة من المغرب. شهادات ECOCERT و USDA Organic، براميل وخزانات للتصدير المباشر من أكادير.",
+      "اشترِ زيت أركان عضوي معتمد بالجملة من المغرب. شهادات ECOCERT و USDA Organic، براميل وخزانات للتصدير المباشر من مراكش.",
     keywords: ["زيت اركان عضوي", "زيت اركان ايكوسيرت", "زيت اركان usda organic بالجملة"],
     facts: [
       { label: "الشهادات", value: "ECOCERT Greenlife و USDA Organic" },
@@ -2239,7 +2239,7 @@ const AR_PRODUCTS: Record<string, ProductLocalization> = {
     name: "زيت الأركان بالكميات الكبيرة (براميل وخزانات)",
     h1: "زيت الأركان المغربي بالبراميل والكميات الصناعية بالجملة",
     lede:
-      "توريد مباشر لمصانع وماركات التجميل في عبوات 25 لتر، براميل معدنية 200 لتر، وخزانات IBC سعة 1,000 لتر مباشرة من أكادير.",
+      "توريد مباشر لمصانع وماركات التجميل في عبوات 25 لتر، براميل معدنية 200 لتر، وخزانات IBC سعة 1,000 لتر مباشرة من مراكش.",
     metaTitle: "زيت أركان بالبراميل والكميات الكبيرة | براميل 200 لتر وخزانات المغرب",
     metaDescription:
       "مورد زيت أركان بالبراميل الصناعية والكميات الكبيرة. براميل 200 لتر وخزانات 1000 لتر مع شحن بحري وجوي سريع لجميع دول العالم.",
@@ -2399,7 +2399,7 @@ const AR_PRODUCTS: Record<string, ProductLocalization> = {
       "زيت أركان مغربي تجميلي نقي 100% معصور على البارد وجاهز للتعبئة باسم علامتك التجارية. عبوات زجاجية مع قطارة بأحجام 30 مل، 50 مل و100 مل مع شهادة تحليل مخبري لكل دفعة.",
     metaTitle: "زيت أركان نقي 100% علامة خاصة | توريد بالجملة",
     metaDescription:
-      "زيت أركان مغربي نقي 100% للعلامات الخاصة. عبوات قطارة 30 و50 و100 مل. حد أدنى 100 عبوة. تصدير مباشر من أكادير مع شهادة تحليل.",
+      "زيت أركان مغربي نقي 100% للعلامات الخاصة. عبوات قطارة 30 و50 و100 مل. حد أدنى 100 عبوة. تصدير مباشر من مراكش مع شهادة تحليل.",
     keywords: [
       "زيت اركان نقي علامة خاصة",
       "زيت اركان للوجه بالجملة",
@@ -2448,7 +2448,7 @@ const AR_PRODUCTS: Record<string, ProductLocalization> = {
     ],
     processTitle: "مراحل التعبئة والتخصيص لعلامتك",
     processIntro:
-      "من معاصر التعاونيات بأكادير حتى علب البيع بالتجزئة الجاهزة للتصدير.",
+      "من معاصر التعاونيات بمراكش حتى علب البيع بالتجزئة الجاهزة للتصدير.",
     processImageAlt: "خط تعبئة وتغليف مستحضرات زيت الأركان بالمغرب",
     process: [
       {
@@ -2517,7 +2517,7 @@ const AR_PRODUCTS: Record<string, ProductLocalization> = {
     ],
     ctaTitle: "أطلق علامتك الخاصة لزيت الأركان النقي",
     ctaDescription:
-      "اطلب عينات التجربة واستشر خبراء التصدير والتعبئة بمقرنا في أكادير.",
+      "اطلب عينات التجربة واستشر خبراء التصدير والتعبئة بمقرنا في مراكش.",
   },
   "argan-hair-treatment-serum": {
     chip: "عناية الشعر",
@@ -2995,7 +2995,7 @@ const AR_PRODUCTS: Record<string, ProductLocalization> = {
     name: "زيت أركان عضوي معتمد USDA للعلامة الخاصة",
     h1: "زيت أركان عضوي معتمد USDA وECOCERT بالجملة",
     lede:
-      "زيت أركان مغربي عضوي 100% حاصل على الاعتماد المزدوج الأمريكي USDA NOP والأوروبي ECOCERT Cosmos Organic. محصود من غابات الأركان المحمية ومعصور ميكانيكياً بأكادير. معبأ في زجاج بنفسجي واقٍ لشبكات التوزيع العالمية الصارمة.",
+      "زيت أركان مغربي عضوي 100% حاصل على الاعتماد المزدوج الأمريكي USDA NOP والأوروبي ECOCERT Cosmos Organic. محصود من غابات الأركان المحمية ومعصور ميكانيكياً بمراكش. معبأ في زجاج بنفسجي واقٍ لشبكات التوزيع العالمية الصارمة.",
     metaTitle: "زيت أركان عضوي USDA وECOCERT بالجملة | علامة خاصة معتمدة",
     metaDescription:
       "زيت أركان مغربي عضوي معتمد USDA وECOCERT بالجملة. عبوات 30 و50 و100 مل. تتبع كامل للتعاونيات. حد أدنى 200 عبوة مع الشهادة.",
@@ -3047,7 +3047,7 @@ const AR_PRODUCTS: Record<string, ProductLocalization> = {
     processTitle: "سلسلة التتبع والعصر العضوي",
     processIntro:
       "خطوط عصر مخصصة ونظام تعبئة في زجاج بيوفوتوني واقٍ.",
-    processImageAlt: "إنتاج وفحص زيت الأركان العضوي بأكادير",
+    processImageAlt: "إنتاج وفحص زيت الأركان العضوي بمراكش",
     process: [
       {
         title: "حصاد من غابات معتمدة",

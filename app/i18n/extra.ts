@@ -15,9 +15,6 @@ export type ExtraCopy = {
     chips: string[];
     primaryCta: string;
     secondaryCta: string;
-    whatsappCta: string;
-    floatTop: { title: string; body: string };
-    floatBottom: { title: string; body: string };
     stats: { value: string; label: string }[];
     imageAlts: [string, string, string];
   };
@@ -58,16 +55,13 @@ export type ExtraCopy = {
 
 const en: ExtraCopy = {
   hero: {
-    eyebrow: "Argan oil wholesale supplier • Agadir, Morocco",
+    eyebrow: "Argan oil wholesale supplier • Morocco",
     h1Lead: "Moroccan Argan Oil Wholesale",
     h1Accent: "Bulk & Private Label, Factory-Direct",
-    lede: "100% pure, cold-pressed argan oil pressed in our own facility in the Souss-Massa region — the only place on earth where the argan tree grows. Cosmetic and culinary grades from 30 ml dropper bottles to 1,000 L IBC totes, with a COA on every batch and ECOCERT / USDA Organic lots on request.",
+    lede: "100% pure, cold-pressed argan oil from the Souss-Massa region — the only place on earth where the argan tree grows. Cosmetic and culinary grades from 30 ml dropper bottles to 1,000 L IBC totes, with a COA on every batch and ECOCERT / USDA Organic lots on request.",
     chips: ["Cold-pressed & unrefined", "ECOCERT & USDA Organic", "COA + SDS every batch", "MOQ from 5 L", "Ships worldwide"],
     primaryCta: "Get a wholesale quote",
     secondaryCta: "See packaging formats",
-    whatsappCta: "WhatsApp export desk",
-    floatTop: { title: "Pressed in Agadir", body: "Own cold-press & filling line" },
-    floatBottom: { title: "COA on every lot", body: "Acidity, peroxide, fatty acids" },
     stats: [
       { value: "30 ml → 1,000 L", label: "Packaging range" },
       { value: "5 L", label: "Minimum order" },
@@ -76,14 +70,14 @@ const en: ExtraCopy = {
     ],
     imageAlts: [
       "Hundreds of amber dropper bottles filled with pure Moroccan argan oil ready for wholesale",
-      "1000 liter IBC container of bulk argan oil on a pallet in our Agadir facility",
+      "1000 liter IBC container of bulk argan oil on a pallet in our Marrakech facility",
       "Hydraulic cold press used to extract argan oil in Morocco",
     ],
   },
   gallery: {
     eyebrow: "Inside our facility",
     h2: "From Argan Kernel to Export Container",
-    lede: "Real photos from our production in Agadir. We control every step — kernel sorting, cold pressing, filtration, filling and export packing — so you get consistent, traceable argan oil with no middlemen.",
+    lede: "Real photos from our production in Marrakech. We control every step — kernel sorting, cold pressing, filtration, filling and export packing — so you get consistent, traceable argan oil with no middlemen.",
     items: [
       { title: "Hand-sorted kernels", body: "Argan kernels are cracked and sorted by hand by women's cooperatives in Souss-Massa.", alt: "Hands sorting argan kernels in a traditional basket" },
       { title: "Mechanical cold press", body: "Kernels are pressed mechanically below 40 °C — no heat, no solvents, no refining.", alt: "Hydraulic cold press for argan oil extraction" },
@@ -147,7 +141,7 @@ const en: ExtraCopy = {
     lede: "Short, clear answers for importers, brands and formulators.",
     items: [
       { q: "What is the minimum order quantity (MOQ) for wholesale argan oil?", a: "Our MOQ starts at 5 liters for bulk cosmetic or culinary argan oil. Private label orders are quoted by bottle size and quantity, and prices per liter decrease as volume increases (jerrycans, 200 L drums, 1,000 L IBC totes)." },
-      { q: "Where does your argan oil come from?", a: "Our argan oil is produced in Agadir, in the Souss-Massa region of south-west Morocco — the only region where the argan tree (Argania spinosa) grows naturally, protected since 1998 as a UNESCO Biosphere Reserve. Kernels are sourced from local women's cooperatives." },
+      { q: "Where does your argan oil come from?", a: "We are based in Marrakech, Morocco, and our argan kernels come from the Souss-Massa region of south-west Morocco — the only region where the argan tree (Argania spinosa) grows naturally, protected since 1998 as a UNESCO Biosphere Reserve. Kernels are sourced from local women's cooperatives." },
       { q: "Is your argan oil 100% pure?", a: "Yes. It is mechanically cold-pressed, unrefined and never diluted with other oils. Each batch is tested and shipped with a Certificate of Analysis showing acidity, peroxide value and fatty-acid profile, which confirms authenticity." },
       { q: "Which documents do you provide with each order?", a: "Certificate of Analysis (COA), Safety Data Sheet (SDS/MSDS), certificate of origin, commercial invoice and packing list. Certified organic lots include ECOCERT / USDA Organic documentation." },
       { q: "What packaging sizes are available?", a: "From 30–100 ml dropper bottles for private label, to 1 L bottles, 5–25 L jerrycans, 200 L drums and 1,000 L IBC totes." },
@@ -162,16 +156,13 @@ const en: ExtraCopy = {
 
 const fr: ExtraCopy = {
   hero: {
-    eyebrow: "Fournisseur d'huile d'argan en gros • Agadir, Maroc",
+    eyebrow: "Fournisseur d'huile d'argan en gros • Maroc",
     h1Lead: "Huile d'Argan du Maroc en Gros",
     h1Accent: "Vrac & Marque Blanche, Direct Usine",
-    lede: "Huile d'argan 100 % pure, pressée à froid dans notre propre unité de la région Souss-Massa — le seul endroit au monde où pousse l'arganier. Qualités cosmétique et alimentaire, du flacon compte-gouttes de 30 ml à la cuve IBC de 1 000 L, avec un COA pour chaque lot et des lots ECOCERT / USDA Organic sur demande.",
+    lede: "Huile d'argan 100 % pure, pressée à froid, issue de la région Souss-Massa — le seul endroit au monde où pousse l'arganier. Qualités cosmétique et alimentaire, du flacon compte-gouttes de 30 ml à la cuve IBC de 1 000 L, avec un COA pour chaque lot et des lots ECOCERT / USDA Organic sur demande.",
     chips: ["Pressée à froid & non raffinée", "ECOCERT & USDA Organic", "COA + FDS par lot", "MOQ dès 5 L", "Expédition mondiale"],
     primaryCta: "Demander un devis",
     secondaryCta: "Voir les conditionnements",
-    whatsappCta: "WhatsApp export",
-    floatTop: { title: "Pressée à Agadir", body: "Notre propre ligne de pressage & remplissage" },
-    floatBottom: { title: "COA pour chaque lot", body: "Acidité, peroxyde, acides gras" },
     stats: [
       { value: "30 ml → 1 000 L", label: "Conditionnements" },
       { value: "5 L", label: "Commande minimum" },
@@ -180,14 +171,14 @@ const fr: ExtraCopy = {
     ],
     imageAlts: [
       "Centaines de flacons compte-gouttes ambrés remplis d'huile d'argan pure du Maroc",
-      "Cuve IBC de 1000 litres d'huile d'argan en vrac sur palette à Agadir",
+      "Cuve IBC de 1000 litres d'huile d'argan en vrac sur palette à Marrakech",
       "Presse hydraulique à froid pour l'extraction de l'huile d'argan au Maroc",
     ],
   },
   gallery: {
     eyebrow: "Dans notre unité",
     h2: "De l'Amande d'Argan au Conteneur Export",
-    lede: "Photos réelles de notre production à Agadir. Nous maîtrisons chaque étape — tri des amandes, pressage à froid, filtration, remplissage et emballage export — pour une huile constante, traçable et sans intermédiaires.",
+    lede: "Photos réelles de notre production à Marrakech. Nous maîtrisons chaque étape — tri des amandes, pressage à froid, filtration, remplissage et emballage export — pour une huile constante, traçable et sans intermédiaires.",
     items: [
       { title: "Amandes triées à la main", body: "Les amandes d'argan sont concassées et triées à la main par des coopératives féminines du Souss-Massa.", alt: "Mains triant des amandes d'argan dans un panier traditionnel" },
       { title: "Pressage mécanique à froid", body: "Les amandes sont pressées mécaniquement sous 40 °C — sans chaleur, sans solvant, sans raffinage.", alt: "Presse hydraulique à froid pour huile d'argan" },
@@ -251,7 +242,7 @@ const fr: ExtraCopy = {
     lede: "Des réponses courtes et claires pour importateurs, marques et formulateurs.",
     items: [
       { q: "Quelle est la quantité minimum de commande (MOQ) ?", a: "Notre MOQ commence à 5 litres pour l'huile d'argan cosmétique ou alimentaire en vrac. Les commandes en marque blanche sont chiffrées selon la taille et la quantité de flacons, et le prix au litre baisse avec le volume (bidons, fûts de 200 L, IBC de 1 000 L)." },
-      { q: "D'où vient votre huile d'argan ?", a: "Notre huile est produite à Agadir, dans la région Souss-Massa au sud-ouest du Maroc — la seule région où l'arganier (Argania spinosa) pousse naturellement, protégée depuis 1998 comme Réserve de biosphère de l'UNESCO. Les amandes proviennent de coopératives féminines locales." },
+      { q: "D'où vient votre huile d'argan ?", a: "Nous sommes basés à Marrakech, au Maroc, et nos amandes d'argan proviennent de la région Souss-Massa au sud-ouest du Maroc — la seule région où l'arganier (Argania spinosa) pousse naturellement, protégée depuis 1998 comme Réserve de biosphère de l'UNESCO. Les amandes proviennent de coopératives féminines locales." },
       { q: "Votre huile d'argan est-elle 100 % pure ?", a: "Oui. Elle est pressée mécaniquement à froid, non raffinée et jamais mélangée à d'autres huiles. Chaque lot est analysé et livré avec un certificat d'analyse (acidité, peroxyde, profil en acides gras) qui confirme son authenticité." },
       { q: "Quels documents fournissez-vous ?", a: "Certificat d'analyse (COA), fiche de données de sécurité (FDS/MSDS), certificat d'origine, facture commerciale et liste de colisage. Les lots bio incluent les documents ECOCERT / USDA Organic." },
       { q: "Quels conditionnements sont disponibles ?", a: "Des flacons compte-gouttes de 30–100 ml pour la marque blanche aux bouteilles de 1 L, bidons de 5–25 L, fûts de 200 L et cuves IBC de 1 000 L." },
@@ -266,16 +257,13 @@ const fr: ExtraCopy = {
 
 const es: ExtraCopy = {
   hero: {
-    eyebrow: "Proveedor de aceite de argán al por mayor • Agadir, Marruecos",
+    eyebrow: "Proveedor de aceite de argán al por mayor • Marruecos",
     h1Lead: "Aceite de Argán Marroquí al por Mayor",
     h1Accent: "Granel y Marca Blanca, Directo de Fábrica",
-    lede: "Aceite de argán 100 % puro, prensado en frío en nuestra propia planta de la región Souss-Massa — el único lugar del mundo donde crece el árbol de argán. Grado cosmético y alimentario, desde frascos cuentagotas de 30 ml hasta contenedores IBC de 1.000 L, con COA en cada lote y lotes ECOCERT / USDA Organic bajo pedido.",
+    lede: "Aceite de argán 100 % puro, prensado en frío, procedente de la región Souss-Massa — el único lugar del mundo donde crece el árbol de argán. Grado cosmético y alimentario, desde frascos cuentagotas de 30 ml hasta contenedores IBC de 1.000 L, con COA en cada lote y lotes ECOCERT / USDA Organic bajo pedido.",
     chips: ["Prensado en frío y sin refinar", "ECOCERT y USDA Organic", "COA + FDS por lote", "Pedido mínimo 5 L", "Envíos a todo el mundo"],
     primaryCta: "Solicitar cotización",
     secondaryCta: "Ver formatos de envase",
-    whatsappCta: "WhatsApp exportación",
-    floatTop: { title: "Prensado en Agadir", body: "Línea propia de prensado y llenado" },
-    floatBottom: { title: "COA en cada lote", body: "Acidez, peróxidos, ácidos grasos" },
     stats: [
       { value: "30 ml → 1.000 L", label: "Formatos" },
       { value: "5 L", label: "Pedido mínimo" },
@@ -284,14 +272,14 @@ const es: ExtraCopy = {
     ],
     imageAlts: [
       "Cientos de frascos cuentagotas ámbar con aceite de argán puro de Marruecos",
-      "Contenedor IBC de 1000 litros de aceite de argán a granel en Agadir",
+      "Contenedor IBC de 1000 litros de aceite de argán a granel en Marrakech",
       "Prensa hidráulica en frío para extraer aceite de argán en Marruecos",
     ],
   },
   gallery: {
     eyebrow: "Dentro de nuestra planta",
     h2: "De la Almendra de Argán al Contenedor de Exportación",
-    lede: "Fotos reales de nuestra producción en Agadir. Controlamos cada etapa — selección, prensado en frío, filtrado, llenado y embalaje — para un aceite constante, trazable y sin intermediarios.",
+    lede: "Fotos reales de nuestra producción en Marrakech. Controlamos cada etapa — selección, prensado en frío, filtrado, llenado y embalaje — para un aceite constante, trazable y sin intermediarios.",
     items: [
       { title: "Almendras seleccionadas a mano", body: "Las almendras se parten y seleccionan a mano en cooperativas de mujeres del Souss-Massa.", alt: "Manos seleccionando almendras de argán en una cesta tradicional" },
       { title: "Prensado mecánico en frío", body: "Prensado mecánico por debajo de 40 °C — sin calor, sin disolventes, sin refinar.", alt: "Prensa hidráulica en frío para aceite de argán" },
@@ -355,7 +343,7 @@ const es: ExtraCopy = {
     lede: "Respuestas breves y claras para importadores, marcas y formuladores.",
     items: [
       { q: "¿Cuál es el pedido mínimo (MOQ) de aceite de argán al por mayor?", a: "Nuestro pedido mínimo es de 5 litros para aceite de argán cosmético o alimentario a granel. Los pedidos de marca blanca se cotizan según tamaño y cantidad de frascos, y el precio por litro baja con el volumen (garrafas, bidones de 200 L, IBC de 1.000 L)." },
-      { q: "¿De dónde procede su aceite de argán?", a: "Se produce en Agadir, en la región Souss-Massa del suroeste de Marruecos — la única región donde el argán (Argania spinosa) crece de forma natural, protegida desde 1998 como Reserva de la Biosfera de la UNESCO. Las almendras proceden de cooperativas de mujeres locales." },
+      { q: "¿De dónde procede su aceite de argán?", a: "Estamos en Marrakech, Marruecos, y nuestras almendras de argán proceden de la región Souss-Massa, en el suroeste de Marruecos — la única región donde el argán (Argania spinosa) crece de forma natural, protegida desde 1998 como Reserva de la Biosfera de la UNESCO. Las almendras proceden de cooperativas de mujeres locales." },
       { q: "¿Es su aceite de argán 100 % puro?", a: "Sí. Se prensa mecánicamente en frío, sin refinar y nunca se mezcla con otros aceites. Cada lote se analiza y se envía con un certificado de análisis (acidez, peróxidos, perfil de ácidos grasos) que confirma su autenticidad." },
       { q: "¿Qué documentos entregan con cada pedido?", a: "Certificado de análisis (COA), ficha de datos de seguridad (FDS/MSDS), certificado de origen, factura comercial y lista de empaque. Los lotes ecológicos incluyen documentación ECOCERT / USDA Organic." },
       { q: "¿Qué tamaños de envase hay disponibles?", a: "Desde frascos cuentagotas de 30–100 ml para marca blanca hasta botellas de 1 L, garrafas de 5–25 L, bidones de 200 L y contenedores IBC de 1.000 L." },
@@ -370,16 +358,13 @@ const es: ExtraCopy = {
 
 const ar: ExtraCopy = {
   hero: {
-    eyebrow: "مورد زيت الأركان بالجملة • أكادير، المغرب",
+    eyebrow: "مورد زيت الأركان بالجملة • المغرب",
     h1Lead: "زيت الأركان المغربي بالجملة",
     h1Accent: "بالكميات الكبيرة وبعلامتك الخاصة، مباشرة من المصنع",
-    lede: "زيت أركان نقي 100٪ معصور على البارد في وحدتنا الخاصة بجهة سوس ماسة — المكان الوحيد في العالم الذي تنمو فيه شجرة الأركان. درجة تجميلية وغذائية، من قنينات القطارة 30 مل إلى حاويات IBC سعة 1000 لتر، مع شهادة تحليل COA لكل دفعة ودفعات عضوية ECOCERT / USDA عند الطلب.",
+    lede: "زيت أركان نقي 100٪ معصور على البارد من جهة سوس ماسة — المكان الوحيد في العالم الذي تنمو فيه شجرة الأركان. درجة تجميلية وغذائية، من قنينات القطارة 30 مل إلى حاويات IBC سعة 1000 لتر، مع شهادة تحليل COA لكل دفعة ودفعات عضوية ECOCERT / USDA عند الطلب.",
     chips: ["معصور على البارد وغير مكرر", "ECOCERT و USDA عضوي", "COA و SDS لكل دفعة", "الحد الأدنى 5 لترات", "شحن لجميع الدول"],
     primaryCta: "اطلب عرض سعر",
     secondaryCta: "أحجام التعبئة",
-    whatsappCta: "واتساب قسم التصدير",
-    floatTop: { title: "معصور في أكادير", body: "خط عصر وتعبئة خاص بنا" },
-    floatBottom: { title: "شهادة تحليل لكل دفعة", body: "الحموضة، البيروكسيد، الأحماض الدهنية" },
     stats: [
       { value: "30 مل ← 1000 لتر", label: "أحجام التعبئة" },
       { value: "5 لترات", label: "الحد الأدنى للطلب" },
@@ -388,14 +373,14 @@ const ar: ExtraCopy = {
     ],
     imageAlts: [
       "مئات قنينات القطارة الكهرمانية المعبأة بزيت الأركان المغربي النقي",
-      "حاوية IBC سعة 1000 لتر من زيت الأركان بالجملة في أكادير",
+      "حاوية IBC سعة 1000 لتر من زيت الأركان بالجملة في مراكش",
       "مكبس هيدروليكي على البارد لاستخراج زيت الأركان في المغرب",
     ],
   },
   gallery: {
     eyebrow: "داخل وحدتنا",
     h2: "من لوز الأركان إلى حاوية التصدير",
-    lede: "صور حقيقية من إنتاجنا في أكادير. نتحكم في كل مرحلة — فرز اللوز، العصر على البارد، الترشيح، التعبئة وتغليف التصدير — لتحصل على زيت ثابت الجودة وقابل للتتبع دون وسطاء.",
+    lede: "صور حقيقية من إنتاجنا في مراكش. نتحكم في كل مرحلة — فرز اللوز، العصر على البارد، الترشيح، التعبئة وتغليف التصدير — لتحصل على زيت ثابت الجودة وقابل للتتبع دون وسطاء.",
     items: [
       { title: "لوز مفروز يدوياً", body: "تُكسَّر حبات الأركان وتُفرز يدوياً من طرف تعاونيات نسائية في سوس ماسة.", alt: "أيادٍ تفرز لوز الأركان في سلة تقليدية" },
       { title: "عصر ميكانيكي على البارد", body: "يُعصر اللوز ميكانيكياً تحت 40 درجة — دون حرارة أو مذيبات أو تكرير.", alt: "مكبس هيدروليكي على البارد لزيت الأركان" },
@@ -459,7 +444,7 @@ const ar: ExtraCopy = {
     lede: "أجوبة قصيرة وواضحة للمستوردين والعلامات التجارية والمصنّعين.",
     items: [
       { q: "ما هو الحد الأدنى للطلب (MOQ) لزيت الأركان بالجملة؟", a: "يبدأ الحد الأدنى من 5 لترات لزيت الأركان التجميلي أو الغذائي بالجملة. طلبات العلامة الخاصة تُسعَّر حسب حجم القنينة والكمية، وينخفض سعر اللتر كلما زادت الكمية (جراكن، براميل 200 لتر، حاويات IBC سعة 1000 لتر)." },
-      { q: "من أين يأتي زيت الأركان الخاص بكم؟", a: "يُنتج زيتنا في أكادير بجهة سوس ماسة جنوب غرب المغرب — المنطقة الوحيدة التي تنمو فيها شجرة الأركان طبيعياً، والمحمية منذ 1998 كمحمية للمحيط الحيوي من طرف اليونسكو. اللوز مصدره تعاونيات نسائية محلية." },
+      { q: "من أين يأتي زيت الأركان الخاص بكم؟", a: "مقرنا في مراكش بالمغرب، ولوز الأركان مصدره جهة سوس ماسة جنوب غرب المغرب — المنطقة الوحيدة التي تنمو فيها شجرة الأركان طبيعياً، والمحمية منذ 1998 كمحمية للمحيط الحيوي من طرف اليونسكو. اللوز مصدره تعاونيات نسائية محلية." },
       { q: "هل زيت الأركان لديكم نقي 100٪؟", a: "نعم. يُعصر ميكانيكياً على البارد، غير مكرر ولا يُخلط بأي زيت آخر. كل دفعة تُحلَّل وتُشحن مع شهادة تحليل (الحموضة، البيروكسيد، الأحماض الدهنية) تؤكد أصالته." },
       { q: "ما هي الوثائق المرفقة مع كل طلب؟", a: "شهادة التحليل (COA)، ورقة بيانات السلامة (SDS/MSDS)، شهادة المنشأ، الفاتورة التجارية وقائمة التعبئة. الدفعات العضوية تُرفق بوثائق ECOCERT / USDA." },
       { q: "ما هي أحجام التعبئة المتوفرة؟", a: "من قنينات القطارة 30–100 مل للعلامات الخاصة، إلى قنينات 1 لتر، جراكن 5–25 لتر، براميل 200 لتر وحاويات IBC سعة 1000 لتر." },

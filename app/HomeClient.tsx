@@ -150,14 +150,6 @@ export default function HomeClient({ locale, dict }: HomeClientProps) {
                 <a className="btn hero2__btn-light" href="#packaging">
                   {hero.secondaryCta}
                 </a>
-                <a
-                  className="hero2__wa"
-                  href="https://wa.me/212641517831"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <i className="fab fa-whatsapp" aria-hidden="true"></i> {hero.whatsappCta}
-                </a>
               </div>
             </div>
 
@@ -185,20 +177,6 @@ export default function HomeClient({ locale, dict }: HomeClientProps) {
                   width={675}
                   height={900}
                 />
-              </div>
-              <div className="hero2__float hero2__float--top">
-                <i className="fas fa-industry" aria-hidden="true"></i>
-                <div>
-                  <strong>{hero.floatTop.title}</strong>
-                  <span>{hero.floatTop.body}</span>
-                </div>
-              </div>
-              <div className="hero2__float hero2__float--bottom">
-                <i className="fas fa-vial" aria-hidden="true"></i>
-                <div>
-                  <strong>{hero.floatBottom.title}</strong>
-                  <span>{hero.floatBottom.body}</span>
-                </div>
               </div>
             </div>
           </div>

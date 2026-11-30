@@ -3,7 +3,7 @@ export const en = {
     // Backward compatibility for HomeClient
     title: "Argan Oil Wholesale | Bulk & Private Label | Morocco",
     description:
-      "Buy certified organic Moroccan argan oil wholesale. Cold-pressed bulk oil & private label from Agadir. ECOCERT, USDA Organic, COA. Worldwide export.",
+      "Buy certified organic Moroccan argan oil wholesale. Cold-pressed bulk oil & private label from Marrakech. ECOCERT, USDA Organic, COA. Worldwide export.",
     keywords: [
       "argan oil wholesale",
       "bulk argan oil",
@@ -18,16 +18,16 @@ export const en = {
     ],
     ogTitle: "Argan Oil Wholesale | Bulk & Private Label | Morocco",
     ogDescription:
-      "Certified organic Moroccan argan oil wholesale. Cold-pressed bulk and private label from Agadir. ECOCERT, USDA Organic, COA, worldwide shipping.",
+      "Certified organic Moroccan argan oil wholesale. Cold-pressed bulk and private label from Marrakech. ECOCERT, USDA Organic, COA, worldwide shipping.",
     twitterTitle: "Argan Oil Wholesale | Bulk & Private Label from Morocco",
     twitterDescription:
-      "100% pure cold-pressed Moroccan argan oil wholesale. ECOCERT, USDA Organic, bulk drums, private label, factory-direct from Agadir.",
+      "100% pure cold-pressed Moroccan argan oil wholesale. ECOCERT, USDA Organic, bulk drums, private label, factory-direct from Marrakech.",
 
     // Specific per-page SEO metadata
     home: {
       title: "Argan Oil Wholesale | Bulk & Private Label | Morocco",
       description:
-        "Buy certified organic Moroccan argan oil wholesale. Cold-pressed bulk oil & private label from Agadir. ECOCERT, USDA Organic, COA. Worldwide export.",
+        "Buy certified organic Moroccan argan oil wholesale. Cold-pressed bulk oil & private label from Marrakech. ECOCERT, USDA Organic, COA. Worldwide export.",
       keywords: [
         "argan oil wholesale",
         "bulk argan oil",
@@ -42,15 +42,15 @@ export const en = {
       ],
       ogTitle: "Argan Oil Wholesale | Bulk & Private Label | Morocco",
       ogDescription:
-        "Certified organic Moroccan argan oil wholesale. Cold-pressed bulk and private label from Agadir. ECOCERT, USDA Organic, COA, worldwide shipping.",
+        "Certified organic Moroccan argan oil wholesale. Cold-pressed bulk and private label from Marrakech. ECOCERT, USDA Organic, COA, worldwide shipping.",
       twitterTitle: "Argan Oil Wholesale | Bulk & Private Label from Morocco",
       twitterDescription:
-        "100% pure cold-pressed Moroccan argan oil wholesale. ECOCERT, USDA Organic, bulk drums, private label, factory-direct from Agadir.",
+        "100% pure cold-pressed Moroccan argan oil wholesale. ECOCERT, USDA Organic, bulk drums, private label, factory-direct from Marrakech.",
     },
     about: {
-      title: "Argan Oil Supplier Morocco | Direct from Agadir Cooperatives",
+      title: "Argan Oil Supplier Morocco | Direct from Marrakech Cooperatives",
       description:
-        "Moroccan argan oil wholesale supplier in Agadir. Factory-direct bulk oil, private label, ECOCERT and USDA Organic, sourced ethically from Berber cooperatives in Souss-Massa.",
+        "Moroccan argan oil wholesale supplier in Marrakech. Factory-direct bulk oil, private label, ECOCERT and USDA Organic, sourced ethically from Berber cooperatives in Souss-Massa.",
       keywords: [
         "argan oil supplier Morocco",
         "argan oil wholesale Agadir",
@@ -60,7 +60,7 @@ export const en = {
         "organic argan oil Morocco",
         "cosmetic grade argan oil supplier",
       ],
-      ogTitle: "Argan Oil Supplier Morocco | Direct from Agadir Cooperatives",
+      ogTitle: "Argan Oil Supplier Morocco | Direct from Marrakech Cooperatives",
       ogDescription:
         "Factory-direct argan oil wholesale from Berber cooperatives in Souss-Massa. Cosmetic and food-grade bulk oil, private label, ECOCERT, USDA Organic, and export documents.",
       twitterTitle: "Argan Oil Supplier Morocco | Agadir Cooperatives",
@@ -103,7 +103,7 @@ export const en = {
       ],
       ogTitle: "Private Label Argan Oil | White Label Wholesale Morocco",
       ogDescription:
-        "Turnkey private label argan oil manufacturing in Morocco. Premium glass bottles, custom boxes, compliant labeling, low MOQ, factory direct from Agadir.",
+        "Turnkey private label argan oil manufacturing in Morocco. Premium glass bottles, custom boxes, compliant labeling, low MOQ, factory direct from Marrakech.",
       twitterTitle: "Private Label Argan Oil Manufacturing | Morocco",
       twitterDescription:
         "Custom private label and white label Moroccan argan oil. ECOCERT certified, luxury packaging, low MOQ, shipped worldwide.",
@@ -149,7 +149,7 @@ export const en = {
     contact: {
       title: "Buy Argan Oil Wholesale | Request a Bulk Quote from Morocco",
       description:
-        "Request argan oil wholesale pricing from Agadir. Bulk drums, private label, samples, COA, ECOCERT and USDA Organic. WhatsApp and email quotes for USA, EU and worldwide.",
+        "Request argan oil wholesale pricing from Marrakech. Bulk drums, private label, samples, COA, ECOCERT and USDA Organic. WhatsApp and email quotes for USA, EU and worldwide.",
       keywords: [
         "buy argan oil wholesale",
         "argan oil wholesale quote",
@@ -159,8 +159,8 @@ export const en = {
       ],
       ogTitle: "Buy Argan Oil Wholesale | Request a Bulk Quote from Morocco",
       ogDescription:
-        "Connect with our export desk in Agadir, Morocco. Fast quotes for bulk drums, IBC totes, and custom private label orders within 24 hours.",
-      twitterTitle: "Request Wholesale Argan Oil Quote | Export Desk Agadir",
+        "Connect with our export desk in Marrakech, Morocco. Fast quotes for bulk drums, IBC totes, and custom private label orders within 24 hours.",
+      twitterTitle: "Request Wholesale Argan Oil Quote | Export Desk Marrakech",
       twitterDescription:
         "Contact our B2B commercial export desk for bulk argan oil and private label quotes. Fast sample kits and worldwide shipping.",
     },
@@ -215,7 +215,7 @@ export const en = {
     hero: {
       eyebrow: "Argan Oil Wholesale • Bulk & Private Label from Morocco",
       h1: "Premium Moroccan Argan Oil Wholesale & Private Label",
-      p1: "Source 100% pure, cold-pressed, unrefined argan oil wholesale directly from Berber women cooperatives in the Souss-Massa region. We supply B2B brands in the USA, EU, GCC and worldwide with cosmetic-grade and food-grade bulk oil, white-label filling, and factory-direct export from Agadir.",
+      p1: "Source 100% pure, cold-pressed, unrefined argan oil wholesale directly from Berber women cooperatives in the Souss-Massa region. We supply B2B brands in the USA, EU, GCC and worldwide with cosmetic-grade and food-grade bulk oil, white-label filling, and factory-direct export from Marrakech.",
       p2: "Every lot ships with COA and SDS (MSDS), plus ECOCERT and USDA Organic certificates when you order certified organic. Flexible MOQ from 5 liters, samples available, Incoterms EXW, FOB Agadir, CIF and DDP.",
       trustLabel: "Wholesale credentials",
       chips: [
@@ -232,7 +232,7 @@ export const en = {
     stats: [
       { strong: "100%", label: "Pure unrefined oil" },
       { strong: "USDA & ECOCERT", label: "Organic certified" },
-      { strong: "Factory Direct", label: "Agadir, Morocco" },
+      { strong: "Factory Direct", label: "Marrakech, Morocco" },
     ],
     benefits: {
       eyebrow: "Liquid Gold of Morocco",
@@ -319,7 +319,7 @@ export const en = {
     solutions: {
       eyebrow: "Global Logistics and Private Label SKU",
       h2: "Bulk Argan Oil Supply and Private Label Export",
-      lede: "Factory-direct wholesale from Agadir for USA, EU, GCC and worldwide buyers. We quote EXW, FOB Agadir, CIF and DDP with COA, SDS/MSDS and origin papers on every lot.",
+      lede: "Factory-direct wholesale from Marrakech for USA, EU, GCC and worldwide buyers. We quote EXW, FOB Agadir, CIF and DDP with COA, SDS/MSDS and origin papers on every lot.",
       imageAlt: "Moroccan Organic Cosmetic Line and Private Label Argan Oil Products Ready for Export",
       badge: "Export Ready",
       h3: "Customized B2B Supply Programs",
@@ -383,7 +383,7 @@ export const en = {
     },
     contact: {
       eyebrow: "B2B Export Desk",
-      h2: "Buy Argan Oil Wholesale from Agadir",
+      h2: "Buy Argan Oil Wholesale from Marrakech",
       lede: "Request a bulk quote, samples, or private label packing. We ship unrefined cold-pressed argan oil with COA, SDS/MSDS, ECOCERT and USDA Organic certificates, from 5 liters up to drums and IBC totes.",
       pitch: "Argan oil wholesale from Morocco — factory-direct bulk oil and white-label filling for cosmetic and culinary brands.",
       terms: "Ask for EXW, FOB Agadir, CIF or DDP. Typical buyers: cosmetic manufacturers, haircare brands, private label developers, spas, and distributors.",
@@ -410,12 +410,12 @@ export const en = {
     keywordsLabel: "SEO keywords",
     footer: {
       blurb:
-        "Argan oil wholesale from Agadir: bulk drums, private label, ECOCERT, USDA Organic, COA and SDS. Cosmetic and food-grade export worldwide.",
+        "Argan oil wholesale from Marrakech: bulk drums, private label, ECOCERT, USDA Organic, COA and SDS. Cosmetic and food-grade export worldwide.",
       logoAlt: "Wholesale Argan Oil Manufacturer Morocco logo",
       payment: "Payment Methods",
       logistics: "Logistics Partners",
       contact: "Export Contact",
-      address: "Industrial Zone, Agadir, Morocco",
+      address: "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Morocco",
       rights: "Wholesale Argan Oil Morocco. All rights reserved.",
     },
     popup: {
@@ -434,7 +434,7 @@ export const en = {
     hero: {
       eyebrow: "About us",
       h1: "Argan Oil Supplier in Agadir, Morocco",
-      lede: "Factory-direct argan oil wholesale from Berber cooperatives in Souss-Massa. Cosmetic and food-grade bulk oil, private label packing, ECOCERT, USDA Organic, and export documents from Agadir.",
+      lede: "Factory-direct argan oil wholesale from Berber cooperatives in Souss-Massa. Cosmetic and food-grade bulk oil, private label packing, ECOCERT, USDA Organic, and export documents from Marrakech.",
       primaryCta: "Get in touch",
       secondaryCta: "View bulk options",
       imageAlt: "Argan kernels and cold-pressed Moroccan argan oil",
@@ -830,7 +830,7 @@ export const en = {
     hero: {
       eyebrow: "Export Desk",
       h1: "Buy Argan Oil Wholesale — Request a Quote",
-      lede: "Partner with a factory-direct Moroccan supplier in Agadir. Request bulk pricing, private label catalogs, samples, COA, SDS/MSDS, and ECOCERT or USDA Organic certificates.",
+      lede: "Partner with a factory-direct Moroccan supplier in Marrakech. Request bulk pricing, private label catalogs, samples, COA, SDS/MSDS, and ECOCERT or USDA Organic certificates.",
     },
     form: {
       title: "Request a B2B Quote",
@@ -869,11 +869,11 @@ export const en = {
     },
     info: {
       title: "Direct B2B Channels",
-      lede: "Prefer instant communication? Contact our Agadir export headquarters directly through our business lines:",
+      lede: "Prefer instant communication? Contact our Marrakech export headquarters directly through our business lines:",
       whatsappLabel: "WhatsApp Business",
       emailLabel: "Export Inquiries",
       locationLabel: "Export Facility",
-      locationValue: "Industrial Zone, Agadir, Morocco",
+      locationValue: "JW8W+XC8, Rue El Bayrouni, Marrakech 40150, Morocco",
       hoursLabel: "Working Hours",
       hoursValue: "Monday – Friday: 8:00 AM – 6:00 PM (GMT+1)",
       whatsappCta: "Message on WhatsApp",

@@ -297,7 +297,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         question: "Do you source from cooperatives?",
         answer:
-          "Yes. Direct cooperative supply is one of our wholesale products, with export packing from Agadir.",
+          "Yes. Direct cooperative supply is one of our wholesale products, with export packing from Marrakech.",
       },
     ],
     ctaTitle: "Buy cooperative-sourced oil",
@@ -471,7 +471,7 @@ export const BLOG_POSTS: BlogPost[] = [
         title: "Red flags on exporter websites",
         paragraphs: [
           "Stock photos only, no Moroccan address, prices that undercut labor, and refusal to sample are warnings. So is mixing cosmetic and culinary into one unnamed “pure argan oil” SKU.",
-          "We publish packing options, certification, and a contactable export desk in Agadir for this reason.",
+          "We publish packing options, certification, and a contactable export desk in Marrakech for this reason.",
         ],
       },
     ],

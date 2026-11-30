@@ -7,6 +7,7 @@ interface ShareButtonsProps {
   title: string;
   url?: string;
   locale?: Locale;
+  label?: string;
 }
 
 const SHARE_LABELS: Record<Locale, { label: string; copied: string }> = {
@@ -20,6 +21,7 @@ export default function ShareButtons({
   title,
   url,
   locale = "en",
+  label,
 }: ShareButtonsProps) {
   const [copied, setCopied] = useState(false);
   const labels = SHARE_LABELS[locale] ?? SHARE_LABELS.en;
@@ -44,7 +46,7 @@ export default function ShareButtons({
 
   return (
     <div className="share-bar" aria-label="Social sharing options">
-      <span className="share-bar__label">{labels.label}</span>
+      <span className="share-bar__label">{label ?? labels.label}</span>
       <div className="share-bar__links">
         <a
           href={`https://api.whatsapp.com/send?text=${encodedTitle}%20${encodedUrl}`}

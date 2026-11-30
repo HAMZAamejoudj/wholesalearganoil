@@ -50,7 +50,7 @@ export default function ProductCard({
           className="grade-card__cta"
           aria-label={`${cta}: ${cardTitle}`}
         >
-          {cta} <i className="fas fa-arrow-right"></i>
+          {cta}<span className="sr-only"> – {cardTitle}</span> <i className="fas fa-arrow-right"></i>
         </a>
       </div>
     </article>

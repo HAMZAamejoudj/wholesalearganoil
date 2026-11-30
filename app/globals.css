@@ -4005,7 +4005,8 @@ html.is-rtl .x-flip {
     border-top: 1px dashed rgba(15, 27, 44, 0.12);
 }
 
-.x-pack__use strong {
+.x-pack__use-label {
+    font-weight: 700;
     color: var(--olive);
 }
 
@@ -4137,7 +4138,8 @@ html.is-rtl .x-flip {
     display: none;
 }
 
-.x-faq__item summary h3 {
+.x-faq__q {
+    font-weight: 700;
     font-size: 1rem;
     color: var(--ink);
     line-height: 1.4;
@@ -4207,4 +4209,20 @@ html.is-rtl .hero2 h1 {
 
 html.is-rtl .hero2__eyebrow {
     letter-spacing: 0;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.x-faq__intro .share-bar {
+    margin-top: 0.5rem;
 }

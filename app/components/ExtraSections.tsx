@@ -1,9 +1,18 @@
 import JsonLd from "./JsonLd";
+import ShareButtons from "./ShareButtons";
+import { SITE_URL } from "../lib/site";
 import { localePath, type Locale } from "../i18n/config";
 import { getExtra } from "../i18n/extra";
 import { faqPageSchema } from "../lib/schema";
 
 const IMG = "/assets/img/factory";
+
+const SHARE_PAGE_LABEL: Record<Locale, string> = {
+  en: "Share this page:",
+  fr: "Partager cette page :",
+  es: "Compartir esta página:",
+  ar: "شارك هذه الصفحة:",
+};
 
 const GALLERY_IMAGES = [
   "argan-kernels-hand-sorting-basket",
@@ -74,7 +83,7 @@ export function PackagingFormats({ locale }: Props) {
                 <h3>{item.title}</h3>
                 <p>{item.body}</p>
                 <p className="x-pack__use">
-                  <strong>{copy.useLabel}:</strong> {item.use}
+                  <span className="x-pack__use-label">{copy.useLabel}:</span> {item.use}
                 </p>
               </div>
             </article>
@@ -167,12 +176,18 @@ export function QuickFaq({ locale, path }: Props & { path: string }) {
           <a className="btn btn--ghost" href={localePath(locale, "/faq")}>
             {copy.moreCta} <i className="fas fa-arrow-right x-flip"></i>
           </a>
+          <ShareButtons
+            title={copy.h2}
+            url={`${SITE_URL}${path}`}
+            locale={locale}
+            label={SHARE_PAGE_LABEL[locale]}
+          />
         </div>
         <div className="x-faq__list">
           {copy.items.map((item, i) => (
             <details className="x-faq__item" key={item.q} open={i === 0}>
               <summary>
-                <h3>{item.q}</h3>
+                <span className="x-faq__q">{item.q}</span>
                 <i className="fas fa-plus" aria-hidden="true"></i>
               </summary>
               <p>{item.a}</p>

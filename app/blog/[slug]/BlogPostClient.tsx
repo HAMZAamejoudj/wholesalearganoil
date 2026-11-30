@@ -215,10 +215,8 @@ export default function BlogPostClient({
             <p>{footerCopy.blurb}</p>
             <div className="socials">
               <a href="https://www.tiktok.com/@moroccanbeauty_shop" target="_blank" rel="noreferrer" aria-label="TikTok">
-                <i className="fab fa-tiktok"></i>
+                <i className="fab fa-tiktok"></i><span className="sr-only">TikTok</span>
               </a>
-              <a href="#" aria-label="Instagram"><i className="fab fa-instagram"></i></a>
-              <a href="#" aria-label="Facebook"><i className="fab fa-facebook-f"></i></a>
             </div>
           </div>
           <div>

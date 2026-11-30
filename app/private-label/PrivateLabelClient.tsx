@@ -454,13 +454,7 @@ export default function PrivateLabelClient({
                 rel="noreferrer"
                 aria-label="TikTok"
               >
-                <i className="fab fa-tiktok"></i>
-              </a>
-              <a href="#" aria-label="Instagram">
-                <i className="fab fa-instagram"></i>
-              </a>
-              <a href="#" aria-label="Facebook">
-                <i className="fab fa-facebook-f"></i>
+                <i className="fab fa-tiktok"></i><span className="sr-only">TikTok</span>
               </a>
             </div>
           </div>

@@ -106,6 +106,7 @@ export default function SiteHeader({
             onClick={closeMenu}
           >
             {labels.cta}
+            <span className="sr-only"> – {labels.contact}</span>
           </a>
         </nav>
 

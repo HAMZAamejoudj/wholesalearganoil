@@ -179,7 +179,7 @@ export const BLOG_POSTS: BlogPost[] = [
     cardTitle: "Cold-Pressed Extraction",
     cardSummary:
       "Preserves nutrients and natural aroma. Machine-processed oil is faster but heat can reduce overall potency.",
-    image: "/assets/img/production-argan.jpg",
+    image: "/assets/img/factory/argan-oil-hydraulic-cold-press.webp",
     imageAlt: "Traditional cold-pressing of argan kernels in Morocco",
     h1: "Cold-Pressed Argan Oil Extraction: What Buyers Should Know",
     lede: "Cold pressing means kernels are mechanically squeezed without solvent and without using heat as an extraction aid. That is how cosmetic argan oil keeps vitamin E, a light gold color, and a mild nutty scent.",

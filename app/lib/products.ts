@@ -97,7 +97,7 @@ export const PRODUCTS: Product[] = [
       ],
       quote:
         "No hexane, no deodorizing, no blending with cheaper seed oils. The oil you receive is the oil that left the press.",
-      image: "/assets/img/production-argan.jpg",
+      image: "/assets/img/factory/argan-oil-dripping-cold-press-filters.webp",
       imageAlt: "Traditional cold pressing of argan kernels in Morocco",
     },
     benefitsTitle: "What this oil brings to a formula",
@@ -630,7 +630,7 @@ export const PRODUCTS: Product[] = [
     cardTitle: "Direct Cooperative Sourcing",
     cardSummary:
       "Our direct cooperative sourcing model ensures 100% authenticity and supports sustainable harvesting practices by local women's cooperatives in Morocco.",
-    image: "/assets/img/production-argan.jpg",
+    image: "/assets/img/factory/argan-kernels-hand-sorting-basket.webp",
     imageAlt: "Traditional extraction of argan kernels by local cooperatives in Morocco",
     name: "Cooperative Sourced Moroccan Argan Oil",
     h1: "Argan Oil Wholesale from Berber Cooperatives in Morocco",
@@ -829,7 +829,7 @@ export const PRODUCTS: Product[] = [
     processTitle: "Our Private Label Bottling Process",
     processIntro:
       "From the press in Agadir to packaged retail cartons ready for global shipping.",
-    processImage: "/assets/img/production-argan.jpg",
+    processImage: "/assets/img/factory/argan-oil-bottling-filling-machine.webp",
     processImageAlt: "Cosmetic bottling line for argan oil private label",
     process: [
       {

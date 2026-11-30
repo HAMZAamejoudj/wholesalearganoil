@@ -181,7 +181,7 @@ export default function AboutClient({
           <div className="container about-page__steps">
             <div className="about-page__steps-media reveal" data-delay="0.1s">
               <img
-                src="/assets/img/production-argan.jpg"
+                src="/assets/img/factory/argan-paste-cold-press-filter-discs.webp"
                 alt={copy.process.imageAlt}
               />
             </div>

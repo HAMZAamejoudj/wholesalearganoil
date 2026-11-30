@@ -273,12 +273,12 @@ export default function PrivateLabelClient({
                 const productHref = localePath(locale, `/products/${slug}`);
                 const viewDetailsLabel =
                   locale === "fr"
-                    ? "Voir les Détails & Spécifications"
+                    ? "Voir les Détails et Spécifications"
                     : locale === "es"
                     ? "Ver Detalles y Especificaciones"
                     : locale === "ar"
                     ? "عرض التفاصيل والمواصفات"
-                    : "View Details & Specs";
+                    : "View Details and Specs";
 
                 const metaLabels = {
                   sizes: locale === "fr" ? "Formats" : locale === "es" ? "Formatos" : locale === "ar" ? "الأحجام" : "Sizes",

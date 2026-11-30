@@ -57,9 +57,9 @@ const en: ExtraCopy = {
   hero: {
     eyebrow: "Argan oil wholesale supplier • Morocco",
     h1Lead: "Moroccan Argan Oil Wholesale",
-    h1Accent: "Bulk & Private Label, Factory-Direct",
+    h1Accent: "Bulk and Private Label, Factory-Direct",
     lede: "100% pure, cold-pressed argan oil from the Souss-Massa region — the only place on earth where the argan tree grows. Cosmetic and culinary grades from 30 ml dropper bottles to 1,000 L IBC totes, with a COA on every batch and ECOCERT / USDA Organic lots on request.",
-    chips: ["Cold-pressed & unrefined", "ECOCERT & USDA Organic", "COA + SDS every batch", "MOQ from 5 L", "Ships worldwide"],
+    chips: ["Cold-pressed and unrefined", "ECOCERT and USDA Organic", "COA + SDS every batch", "MOQ from 5 L", "Ships worldwide"],
     primaryCta: "Get a wholesale quote",
     secondaryCta: "See packaging formats",
     stats: [
@@ -81,7 +81,7 @@ const en: ExtraCopy = {
     items: [
       { title: "Hand-sorted kernels", body: "Argan kernels are cracked and sorted by hand by women's cooperatives in Souss-Massa.", alt: "Hands sorting argan kernels in a traditional basket" },
       { title: "Mechanical cold press", body: "Kernels are pressed mechanically below 40 °C — no heat, no solvents, no refining.", alt: "Hydraulic cold press for argan oil extraction" },
-      { title: "Argan paste & filter discs", body: "The pressed paste is layered between filter discs to release the oil slowly.", alt: "Argan paste spread on cold press filter discs" },
+      { title: "Argan paste and filter discs", body: "The pressed paste is layered between filter discs to release the oil slowly.", alt: "Argan paste spread on cold press filter discs" },
       { title: "First drops of oil", body: "Golden oil drips from the press stack, then rests and is filtered for clarity.", alt: "Argan oil dripping from cold press filters" },
       { title: "Filling line", body: "Stainless-steel filling machine for bottles, jerrycans and private label orders.", alt: "Argan oil bottling and filling machine" },
       { title: "Private label bottling", body: "Glass bottles filled, capped and labelled with your brand on site.", alt: "Rows of glass argan oil bottles on the production line" },
@@ -95,7 +95,7 @@ const en: ExtraCopy = {
     lede: "Choose the format that fits your business — retail-ready private label bottles, bulk jerrycans for formulators, or drums and IBCs for manufacturers and distributors.",
     useLabel: "Best for",
     items: [
-      { size: "30 – 100 ml", title: "Dropper & glass bottles", body: "Amber or clear glass with dropper, pump or cap — filled and labelled with your brand.", use: "Private label, e-commerce, salons", alt: "Amber dropper bottles of argan oil" },
+      { size: "30 – 100 ml", title: "Dropper and glass bottles", body: "Amber or clear glass with dropper, pump or cap — filled and labelled with your brand.", use: "Private label, e-commerce, salons", alt: "Amber dropper bottles of argan oil" },
       { size: "1 L", title: "Bottles", body: "PET or HDPE bottles for small batches, samples and refill programs.", use: "Startups, spas, testing", alt: "1 liter bottle of golden argan oil" },
       { size: "5 – 25 L", title: "Jerrycans", body: "Food-grade HDPE jerrycans with tamper-evident caps and batch labels.", use: "Formulators, cosmetic labs", alt: "5 liter jerrycans of bulk argan oil" },
       { size: "200 L", title: "Drums", body: "Lined steel or HDPE drums, palletised and stretch-wrapped for export.", use: "Manufacturers, distributors", alt: "Drums of argan oil wrapped on a pallet" },
@@ -105,7 +105,7 @@ const en: ExtraCopy = {
   },
   specs: {
     eyebrow: "Technical data",
-    h2: "Argan Oil Specifications for Buyers & Formulators",
+    h2: "Argan Oil Specifications for Buyers and Formulators",
     lede: "Typical values for our virgin cold-pressed argan oil. Exact results are printed on the Certificate of Analysis (COA) of each batch.",
     colParam: "Parameter",
     colValue: "Typical value",
@@ -158,9 +158,9 @@ const fr: ExtraCopy = {
   hero: {
     eyebrow: "Fournisseur d'huile d'argan en gros • Maroc",
     h1Lead: "Huile d'Argan du Maroc en Gros",
-    h1Accent: "Vrac & Marque Blanche, Direct Usine",
+    h1Accent: "Vrac et Marque Blanche, Direct Usine",
     lede: "Huile d'argan 100 % pure, pressée à froid, issue de la région Souss-Massa — le seul endroit au monde où pousse l'arganier. Qualités cosmétique et alimentaire, du flacon compte-gouttes de 30 ml à la cuve IBC de 1 000 L, avec un COA pour chaque lot et des lots ECOCERT / USDA Organic sur demande.",
-    chips: ["Pressée à froid & non raffinée", "ECOCERT & USDA Organic", "COA + FDS par lot", "MOQ dès 5 L", "Expédition mondiale"],
+    chips: ["Pressée à froid et non raffinée", "ECOCERT et USDA Organic", "COA + FDS par lot", "MOQ dès 5 L", "Expédition mondiale"],
     primaryCta: "Demander un devis",
     secondaryCta: "Voir les conditionnements",
     stats: [
@@ -182,7 +182,7 @@ const fr: ExtraCopy = {
     items: [
       { title: "Amandes triées à la main", body: "Les amandes d'argan sont concassées et triées à la main par des coopératives féminines du Souss-Massa.", alt: "Mains triant des amandes d'argan dans un panier traditionnel" },
       { title: "Pressage mécanique à froid", body: "Les amandes sont pressées mécaniquement sous 40 °C — sans chaleur, sans solvant, sans raffinage.", alt: "Presse hydraulique à froid pour huile d'argan" },
-      { title: "Pâte d'argan & disques filtrants", body: "La pâte est étalée entre des disques filtrants pour libérer lentement l'huile.", alt: "Pâte d'argan sur disques filtrants de presse" },
+      { title: "Pâte d'argan et disques filtrants", body: "La pâte est étalée entre des disques filtrants pour libérer lentement l'huile.", alt: "Pâte d'argan sur disques filtrants de presse" },
       { title: "Premières gouttes", body: "L'huile dorée s'écoule de la presse, puis repose et est filtrée.", alt: "Huile d'argan s'écoulant des filtres de presse" },
       { title: "Ligne de remplissage", body: "Remplisseuse inox pour flacons, bidons et commandes en marque blanche.", alt: "Machine de remplissage d'huile d'argan" },
       { title: "Embouteillage marque blanche", body: "Flacons en verre remplis, bouchés et étiquetés à votre marque sur place.", alt: "Rangées de flacons d'huile d'argan en verre" },
@@ -196,7 +196,7 @@ const fr: ExtraCopy = {
     lede: "Choisissez le format adapté à votre activité — flacons prêts à vendre en marque blanche, bidons pour formulateurs, fûts et IBC pour industriels et distributeurs.",
     useLabel: "Idéal pour",
     items: [
-      { size: "30 – 100 ml", title: "Flacons compte-gouttes & verre", body: "Verre ambré ou transparent avec pipette, pompe ou bouchon — remplis et étiquetés à votre marque.", use: "Marque blanche, e-commerce, salons", alt: "Flacons compte-gouttes d'huile d'argan" },
+      { size: "30 – 100 ml", title: "Flacons compte-gouttes et verre", body: "Verre ambré ou transparent avec pipette, pompe ou bouchon — remplis et étiquetés à votre marque.", use: "Marque blanche, e-commerce, salons", alt: "Flacons compte-gouttes d'huile d'argan" },
       { size: "1 L", title: "Bouteilles", body: "Bouteilles PET ou PEHD pour petits lots, échantillons et recharges.", use: "Start-ups, spas, tests", alt: "Bouteille d'un litre d'huile d'argan dorée" },
       { size: "5 – 25 L", title: "Bidons", body: "Bidons PEHD alimentaires avec bouchon inviolable et étiquette de lot.", use: "Formulateurs, laboratoires", alt: "Bidons de 5 litres d'huile d'argan en vrac" },
       { size: "200 L", title: "Fûts", body: "Fûts acier revêtu ou PEHD, palettisés et filmés pour l'export.", use: "Fabricants, distributeurs", alt: "Fûts d'huile d'argan filmés sur palette" },
@@ -206,7 +206,7 @@ const fr: ExtraCopy = {
   },
   specs: {
     eyebrow: "Données techniques",
-    h2: "Spécifications de l'Huile d'Argan pour Acheteurs & Formulateurs",
+    h2: "Spécifications de l'Huile d'Argan pour Acheteurs et Formulateurs",
     lede: "Valeurs typiques de notre huile d'argan vierge pressée à froid. Les résultats exacts figurent sur le certificat d'analyse (COA) de chaque lot.",
     colParam: "Paramètre",
     colValue: "Valeur typique",
@@ -232,7 +232,7 @@ const fr: ExtraCopy = {
       ["Amandes", "Crues (non torréfiées)", "Légèrement torréfiées"],
       ["Couleur", "Doré clair", "Doré foncé / ambré"],
       ["Odeur", "Légère, presque neutre", "Grillée, noisette"],
-      ["Usages", "Soins peau & cheveux, sérums, marque blanche", "Assaisonnement, huile de finition, amlou"],
+      ["Usages", "Soins peau et cheveux, sérums, marque blanche", "Assaisonnement, huile de finition, amlou"],
       ["Conditionnement", "Compte-gouttes, bidons, fûts, IBC", "Bouteilles alimentaires, bidons, fûts"],
     ],
   },

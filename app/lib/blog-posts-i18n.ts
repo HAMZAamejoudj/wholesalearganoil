@@ -174,7 +174,7 @@ const FR_POSTS: Record<string, BlogPostLocalization> = {
     ctaDescription: "Disponibilité en grands volumes pour spas, instituts et marques de soins corporels.",
   },
   "argan-oil-nails-and-cuticles": {
-    tag: "Ongles & Mains",
+    tag: "Ongles et Mains",
     cardTitle: "Soin des Ongles et Cuticules",
     cardSummary: "Fortifier les ongles cassants et assouplir les cuticules sèches avec quelques gouttes d'huile tiédie.",
     h1: "Huile d'Argan pour Ongles Cassants et Cuticules Sèches",
@@ -202,7 +202,7 @@ const FR_POSTS: Record<string, BlogPostLocalization> = {
     ctaDescription: "Commandez de l'huile d'argan vierge pour vos formulations d'huiles et baumes de barbe.",
   },
   "how-much-argan-oil-to-use": {
-    tag: "Dosage & Conseils",
+    tag: "Dosage et Conseils",
     cardTitle: "Combien d'Huile d'Argan Utiliser ?",
     cardSummary: "Le guide des dosages précis : quelques gouttes suffisent pour le visage, les pointes et le corps.",
     h1: "Dosage de l'Huile d'Argan : Combien de Gouttes selon l'Usage",

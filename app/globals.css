@@ -116,7 +116,8 @@ img {
     flex-shrink: 0;
 }
 
-.nav__mobile-cta {
+.nav__mobile-cta,
+.nav__links .nav__mobile-cta {
     display: none;
 }
 
@@ -1280,7 +1281,8 @@ html.is-rtl .bulk-popup__cta {
         border-radius: 0.5rem;
     }
 
-    .nav__mobile-cta {
+    .nav__mobile-cta,
+    .nav__links .nav__mobile-cta {
         display: flex;
         margin-top: 0.5rem;
         width: 100%;

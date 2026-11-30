@@ -180,7 +180,7 @@ export function productSchema(product?: {
   return {
     "@type": "Product",
     "@id": `${SITE_URL}/#product`,
-    name: "Argan Oil Wholesale – Bulk & Private Label from Morocco",
+    name: "Argan Oil Wholesale – Bulk and Private Label from Morocco",
     image: [
       `${SITE_URL}/assets/img/cosmetic-argan-bottles.jpg`,
       `${SITE_URL}/assets/img/argan-oil-bulk-supply.jpg`,

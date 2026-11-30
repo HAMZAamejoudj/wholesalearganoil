@@ -1,9 +1,9 @@
 export const en = {
   meta: {
     // Backward compatibility for HomeClient
-    title: "Argan Oil Wholesale | Bulk & Private Label | Morocco",
+    title: "Argan Oil Wholesale | Bulk and Private Label | Morocco",
     description:
-      "Buy certified organic Moroccan argan oil wholesale. Cold-pressed bulk oil & private label from Marrakech. ECOCERT, USDA Organic, COA. Worldwide export.",
+      "Buy certified organic Moroccan argan oil wholesale. Cold-pressed bulk oil and private label from Marrakech. ECOCERT, USDA Organic, COA. Worldwide export.",
     keywords: [
       "argan oil wholesale",
       "bulk argan oil",
@@ -16,18 +16,18 @@ export const en = {
       "cosmetic grade argan oil",
       "food grade argan oil wholesale",
     ],
-    ogTitle: "Argan Oil Wholesale | Bulk & Private Label | Morocco",
+    ogTitle: "Argan Oil Wholesale | Bulk and Private Label | Morocco",
     ogDescription:
       "Certified organic Moroccan argan oil wholesale. Cold-pressed bulk and private label from Marrakech. ECOCERT, USDA Organic, COA, worldwide shipping.",
-    twitterTitle: "Argan Oil Wholesale | Bulk & Private Label from Morocco",
+    twitterTitle: "Argan Oil Wholesale | Bulk and Private Label from Morocco",
     twitterDescription:
       "100% pure cold-pressed Moroccan argan oil wholesale. ECOCERT, USDA Organic, bulk drums, private label, factory-direct from Marrakech.",
 
     // Specific per-page SEO metadata
     home: {
-      title: "Argan Oil Wholesale | Bulk & Private Label | Morocco",
+      title: "Argan Oil Wholesale | Bulk and Private Label | Morocco",
       description:
-        "Buy certified organic Moroccan argan oil wholesale. Cold-pressed bulk oil & private label from Marrakech. ECOCERT, USDA Organic, COA. Worldwide export.",
+        "Buy certified organic Moroccan argan oil wholesale. Cold-pressed bulk oil and private label from Marrakech. ECOCERT, USDA Organic, COA. Worldwide export.",
       keywords: [
         "argan oil wholesale",
         "bulk argan oil",
@@ -40,10 +40,10 @@ export const en = {
         "cosmetic grade argan oil",
         "food grade argan oil wholesale",
       ],
-      ogTitle: "Argan Oil Wholesale | Bulk & Private Label | Morocco",
+      ogTitle: "Argan Oil Wholesale | Bulk and Private Label | Morocco",
       ogDescription:
         "Certified organic Moroccan argan oil wholesale. Cold-pressed bulk and private label from Marrakech. ECOCERT, USDA Organic, COA, worldwide shipping.",
-      twitterTitle: "Argan Oil Wholesale | Bulk & Private Label from Morocco",
+      twitterTitle: "Argan Oil Wholesale | Bulk and Private Label from Morocco",
       twitterDescription:
         "100% pure cold-pressed Moroccan argan oil wholesale. ECOCERT, USDA Organic, bulk drums, private label, factory-direct from Marrakech.",
     },
@@ -65,10 +65,10 @@ export const en = {
         "Factory-direct argan oil wholesale from Berber cooperatives in Souss-Massa. Cosmetic and food-grade bulk oil, private label, ECOCERT, USDA Organic, and export documents.",
       twitterTitle: "Argan Oil Supplier Morocco | Agadir Cooperatives",
       twitterDescription:
-        "Factory-direct argan oil wholesale from Berber cooperatives in Agadir. Bulk drums, private label, ECOCERT & USDA Organic certification.",
+        "Factory-direct argan oil wholesale from Berber cooperatives in Agadir. Bulk drums, private label, ECOCERT and USDA Organic certification.",
     },
     products: {
-      title: "Bulk Argan Oil Wholesale | Cosmetic, Organic & Private Label",
+      title: "Bulk Argan Oil Wholesale | Cosmetic, Organic and Private Label",
       description:
         "Bulk argan oil wholesale from Morocco: cold-pressed cosmetic oil, USDA and ECOCERT organic lots, food grade, drums, IBC totes, and private label packing.",
       keywords: [
@@ -81,7 +81,7 @@ export const en = {
         "argan oil drums IBC",
         "private label argan oil bulk",
       ],
-      ogTitle: "Bulk Argan Oil Wholesale | Cosmetic, Organic & Private Label",
+      ogTitle: "Bulk Argan Oil Wholesale | Cosmetic, Organic and Private Label",
       ogDescription:
         "Cold pressed, certified organic, bulk packed, documented, and cooperative-sourced Moroccan argan oil for export.",
       twitterTitle: "Bulk Argan Oil Wholesale Products | Morocco Exporter",
@@ -123,12 +123,12 @@ export const en = {
       ogTitle: "Argan Oil Benefits | Wholesale Cosmetic Oil from Morocco",
       ogDescription:
         "Discover why cosmetic brands formulate with Moroccan argan oil: barrier repair, deep hydration, anti-aging, hair shine, and scalp rejuvenation.",
-      twitterTitle: "Moroccan Argan Oil Benefits for Skincare & Haircare",
+      twitterTitle: "Moroccan Argan Oil Benefits for Skincare and Haircare",
       twitterDescription:
         "100% pure cold-pressed argan oil: rich in Vitamin E, oleic and linoleic acids. The essential nutrient profile for global cosmetic formulators.",
     },
     faq: {
-      title: "Argan Oil Wholesale FAQ | MOQ, COA, ECOCERT & Shipping",
+      title: "Argan Oil Wholesale FAQ | MOQ, COA, ECOCERT and Shipping",
       description:
         "Frequently asked questions for wholesale argan oil buyers: MOQ from 5 liters, bulk pricing, ECOCERT and USDA Organic, private label, COA, SDS, and global shipping.",
       keywords: [
@@ -139,12 +139,12 @@ export const en = {
         "private label argan oil MOQ",
         "argan oil shipping Morocco",
       ],
-      ogTitle: "Argan Oil Wholesale FAQ | MOQ, Quality & Export Answers",
+      ogTitle: "Argan Oil Wholesale FAQ | MOQ, Quality and Export Answers",
       ogDescription:
         "All your B2B questions answered: order minimums, analysis certificates (COA), export Incoterms (FOB, CIF, DDP), private label turnaround, and organic standards.",
       twitterTitle: "Argan Oil Wholesale B2B FAQ | Everything You Need to Know",
       twitterDescription:
-        "Answers to B2B buyer questions on bulk argan oil MOQ, laboratory COA testing, USDA & ECOCERT certificates, packaging, and worldwide freight.",
+        "Answers to B2B buyer questions on bulk argan oil MOQ, laboratory COA testing, USDA and ECOCERT certificates, packaging, and worldwide freight.",
     },
     contact: {
       title: "Buy Argan Oil Wholesale | Request a Bulk Quote from Morocco",
@@ -213,8 +213,8 @@ export const en = {
 
   home: {
     hero: {
-      eyebrow: "Argan Oil Wholesale • Bulk & Private Label from Morocco",
-      h1: "Premium Moroccan Argan Oil Wholesale & Private Label",
+      eyebrow: "Argan Oil Wholesale • Bulk and Private Label from Morocco",
+      h1: "Premium Moroccan Argan Oil Wholesale and Private Label",
       p1: "Source 100% pure, cold-pressed, unrefined argan oil wholesale directly from Berber women cooperatives in the Souss-Massa region. We supply B2B brands in the USA, EU, GCC and worldwide with cosmetic-grade and food-grade bulk oil, white-label filling, and factory-direct export from Marrakech.",
       p2: "Every lot ships with COA and SDS (MSDS), plus ECOCERT and USDA Organic certificates when you order certified organic. Flexible MOQ from 5 liters, samples available, Incoterms EXW, FOB Agadir, CIF and DDP.",
       trustLabel: "Wholesale credentials",
@@ -231,7 +231,7 @@ export const en = {
     },
     stats: [
       { strong: "100%", label: "Pure unrefined oil" },
-      { strong: "USDA & ECOCERT", label: "Organic certified" },
+      { strong: "USDA and ECOCERT", label: "Organic certified" },
       { strong: "Factory Direct", label: "Marrakech, Morocco" },
     ],
     benefits: {
@@ -425,7 +425,7 @@ export const en = {
       body: "Submit your specs and we will align packaging, documentation, and logistics for your brand.",
       cta: "Chat on WhatsApp",
       close: "Close popup",
-      imageAlt: "Wholesale Argan Oil Morocco Bottle & Kernels",
+      imageAlt: "Wholesale Argan Oil Morocco Bottle and Kernels",
     },
     scrollTop: "Scroll to top",
   },
@@ -441,7 +441,7 @@ export const en = {
     },
     facts: [
       { strong: "Cold-pressed", label: "Mechanical extraction, no heat" },
-      { strong: "USDA & ECOCERT", label: "Organic certification available" },
+      { strong: "USDA and ECOCERT", label: "Organic certification available" },
       { strong: "Direct sourcing", label: "Cooperatives in Agadir, Morocco" },
       { strong: "Export-ready", label: "COA, SDS, and customs docs" },
     ],
@@ -469,14 +469,14 @@ export const en = {
       h2: "How the oil is made",
       imageAlt: "Argan oil production at a Moroccan cooperative",
       steps: [
-        { title: "Harvest & selection", body: "Ripe argan fruit is collected from certified groves in the Agadir region and sorted by hand." },
+        { title: "Harvest and selection", body: "Ripe argan fruit is collected from certified groves in the Agadir region and sorted by hand." },
         { title: "Kernel extraction", body: "Fruit is dried, shells are cracked, and kernels are separated — without applying heat to the oil-bearing material." },
         { title: "Cold pressing", body: "Kernels are mechanically pressed to retain vitamin E, antioxidants, and the natural color and scent profile." },
         { title: "Filter, test, ship", body: "Oil is filtered, batch-tested, packed to your spec, and released with the documentation required for your market." },
       ],
     },
     community: {
-      eyebrow: "People & place",
+      eyebrow: "People and place",
       h2: "Cooperatives, not middlemen",
       p1: "Most of the handwork — cracking kernels, traditional know-how, local employment — happens in women's cooperatives across the argan region. Buying direct keeps more value in those communities and gives you a shorter, verifiable supply chain.",
       p2: "Harvesting is managed to protect the UNESCO-listed argan forest. Waste from processing is reused where possible, and packaging options include formats suited to bulk export with minimal unnecessary material.",
@@ -570,7 +570,7 @@ export const en = {
           body: "We prepare a physical sample for your review, allowing you to touch, smell, and verify the quality, container, and branding before moving to bulk manufacturing.",
         },
         {
-          step: "5. Production & Shipping",
+          step: "5. Production and Shipping",
           body: "After approval, we manufacture, run QA testing, pack, and ship. We support shipping to your warehouse via express courier, air freight, or ocean cargo with full customs paperwork.",
         },
       ],
@@ -601,7 +601,7 @@ export const en = {
       },
       {
         tag: "Anti-Aging",
-        title: "Argan & Prickly Pear Face Elixir",
+        title: "Argan and Prickly Pear Face Elixir",
         description: "High-value luxury blend combining organic argan oil with rare prickly pear seed oil and vitamin E for deep cellular hydration and youth restoration.",
         sizes: "30ml, 50ml",
         packaging: "Amber / Matte dropper",
@@ -619,7 +619,7 @@ export const en = {
       },
       {
         tag: "Body Care",
-        title: "Argan Body & Massage Oil",
+        title: "Argan Body and Massage Oil",
         description: "Versatile, nourishing body oil that locks in moisture after showering or provides smooth glide for professional spa massage therapies.",
         sizes: "100ml, 200ml, 250ml",
         packaging: "Pump bottle / Aluminum",
@@ -637,7 +637,7 @@ export const en = {
       },
     ],
     tiersIntro: {
-      eyebrow: "Pricing & Sourcing Levels",
+      eyebrow: "Pricing and Sourcing Levels",
       h2: "Choose Your Branding Level",
       lede: "We support brands from initial market validation up to mature, high-volume retail lines.",
     },
@@ -656,11 +656,11 @@ export const en = {
       title: "Full Private Label: Premium Brand",
       description: "Better for established retailers, professional haircare brands, and Amazon Sellers looking to build a fully customized product ecosystem.",
       features: [
-        "Fully customizable oil blends & scents",
-        "Broad, custom bottle & applicator selections",
+        "Fully customizable oil blends and scents",
+        "Broad, custom bottle and applicator selections",
         "Full artwork and custom label design support",
         "Optional custom-printed retail packaging boxes",
-        "Batch documentation & export clearances",
+        "Batch documentation and export clearances",
       ],
     },
     guaranteesIntro: {
@@ -712,7 +712,7 @@ export const en = {
     },
     hydration: {
       eyebrow: "Therapeutic Hydration",
-      h2: "Hydration & Moisturization",
+      h2: "Hydration and Moisturization",
       p1: "Argan oil is widely known for its intense hydration properties. Its lightweight, non-greasy formula penetrates deep into the skin, leaving it soft and supple.",
       items: [
         "Nourishing dry and sensitive skin",
@@ -737,8 +737,8 @@ export const en = {
       imageAlt: "Anti-aging serum showing argan oil reducing wrinkles on human face",
     },
     hairHealth: {
-      eyebrow: "Radical Shield & Follicle Care",
-      h2: "Antioxidant Protection & Hair Health",
+      eyebrow: "Radical Shield and Follicle Care",
+      h2: "Antioxidant Protection and Hair Health",
       p1: "Argan oil contains polyphenols, tocopherols, and carotenoids which act as antioxidants. These compounds help protect skin and hair from oxidative stress, UV damage, and pollution.",
       subhead: "For Hair and Scalp:",
       items: [
@@ -751,7 +751,7 @@ export const en = {
       imageAlt: "Healthy shiny human hair treated with organic argan hair oil",
     },
     nails: {
-      eyebrow: "Hand & Nail Fortification",
+      eyebrow: "Hand and Nail Fortification",
       h2: "Nail and Cuticle Care",
       p1: "Moroccan argan oil also supports healthy nails and cuticles. Regular application strengthens brittle nails, softens cuticles, and prepares hands for manicures or high-end spa treatments.",
       p2: "This versatility allows brands to include argan oil in handcare products, luxury gift sets, or multi-purpose beauty oils.",
@@ -759,7 +759,7 @@ export const en = {
     },
     b2bValue: {
       eyebrow: "Wholesale Value Add",
-      h2: "Benefits for Wholesale & Private Label Brands",
+      h2: "Benefits for Wholesale and Private Label Brands",
       lede: "For cosmetic manufacturers and private label businesses, Moroccan argan oil offers a compelling commercial value proposition.",
       cards: [
         {
@@ -790,9 +790,9 @@ export const en = {
     },
     categories: {
       all: "All Questions",
-      quality: "Quality & Organic",
+      quality: "Quality and Organic",
       private: "Private Label",
-      shipping: "Bulk & Shipping",
+      shipping: "Bulk and Shipping",
     },
     items: [
       {
@@ -895,7 +895,7 @@ export const en = {
       title: "How to Identify Real Argan Oil",
       items: [
         { strong: "Ingredients:", text: "Only Argania Spinosa Kernel Oil — no fillers." },
-        { strong: "Smell & texture:", text: "Mild nutty scent, smooth and fast-absorbing. Avoid perfumed or rancid oils." },
+        { strong: "Smell and texture:", text: "Mild nutty scent, smooth and fast-absorbing. Avoid perfumed or rancid oils." },
         { strong: "Packaging:", text: "Dark amber or cobalt glass. Clear plastic is a red flag." },
         { strong: "Price:", text: "Labor-intensive production — unrealistically cheap oil is usually diluted." },
       ],

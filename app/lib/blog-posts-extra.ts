@@ -689,13 +689,13 @@ const privateLabel: ExtraBlogPost = {
 };
 
 /* -------------------------------------------------------------------------- */
-/* 4. Import documents & shipping                                              */
+/* 4. Import documents و shipping                                              */
 /* -------------------------------------------------------------------------- */
 const importGuide: ExtraBlogPost = {
   en: {
     slug: "import-argan-oil-from-morocco",
     category: "buy",
-    tag: "Import & Shipping",
+    tag: "Import and Shipping",
     cardTitle: "Importing Argan Oil from Morocco",
     cardSummary:
       "Documents, Incoterms, shipping modes and customs tips for importing bulk argan oil from Morocco to the EU, UK, USA and GCC.",
@@ -754,7 +754,7 @@ const importGuide: ExtraBlogPost = {
     ctaDescription: "Send us your destination, quantity and preferred Incoterm. We prepare a quote and the full document set for customs.",
   },
   fr: {
-    tag: "Import & Expédition",
+    tag: "Import et Expédition",
     cardTitle: "Importer de l'Huile d'Argan du Maroc",
     cardSummary: "Documents, Incoterms, modes de transport et conseils douaniers pour importer de l'huile d'argan en vrac vers l'UE, le Royaume-Uni, les USA et le Golfe.",
     imageAlt: "Palettes d'huile d'argan chargées sur un camion pour l'export depuis le Maroc",
@@ -913,7 +913,7 @@ const organic: ExtraBlogPost = {
     slug: "organic-argan-oil-certifications",
     category: "buy",
     tag: "Certifications",
-    cardTitle: "ECOCERT, USDA Organic & COSMOS Explained",
+    cardTitle: "ECOCERT, USDA Organic and COSMOS Explained",
     cardSummary:
       "What each organic certification for argan oil means, which markets require which logo, and how to verify a supplier's certificate.",
     image: `${IMG}/argan-kernels-hand-sorting-basket.webp`,
@@ -1130,7 +1130,7 @@ const comparison: ExtraBlogPost = {
     slug: "argan-oil-vs-jojoba-rosehip-prickly-pear",
     category: "use",
     tag: "Formulation",
-    cardTitle: "Argan vs Jojoba, Rosehip & Prickly Pear",
+    cardTitle: "Argan vs Jojoba, Rosehip and Prickly Pear",
     cardSummary:
       "How argan oil compares with jojoba, rosehip and prickly pear seed oil on texture, stability, skin feel and cost — and when to blend them.",
     image: `${IMG}/argan-oil-dropper-bottles-bulk-batch.webp`,

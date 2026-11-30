@@ -144,7 +144,7 @@ export const es: Dictionary = {
         "Todas las respuestas para compradores B2B: volúmenes mínimos, certificados de laboratorio (COA), Incoterms (FOB, CIF, DDP) y plazos de marca blanca.",
       twitterTitle: "FAQ B2B Aceite de Argán Mayorista | Todo lo que Necesita Saber",
       twitterDescription:
-        "Respuestas a compradores B2B sobre MOQ a granel, análisis de laboratorio COA, certificados ecológicos USDA & ECOCERT y transporte mundial.",
+        "Respuestas a compradores B2B sobre MOQ a granel, análisis de laboratorio COA, certificados ecológicos USDA y ECOCERT y transporte mundial.",
     },
     contact: {
       title: "Comprar Aceite de Argán al Por Mayor | Presupuesto Exportación",
@@ -231,7 +231,7 @@ export const es: Dictionary = {
     },
     stats: [
       { strong: "100 %", label: "Aceite puro sin refinar" },
-      { strong: "USDA & ECOCERT", label: "Ecológico certificado" },
+      { strong: "USDA y ECOCERT", label: "Ecológico certificado" },
       { strong: "Salida de fábrica", label: "Marrakech, Marruecos" },
     ],
     benefits: {

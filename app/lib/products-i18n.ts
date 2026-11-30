@@ -132,14 +132,14 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
   },
   "organic-certified-argan-oil": {
     chip: "Certifiée Biologique",
-    cardTitle: "Certifications USDA & ECOCERT",
+    cardTitle: "Certifications USDA et ECOCERT",
     cardSummary:
       "Huile d'argan biologique certifiée par ECOCERT et USDA Organic. Traçabilité intégrale depuis les forêts d'arganiers protégées de l'UNESCO.",
-    name: "Huile d'Argan Bio Certifiée ECOCERT & USDA",
-    h1: "Huile d'Argan Bio Certifiée en Gros (USDA & ECOCERT)",
+    name: "Huile d'Argan Bio Certifiée ECOCERT et USDA",
+    h1: "Huile d'Argan Bio Certifiée en Gros (USDA et ECOCERT)",
     lede:
       "Fourniture d'huile d'argan 100% biologique certifiée pour les laboratoires cosmétiques et importateurs exigeants. Certificats de transaction et traçabilité complète de l'arbre au flacon.",
-    metaTitle: "Huile d'Argan Bio en Gros | Certifiée ECOCERT & USDA Maroc",
+    metaTitle: "Huile d'Argan Bio en Gros | Certifiée ECOCERT et USDA Maroc",
     metaDescription:
       "Achetez de l'huile d'argan bio certifiée en gros. ECOCERT, USDA Organic, fûts et cuves IBC direct producteur d'Agadir au Maroc.",
     keywords: [
@@ -149,7 +149,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
       "fournisseur argan biologique maroc",
     ],
     facts: [
-      { label: "Certification", value: "ECOCERT Greenlife & USDA Organic" },
+      { label: "Certification", value: "ECOCERT Greenlife et USDA Organic" },
       { label: "Origine", value: "Réserve de biosphère de l'arganeraie UNESCO" },
       { label: "Pureté", value: "100% biologique, sans résidus de pesticides" },
       { label: "Audit", value: "Contrôles annuels et certificats par lot" },
@@ -208,7 +208,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
     cardTitle: "Fûts de 200L et Cuves IBC 1000L",
     cardSummary:
       "Capacités de production industrielle pour les marques, formulateurs et usines de conditionnement. Livraisons fiables et constantes.",
-    name: "Huile d'Argan en Vrac (Fûts & IBC)",
+    name: "Huile d'Argan en Vrac (Fûts et IBC)",
     h1: "Huile d'Argan en Vrac Industriel en Gros",
     lede:
       "Approvisionnement direct pour marques cosmétiques et usines de fabrication. Conditionnements en jerrycans de 25L, fûts métalliques de 200L et conteneurs IBC de 1 000L au départ de Marrakech.",
@@ -386,10 +386,10 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
     cardSummary:
       "L'huile cosmétique mono-ingrédient de référence. Pressée à froid, brute ou désodorisée pour visage, cheveux et corps.",
     name: "Huile d'Argan 100% Pure Marque Blanche",
-    h1: "Huile d'Argan 100% Pure — Marque Blanche & Vrac",
+    h1: "Huile d'Argan 100% Pure — Marque Blanche et Vrac",
     lede:
       "Huile d'argan cosmétique pure pressée à froid, conditionnée sous votre marque. Flacons compte-gouttes verre 30ml, 50ml et 100ml avec bouchons dorés, bambou ou noir mat. Certificat d'analyse pour chaque lot.",
-    metaTitle: "Huile d'Argan 100% Pure Marque Blanche | Vrac & Flacons",
+    metaTitle: "Huile d'Argan 100% Pure Marque Blanche | Vrac et Flacons",
     metaDescription:
       "Huile d'argan marocaine 100% pure marque blanche. Flacons compte-gouttes 30ml, 50ml, 100ml. MOQ dès 100 unités. Export direct Marrakech avec COA.",
     keywords: [
@@ -477,7 +477,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
         body: "Idéal comme sérum visage signature à forte valeur perçue.",
       },
       {
-        title: "Spas & Instituts de Beauté",
+        title: "Spas et Instituts de Beauté",
         body: "Soin prestige cabine et produit de revente en boutique.",
       },
       {
@@ -485,7 +485,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
         body: "Finition brillante et protectrice pour les cheveux après coiffage.",
       },
       {
-        title: "E-Commerce & Marketplaces",
+        title: "E-Commerce et Marketplaces",
         body: "Lancement facile et rapide avec code-barres conforme.",
       },
     ],
@@ -517,7 +517,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
     cardSummary:
       "Formule enrichie pour brillance, contrôle des frisottis et protection thermique. Fini soyeux et léger.",
     name: "Sérum Capillaire à l'Argan Marque Blanche",
-    h1: "Sérum Capillaire Traitant à l'Argan en Gros & Marque Blanche",
+    h1: "Sérum Capillaire Traitant à l'Argan en Gros et Marque Blanche",
     lede:
       "Sérum professionnel de qualité salon formulé à base d'huile d'argan du Maroc, de silicones volatils doux et de vitamine E. Apporte un éclat miroir instantané, dompte les frisottis et protège jusqu'à 230°C.",
     metaTitle: "Sérum Cheveux à l'Argan Marque Blanche | Soin Capillaire Gros",
@@ -629,14 +629,14 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
   },
   "argan-prickly-pear-face-elixir": {
     chip: "Anti-Âge",
-    cardTitle: "Élixir Visage Argan & Figue de Barbarie",
+    cardTitle: "Élixir Visage Argan et Figue de Barbarie",
     cardSummary:
       "Mélange précieux associant huile d'argan bio et huile rare de pépins de figue de barbarie pour une régénération cellulaire intense.",
-    name: "Élixir Visage Argan & Figue de Barbarie",
-    h1: "Élixir Visage Argan & Figue de Barbarie — Anti-Âge Luxe en Gros",
+    name: "Élixir Visage Argan et Figue de Barbarie",
+    h1: "Élixir Visage Argan et Figue de Barbarie — Anti-Âge Luxe en Gros",
     lede:
       "Le summum du luxe végétal marocain. Une synergie d'huile d'argan pressée à froid et de précieuse huile de pépins de figue de barbarie (Opuntia Ficus-Indica). Conçu pour les gammes anti-âge haut de gamme exigeant une efficacité antirides prouvée.",
-    metaTitle: "Élixir Visage Argan & Figue de Barbarie | Anti-Âge Marque Blanche",
+    metaTitle: "Élixir Visage Argan et Figue de Barbarie | Anti-Âge Marque Blanche",
     metaDescription:
       "Élixir anti-âge argan et pépins de figue de barbarie sous votre marque. Flacons 30ml/50ml. Formule bio d'exception. Forte marge. MOQ dès 100 unités.",
     keywords: [
@@ -721,11 +721,11 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
         body: "Soin de nuit régénérant ou élixir de jeunesse phare.",
       },
       {
-        title: "Spas hôteliers & cliniques esthétiques",
+        title: "Spas hôteliers et cliniques esthétiques",
         body: "Soin post-peeling ou récupération post-soin.",
       },
     ],
-    faqTitle: "FAQ — Élixir Argan & Figue de Barbarie",
+    faqTitle: "FAQ — Élixir Argan et Figue de Barbarie",
     faq: [
       {
         question: "Quelle est la proportion de figue de barbarie ?",
@@ -748,7 +748,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
     cardSummary:
       "Soin nourrissant pour barbe et peau du visage. Assouplit les poils drus, apaise les démangeaisons et parfume subtilement.",
     name: "Huile Barbe à l'Argan Marque Blanche",
-    h1: "Huile à Barbe à l'Argan en Gros & Marque Blanche pour Barbiers",
+    h1: "Huile à Barbe à l'Argan en Gros et Marque Blanche pour Barbiers",
     lede:
       "Soin artisanal pour barbiers modernes et marques de grooming masculin. Associe l'huile d'argan du Maroc au jojoba et à l'amande douce pour dompter les barbes épaisses, éliminer les pellicules de barbe et hydrater la peau sous-jacente.",
     metaTitle: "Huile Barbe à l'Argan Marque Blanche | Soin Barbier Gros",
@@ -833,7 +833,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
     applicationsTitle: "Débouchés commerciaux",
     applications: [
       {
-        title: "Salons barbiers & coiffeurs homme",
+        title: "Salons barbiers et coiffeurs homme",
         body: "Vente comptoir à forte marge et soin serviette chaude.",
       },
       {
@@ -860,14 +860,14 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
   },
   "argan-body-massage-oil": {
     chip: "Soins Corps",
-    cardTitle: "Huile Corps & Massage à l'Argan",
+    cardTitle: "Huile Corps et Massage à l'Argan",
     cardSummary:
       "Huile corporelle nourrissante et polyvalente. Scelle l'hydratation après la douche ou offre une glisse idéale pour les massages en spa.",
-    name: "Huile Corps & Massage à l'Argan Marque Blanche",
-    h1: "Huile Corps & Massage à l'Argan en Gros pour Spas & Instituts",
+    name: "Huile Corps et Massage à l'Argan Marque Blanche",
+    h1: "Huile Corps et Massage à l'Argan en Gros pour Spas et Instituts",
     lede:
       "Huile de massage professionnelle formulée à base d'huile d'argan pure du Maroc et d'émollients botaniques soyeux. Glisse fluide et prolongée pour cabines de spa ou huile sèche satinée après le bain.",
-    metaTitle: "Huile Corps & Massage à l'Argan Marque Blanche | Spas Gros",
+    metaTitle: "Huile Corps et Massage à l'Argan Marque Blanche | Spas Gros",
     metaDescription:
       "Huile corps et massage à l'argan en gros marque blanche. Flacons pompe 100ml, 200ml, 250ml. Glisse spa parfaite. MOQ dès 100 unités.",
     keywords: [
@@ -949,7 +949,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
     applicationsTitle: "Secteurs ciblés",
     applications: [
       {
-        title: "Spas d'hôtels & Resorts",
+        title: "Spas d'hôtels et Resorts",
         body: "Usage cabine et vente en boutique bien-être.",
       },
       {
@@ -961,7 +961,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
         body: "À combiner avec savon noir marocain et gant kessa.",
       },
     ],
-    faqTitle: "FAQ — Huile Corps & Massage",
+    faqTitle: "FAQ — Huile Corps et Massage",
     faq: [
       {
         question: "Tache-t-elle les draps de massage ?",
@@ -980,14 +980,14 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
   },
   "usda-organic-argan-oil": {
     chip: "Bio Certifiée",
-    cardTitle: "Huile d'Argan Certifiée Bio USDA & ECOCERT",
+    cardTitle: "Huile d'Argan Certifiée Bio USDA et ECOCERT",
     cardSummary:
       "Huile biologique avec traçabilité complète jusqu'à la récolte en coopérative. Conforme aux standards internationaux de la clean beauty.",
     name: "Huile d'Argan Bio Certifiée USDA Marque Blanche",
-    h1: "Huile d'Argan Certifiée Bio USDA & ECOCERT en Gros",
+    h1: "Huile d'Argan Certifiée Bio USDA et ECOCERT en Gros",
     lede:
       "Huile d'argan 100% biologique bénéficiant de la double certification USDA NOP et ECOCERT Cosmos Organic. Récolte sauvage en forêt d'arganiers protégée, pressée mécaniquement à froid à Agadir. Flacons verre violet anti-UV pour les réseaux de distribution exigeants.",
-    metaTitle: "Huile d'Argan Bio USDA & ECOCERT Gros | Marque Blanche Certifiée",
+    metaTitle: "Huile d'Argan Bio USDA et ECOCERT Gros | Marque Blanche Certifiée",
     metaDescription:
       "Huile d'argan bio certifiée USDA et ECOCERT en gros. Flacons 30ml, 50ml, 100ml. Traçabilité coopérative garantie. MOQ dès 200 unités avec certificat.",
     keywords: [
@@ -1060,7 +1060,7 @@ const FR_PRODUCTS: Record<string, ProductLocalization> = {
     specsTitle: "Profil technique et conformité",
     specs: [
       { label: "Source botanique", value: "Argania spinosa L. Skeels" },
-      { label: "Certificats", value: "USDA NOP, ECOCERT Organic (CE 834/2007 & Cosmos Standard)" },
+      { label: "Certificats", value: "USDA NOP, ECOCERT Organic (CE 834/2007 et Cosmos Standard)" },
       { label: "Pureté", value: "100.0% Huile d'Argan Vierge Biologique" },
       { label: "Contenances", value: "30 ml, 50 ml, 100 ml en verre" },
       { label: "Flacon", value: "Verre violet Miron ou ambré opaque" },
@@ -3069,7 +3069,7 @@ const AR_PRODUCTS: Record<string, ProductLocalization> = {
     specsTitle: "الملف الفني والمطابقة",
     specs: [
       { label: "المصدر النباتي", value: "Argania spinosa L. Skeels" },
-      { label: "الشهادات", value: "USDA NOP, ECOCERT Organic (EC 834/2007 & Cosmos Standard)" },
+      { label: "الشهادات", value: "USDA NOP, ECOCERT Organic (EC 834/2007 و Cosmos Standard)" },
       { label: "النقاوة", value: "100.0% زيت أركان بكر عضوي بدون أي خلط" },
       { label: "الأحجام", value: "30 مل، 50 مل، 100 مل زجاج" },
       { label: "الزجاج", value: "زجاج بنفسجي Miron أو زجاج عنبري دوائي" },

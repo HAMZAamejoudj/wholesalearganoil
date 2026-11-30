@@ -210,9 +210,9 @@ export const PRODUCTS: Product[] = [
     image: "/assets/img/certified-organic.jpg",
     imageAlt: "Certified organic USDA and ECOCERT Moroccan argan oil",
     name: "USDA and ECOCERT Organic Argan Oil",
-    h1: "USDA & ECOCERT Organic Argan Oil Wholesale",
+    h1: "USDA and ECOCERT Organic Argan Oil Wholesale",
     lede: "Certified organic Moroccan argan oil for brands that must document origin, farming practice, and processing. ECOCERT and USDA Organic paperwork travels with every wholesale lot, so your labels and import files stay aligned.",
-    metaTitle: "Organic Argan Oil Wholesale | USDA & ECOCERT Morocco",
+    metaTitle: "Organic Argan Oil Wholesale | USDA and ECOCERT Morocco",
     metaDescription:
       "Organic argan oil wholesale from Morocco. USDA Organic and ECOCERT lots with batch certificates for USA and EU cosmetic brands.",
     keywords: [
@@ -353,7 +353,7 @@ export const PRODUCTS: Product[] = [
     name: "Bulk Moroccan Argan Oil",
     h1: "Bulk Argan Oil Wholesale – 1 Liter to 1000L IBC",
     lede: "Export-ready Moroccan argan oil packed to the volume you actually run: sample bottles, 5-liter jerrycans, 200-liter drums, and 1000-liter IBC totes. Same oil, same lot documents, scaled to startups and factories.",
-    metaTitle: "Bulk Argan Oil Wholesale | 1L, 5L, 200L Drums & IBC Totes",
+    metaTitle: "Bulk Argan Oil Wholesale | 1L, 5L, 200L Drums and IBC Totes",
     metaDescription:
       "Order wholesale Moroccan argan oil in 1-liter bottles, 5L jerrycans, 200L drums, and 1000L IBC totes. Export-ready packaging from Marrakech, Morocco.",
     keywords: [
@@ -494,7 +494,7 @@ export const PRODUCTS: Product[] = [
     name: "Traceable Wholesale Argan Oil with COA and SDS",
     h1: "Traceable Argan Oil Wholesale with COA and SDS",
     lede: "Lot-coded Moroccan argan oil with a document set your quality team can file: certificate of analysis, SDS, origin papers, and organic certificates when required. Traceability from cooperative to container, not a generic spec sheet.",
-    metaTitle: "Traceable Argan Oil Wholesale | COA, SDS & Export Docs",
+    metaTitle: "Traceable Argan Oil Wholesale | COA, SDS and Export Docs",
     metaDescription:
       "Every wholesale argan oil batch ships with COA, SDS, origin papers, and organic certificates. Full traceability from Moroccan cooperatives to your facility.",
     keywords: [
@@ -774,10 +774,10 @@ export const PRODUCTS: Product[] = [
     image: "/assets/img/argan-oil-private-label-bottle.jpg",
     imageAlt: "Private label bottle of 100% pure Moroccan argan oil with dropper",
     name: "100% Pure Moroccan Argan Oil Private Label",
-    h1: "100% Pure Moroccan Argan Oil — Private Label & Wholesale",
+    h1: "100% Pure Moroccan Argan Oil — Private Label and Wholesale",
     lede:
       "Factory-direct, retail-ready 100% pure cold-pressed Moroccan argan oil bottled under your brand. Available in 30ml, 50ml, and 100ml amber or clear glass droppers with custom foil labels, tamper-evident seals, and full batch COA compliance.",
-    metaTitle: "100% Pure Moroccan Argan Oil | Private Label & Wholesale",
+    metaTitle: "100% Pure Moroccan Argan Oil | Private Label and Wholesale",
     metaDescription:
       "Buy wholesale private label 100% pure Moroccan argan oil. 30ml, 50ml, 100ml dropper bottles. Low MOQ from 100 units. Direct Marrakech export with COA.",
     keywords: [
@@ -791,10 +791,10 @@ export const PRODUCTS: Product[] = [
       { label: "Extraction", value: "100% Cold-pressed mechanical extraction" },
       { label: "Available Sizes", value: "30ml, 50ml, 100ml glass dropper bottles" },
       { label: "Minimum Order", value: "100 units (White Label) / 500 (Custom Box)" },
-      { label: "Turnaround", value: "2 to 3 weeks production & dispatch" },
+      { label: "Turnaround", value: "2 to 3 weeks production and dispatch" },
     ],
     overview: {
-      title: "The Essential Hero SKU for Clean Beauty & Wellness Brands",
+      title: "The Essential Hero SKU for Clean Beauty and Wellness Brands",
       paragraphs: [
         "Pure Moroccan argan oil (INCI: Argania Spinosa Kernel Oil) remains the undisputed gold standard in botanical single-ingredient beauty. Sourced directly from our certified women's cooperatives in the Souss-Massa valley, each batch is cold-pressed from unroasted kernels to ensure maximum tocopherol (Vitamin E) and essential fatty acid retention.",
         "For indie brands, dermatologists, salons, and established cosmetics houses, this SKU represents the fastest route to market. We deliver turn-key bottles filled, capped with your choice of matte black, bamboo, or metallic gold droppers, and labelled with your custom brand artwork.",
@@ -805,7 +805,7 @@ export const PRODUCTS: Product[] = [
       image: "/assets/img/cosmetic-argan.jpg",
       imageAlt: "Pure Moroccan argan oil droplets and golden glass packaging",
     },
-    benefitsTitle: "Key Formulation & Product Advantages",
+    benefitsTitle: "Key Formulation and Product Advantages",
     benefitsIntro:
       "Why single-ingredient pure argan oil remains a top seller in global skincare and haircare.",
     benefits: [
@@ -822,7 +822,7 @@ export const PRODUCTS: Product[] = [
         body: "Composed of roughly 80% unsaturated oleic and linoleic acids that penetrate deeply without clogging pores (comedogenic rating 0).",
       },
       {
-        title: "Consumer Trust & Proven Demand",
+        title: "Consumer Trust and Proven Demand",
         body: "Recognized globally as a premium luxury staple with exceptionally strong repeat-purchase loyalty.",
       },
     ],
@@ -845,11 +845,11 @@ export const PRODUCTS: Product[] = [
         body: "Precision pneumatic filling in sterile ISO-compliant facilities into UV-protective amber, matte, or clear glass.",
       },
       {
-        title: "Custom Labeling & Tamper Seal",
+        title: "Custom Labeling and Tamper Seal",
         body: "High-resolution waterproof label application, batch lot coding, expiration dating, and tamper-evident shrink bands.",
       },
     ],
-    specsTitle: "Bottling & Packaging Specifications",
+    specsTitle: "Bottling and Packaging Specifications",
     specs: [
       { label: "INCI Name", value: "Argania Spinosa Kernel Oil" },
       { label: "Standard Bottle Sizes", value: "30 ml (1 fl oz), 50 ml (1.7 fl oz), 100 ml (3.4 fl oz)" },
@@ -860,14 +860,14 @@ export const PRODUCTS: Product[] = [
       { label: "Lead Time", value: "10-15 business days plus express air or ocean transit" },
       { label: "Certificates Provided", value: "Certificate of Analysis (COA), MSDS, Microbe Test, Origin Certificate" },
     ],
-    applicationsTitle: "Target Retail & Brand Channels",
+    applicationsTitle: "Target Retail and Brand Channels",
     applications: [
       {
         title: "Indie Clean Beauty Brands",
         body: "Position as a hero organic face oil with high margins and clean ingredient claims.",
       },
       {
-        title: "Luxury Spas & Wellness Clinics",
+        title: "Luxury Spas and Wellness Clinics",
         body: "Offer as an exclusive take-home post-facial elixir or manicure repair oil.",
       },
       {
@@ -875,7 +875,7 @@ export const PRODUCTS: Product[] = [
         body: "Retail as a pure finishing serum for heat protection, frizz control, and luminous shine.",
       },
       {
-        title: "Amazon & E-Commerce Sellers",
+        title: "Amazon and E-Commerce Sellers",
         body: "Launch quickly with compliant barcodes, retail cartons, and high consumer search volume.",
       },
     ],
@@ -932,7 +932,7 @@ export const PRODUCTS: Product[] = [
       { label: "Formula", value: "Argan oil + botanical silicones + Vitamin E" },
       { label: "Packaging", value: "50ml, 100ml amber or frosted glass pump bottles" },
       { label: "MOQ", value: "200 units with custom silk-screen or label" },
-      { label: "Key Benefit", value: "Instant frizz control, heat protection & high shine" },
+      { label: "Key Benefit", value: "Instant frizz control, heat protection and high shine" },
     ],
     overview: {
       title: "Professional Salon-Grade Argan Hair Therapy",
@@ -963,11 +963,11 @@ export const PRODUCTS: Product[] = [
         body: "Leaves fine to thick hair completely weightless with movement, bounce, and non-oily touch.",
       },
       {
-        title: "Split-End Healing & Slip",
+        title: "Split-End Healing and Slip",
         body: "Lubricates brittle ends to prevent mechanical breakage during brushing and styling.",
       },
     ],
-    processTitle: "Precision Blending & Bottling Standards",
+    processTitle: "Precision Blending and Bottling Standards",
     processIntro:
       "Manufactured under strict ISO 22716 Good Manufacturing Practice (GMP) standards.",
     processImage: "/assets/img/argan-beauty.jpg",
@@ -982,7 +982,7 @@ export const PRODUCTS: Product[] = [
         body: "Optional infusion of IFRA-compliant allergen-tested fragrances (oriental blossom, French amber, citrus vanilla).",
       },
       {
-        title: "Viscosity & pH Validation",
+        title: "Viscosity and pH Validation",
         body: "Every batch is tested for exact viscosity (1200-1800 cPs) to ensure smooth pump dispensing.",
       },
       {
@@ -990,7 +990,7 @@ export const PRODUCTS: Product[] = [
         body: "Fitted with precision cosmetic pumps with secure twist-lock mechanisms and transparent overcaps.",
       },
     ],
-    specsTitle: "Product Specifications & Packaging",
+    specsTitle: "Product Specifications and Packaging",
     specs: [
       { label: "Function", value: "Leave-in hair serum, heat protectant, shine elixir" },
       { label: "Standard Bottle Sizes", value: "50 ml (1.7 fl oz), 100 ml (3.4 fl oz)" },
@@ -1012,7 +1012,7 @@ export const PRODUCTS: Product[] = [
         body: "Hero styling product for DTC subscription boxes and hair wellness lines.",
       },
       {
-        title: "Textured & Curly Hair Collections",
+        title: "Textured and Curly Hair Collections",
         body: "Moisture sealing oil for curls, coils, and chemically processed tresses.",
       },
     ],
@@ -1041,18 +1041,18 @@ export const PRODUCTS: Product[] = [
   {
     slug: "argan-prickly-pear-face-elixir",
     chip: "Anti-Aging",
-    cardTitle: "Argan & Prickly Pear Face Elixir",
+    cardTitle: "Argan and Prickly Pear Face Elixir",
     cardSummary:
       "High-value luxury blend combining organic argan oil with rare prickly pear seed oil and vitamin E for deep cellular hydration and youth restoration.",
     image: "/assets/img/cosmetic-argan-bottles.jpg",
     imageAlt: "Argan and prickly pear seed oil luxury face elixir bottles",
-    name: "Argan & Prickly Pear Face Elixir Private Label",
-    h1: "Argan & Prickly Pear Face Elixir — Luxury Anti-Aging Wholesale",
+    name: "Argan and Prickly Pear Face Elixir Private Label",
+    h1: "Argan and Prickly Pear Face Elixir — Luxury Anti-Aging Wholesale",
     lede:
       "The pinnacle of Moroccan botanical luxury. Formulated with 100% pure cold-pressed argan oil combined with rare virgin prickly pear seed oil (Opuntia Ficus-Indica) and natural vitamin E. Designed for premium prestige skincare lines requiring maximum anti-wrinkle potency.",
-    metaTitle: "Argan & Prickly Pear Face Elixir | Private Label Anti-Aging",
+    metaTitle: "Argan and Prickly Pear Face Elixir | Private Label Anti-Aging",
     metaDescription:
-      "Prestige private label argan & prickly pear face elixir. Anti-aging luxury oil in 30ml/50ml droppers. High margin botanical formula. MOQ 100 units.",
+      "Prestige private label argan and prickly pear face elixir. Anti-aging luxury oil in 30ml/50ml droppers. High margin botanical formula. MOQ 100 units.",
     keywords: [
       "prickly pear argan oil wholesale",
       "private label face elixir",
@@ -1099,7 +1099,7 @@ export const PRODUCTS: Product[] = [
         body: "Argan's squalene and sterols reinforce the stratum corneum barrier against environmental dehydration.",
       },
     ],
-    processTitle: "Cold Press Extraction & Synergy Blending",
+    processTitle: "Cold Press Extraction and Synergy Blending",
     processIntro:
       "Pure unroasted seed pressing and nitrogen-purged bottling to preserve heat-sensitive actives.",
     processImage: "/assets/img/img2.jfif",
@@ -1122,7 +1122,7 @@ export const PRODUCTS: Product[] = [
         body: "Sealed with luxury heavy-base glass droppers, UV-blocking amber, or velvet matte soft-touch glass.",
       },
     ],
-    specsTitle: "Formulation & Packaging Specs",
+    specsTitle: "Formulation and Packaging Specs",
     specs: [
       { label: "INCI Ingredients", value: "Argania Spinosa Kernel Oil, Opuntia Ficus-Indica Seed Oil, Tocopherol" },
       { label: "Target Skin Types", value: "Mature, dry, combination, sensitive, hyperpigmented" },
@@ -1140,7 +1140,7 @@ export const PRODUCTS: Product[] = [
         body: "Positioned as the flagship overnight repair nectar or anti-wrinkle facial oil.",
       },
       {
-        title: "Medical Spa & Aesthetician Backbar",
+        title: "Medical Spa and Aesthetician Backbar",
         body: "Post-microneedling, chemical peel, or dermaplaning soothing recovery treatment.",
       },
       {
@@ -1148,7 +1148,7 @@ export const PRODUCTS: Product[] = [
         body: "Appeals to discerning shoppers demanding 100% natural, active-rich plant skincare.",
       },
     ],
-    faqTitle: "Argan & Prickly Pear Elixir — FAQ",
+    faqTitle: "Argan and Prickly Pear Elixir — FAQ",
     faq: [
       {
         question: "What percentage of prickly pear seed oil is included in the elixir?",
@@ -1168,7 +1168,7 @@ export const PRODUCTS: Product[] = [
     ],
     ctaTitle: "Formulate Your Luxury Anti-Aging Elixir",
     ctaDescription:
-      "Request formulation samples and discover why argan & prickly pear is the fastest growing luxury skincare segment.",
+      "Request formulation samples and discover why argan and prickly pear is the fastest growing luxury skincare segment.",
   },
   {
     slug: "argan-beard-conditioning-oil",
@@ -1182,7 +1182,7 @@ export const PRODUCTS: Product[] = [
     h1: "Private Label Argan Beard Conditioning Oil Wholesale",
     lede:
       "Premium artisan beard care formulated for modern barbershops, men's grooming brands, and boutique retail. Combines pure Moroccan argan oil with jojoba, sweet almond, and botanical extracts to soften wire-like beard bristles, eliminate beard dandruff (beardruff), and soothe itchy facial skin.",
-    metaTitle: "Private Label Argan Beard Oil | Barber & Men's Grooming Wholesale",
+    metaTitle: "Private Label Argan Beard Oil | Barber and Men's Grooming Wholesale",
     metaDescription:
       "Private label argan beard oil wholesale. 30ml and 60ml bottles. Softens coarse whiskers, stops beard itch. Low MOQ 150 units for barbershop lines.",
     keywords: [
@@ -1215,7 +1215,7 @@ export const PRODUCTS: Product[] = [
       "Dual-action benefits addressing both the beard hair and the sensitive facial dermis beneath.",
     benefits: [
       {
-        title: "Eliminates Beardruff & Dry Flakes",
+        title: "Eliminates Beardruff and Dry Flakes",
         body: "Deeply moisturizes the hidden skin beneath facial hair, stopping flaking and uncomfortable tightness.",
       },
       {
@@ -1231,7 +1231,7 @@ export const PRODUCTS: Product[] = [
         body: "Absorbs within minutes leaving a natural, healthy beard luster without oily transfer to shirts or hands.",
       },
     ],
-    processTitle: "Barbershop Craftsmanship & Clean Bottling",
+    processTitle: "Barbershop Craftsmanship and Clean Bottling",
     processIntro:
       "Small-batch blending for peak aromatic stability and shelf performance.",
     processImage: "/assets/img/argan-oil-bottles.jpg",
@@ -1254,7 +1254,7 @@ export const PRODUCTS: Product[] = [
         body: "Filled into UV-protective amber or apothecary matte black bottles with precise flow-control droppers.",
       },
     ],
-    specsTitle: "Packaging & Formulation Details",
+    specsTitle: "Packaging and Formulation Details",
     specs: [
       { label: "Primary Ingredients", value: "Argania Spinosa Kernel Oil, Simmondsia Chinensis Seed Oil, Prunus Amygdalus Dulcis Oil, Tocopherol" },
       { label: "Bottle Sizes", value: "30 ml (1 fl oz), 60 ml (2 fl oz)" },
@@ -1268,15 +1268,15 @@ export const PRODUCTS: Product[] = [
     applicationsTitle: "Target Commercial Opportunities",
     applications: [
       {
-        title: "Barbershops & Grooming Salons",
+        title: "Barbershops and Grooming Salons",
         body: "High markup retail product at reception desks and service add-on during hot towel shaves.",
       },
       {
-        title: "Men's Lifestyle & E-Commerce Brands",
+        title: "Men's Lifestyle and E-Commerce Brands",
         body: "Essential SKU for men's personal care subscription boxes and gift sets.",
       },
       {
-        title: "Apparel & Tattoo Parlors",
+        title: "Apparel and Tattoo Parlors",
         body: "Companion lifestyle accessory for modern urban grooming collections.",
       },
     ],
@@ -1305,16 +1305,16 @@ export const PRODUCTS: Product[] = [
   {
     slug: "argan-body-massage-oil",
     chip: "Body Care",
-    cardTitle: "Argan Body & Massage Oil",
+    cardTitle: "Argan Body and Massage Oil",
     cardSummary:
       "Versatile, nourishing body oil that locks in moisture after showering or provides smooth glide for professional spa massage therapies.",
     image: "/assets/img/argan-oil-bottles.jpg",
     imageAlt: "Private label argan body and massage oil bottles",
-    name: "Argan Body & Massage Oil Private Label",
-    h1: "Private Label Argan Body & Massage Oil Wholesale",
+    name: "Argan Body and Massage Oil Private Label",
+    h1: "Private Label Argan Body and Massage Oil Wholesale",
     lede:
       "Luxurious professional spa-grade body and massage oil combining pure Moroccan argan oil with botanical emollients. Engineered for effortless glide without tacky drag during massage, or as an all-over daily post-shower dry oil for satin-soft skin.",
-    metaTitle: "Private Label Argan Body & Massage Oil | Spa Wholesale",
+    metaTitle: "Private Label Argan Body and Massage Oil | Spa Wholesale",
     metaDescription:
       "Wholesale private label argan body and massage oil. 100ml, 200ml, 250ml pump bottles. Premium glide for luxury spas and body care brands. MOQ 100.",
     keywords: [
@@ -1331,10 +1331,10 @@ export const PRODUCTS: Product[] = [
       { label: "MOQ", value: "100 units (White Label) / 500 units (Custom Silk Print)" },
     ],
     overview: {
-      title: "The Quintessential Moroccan Hammam & Spa Luxury",
+      title: "The Quintessential Moroccan Hammam and Spa Luxury",
       paragraphs: [
         "For centuries, Moroccan body wellness rituals have centered around the restorative touch of argan oil. In modern luxury spa environments, therapists require an oil that strikes the perfect equilibrium: extended workability and glide without greasy pooling, followed by deep skin absorption that leaves the guest glowing rather than stained.",
-        "Our Argan Body & Massage Oil is formulated using cold-pressed argan oil as the hero active, fortified with skin-softening sweet almond, apricot kernel, and fractionated coconut oil. It spreads smoothly over large muscle groups, releases subtle aromatic tension, and drenches dry skin in essential fatty acids.",
+        "Our Argan Body and Massage Oil is formulated using cold-pressed argan oil as the hero active, fortified with skin-softening sweet almond, apricot kernel, and fractionated coconut oil. It spreads smoothly over large muscle groups, releases subtle aromatic tension, and drenches dry skin in essential fatty acids.",
         "Offered in 100ml, 200ml, and 250ml sleek pump bottles or eco-chic brushed aluminum containers with lockable lotion pumps for spa cabana convenience.",
       ],
       quote:
@@ -1342,7 +1342,7 @@ export const PRODUCTS: Product[] = [
       image: "/assets/img/argan-beauty.jpg",
       imageAlt: "Moroccan luxury spa body massage with golden argan oil",
     },
-    benefitsTitle: "Spa Performance & Body Nourishment",
+    benefitsTitle: "Spa Performance and Body Nourishment",
     benefitsIntro:
       "Formulated to satisfy both demanding licensed massage therapists and luxury retail consumers.",
     benefits: [
@@ -1355,7 +1355,7 @@ export const PRODUCTS: Product[] = [
         body: "Applied to damp skin after bathing, it traps water molecules inside the epidermis for 24-hour supple softness.",
       },
       {
-        title: "Calms Sun-Exposed & Parched Skin",
+        title: "Calms Sun-Exposed and Parched Skin",
         body: "High squalene and sterol concentrations soothe sun-kissed skin, peeling, and rough elbow and heel patches.",
       },
       {
@@ -1363,7 +1363,7 @@ export const PRODUCTS: Product[] = [
         body: "Washes cleanly out of professional spa linens and cotton towels when laundered with standard commercial cycles.",
       },
     ],
-    processTitle: "Spa Formulation & Filling Integrity",
+    processTitle: "Spa Formulation and Filling Integrity",
     processIntro:
       "Precision blended for optimal thermodynamic slip and extended shelf stability.",
     processImage: "/assets/img/pallet-export.jpg",
@@ -1375,7 +1375,7 @@ export const PRODUCTS: Product[] = [
       },
       {
         title: "Aromatherapy Infusion",
-        body: "Infused with therapeutic essential oil synergies (Verbena & Orange Blossom, Moroccan Mint, Damask Rose, or Eucalyptus).",
+        body: "Infused with therapeutic essential oil synergies (Verbena and Orange Blossom, Moroccan Mint, Damask Rose, or Eucalyptus).",
       },
       {
         title: "Microbiological Clearance",
@@ -1386,7 +1386,7 @@ export const PRODUCTS: Product[] = [
         body: "Equipped with wide-orifice locking lotion pumps or leak-proof aluminum caps designed for oily hand handling.",
       },
     ],
-    specsTitle: "Packaging Specifications & Options",
+    specsTitle: "Packaging Specifications and Options",
     specs: [
       { label: "Usage", value: "Full body hydration oil, professional spa massage medium, bath soak" },
       { label: "Standard Bottle Sizes", value: "100 ml (3.4 fl oz), 200 ml (6.8 fl oz), 250 ml (8.5 fl oz), 1L Spa Jug" },
@@ -1400,7 +1400,7 @@ export const PRODUCTS: Product[] = [
     applicationsTitle: "Target Channels",
     applications: [
       {
-        title: "Luxury Resort & Hotel Spas",
+        title: "Luxury Resort and Hotel Spas",
         body: "Turnkey massage oil for cabana treatments and branded retail boutique shelves.",
       },
       {
@@ -1408,11 +1408,11 @@ export const PRODUCTS: Product[] = [
         body: "Expand your line beyond face care into high-margin body elixirs.",
       },
       {
-        title: "Bath & Body Gift Collections",
+        title: "Bath and Body Gift Collections",
         body: "Pair with Moroccan black soap and kessa gloves for authentic Hammam home kits.",
       },
     ],
-    faqTitle: "Private Label Body & Massage Oil — FAQ",
+    faqTitle: "Private Label Body and Massage Oil — FAQ",
     faq: [
       {
         question: "Does this oil stain hotel spa linens?",
@@ -1443,12 +1443,12 @@ export const PRODUCTS: Product[] = [
     image: "/assets/img/img10.jfif",
     imageAlt: "USDA certified organic argan oil bottles with gold cap",
     name: "USDA Certified Organic Argan Oil Private Label",
-    h1: "USDA & ECOCERT Certified Organic Argan Oil Wholesale",
+    h1: "USDA and ECOCERT Certified Organic Argan Oil Wholesale",
     lede:
       "100% certified organic Moroccan argan oil holding dual USDA NOP and ECOCERT Cosmos Organic credentials. Audited from hand-picked wild argan forest groves through cold-mechanical pressing in Marrakech. Packaged in premium UV-protective violet or amber glass for top-tier retail compliance.",
     metaTitle: "USDA Organic Argan Oil Wholesale | ECOCERT Certified Private Label",
     metaDescription:
-      "USDA Organic & ECOCERT certified pure Moroccan argan oil wholesale. 30ml, 50ml, 100ml violet glass. Full audit traceability. Low MOQ 200 units.",
+      "USDA Organic and ECOCERT certified pure Moroccan argan oil wholesale. 30ml, 50ml, 100ml violet glass. Full audit traceability. Low MOQ 200 units.",
     keywords: [
       "usda organic argan oil wholesale",
       "ecocert argan oil bulk",
@@ -1491,11 +1491,11 @@ export const PRODUCTS: Product[] = [
         body: "Strict cold mechanical processing preserves maximum polyphenol, squalene, and sterol levels.",
       },
       {
-        title: "Authentic Social & Environmental Impact",
+        title: "Authentic Social and Environmental Impact",
         body: "Direct cooperative trade empowers indigenous Berber women collectors and protects UNESCO biosphere lands.",
       },
     ],
-    processTitle: "Organic Chain of Custody & Extraction",
+    processTitle: "Organic Chain of Custody and Extraction",
     processIntro:
       "Strict separation, audited harvesting, and zero-chemical pressing protocol.",
     processImage: "/assets/img/wholesale-argan-oil.jpg",
@@ -1510,7 +1510,7 @@ export const PRODUCTS: Product[] = [
         body: "Pressed in dedicated organic production lines sanitized with food-grade bio-compatible agents.",
       },
       {
-        title: "Purity & Heavy Metal Testing",
+        title: "Purity and Heavy Metal Testing",
         body: "Independent third-party laboratory analysis verifies fatty acid profile, peroxide index (< 10 meq O2/kg), and zero contaminants.",
       },
       {
@@ -1518,10 +1518,10 @@ export const PRODUCTS: Product[] = [
         body: "Filled into biophotonic Miron violet or amber glass that filters damaging light frequencies to protect organic antioxidants.",
       },
     ],
-    specsTitle: "Technical Data & Compliance Profile",
+    specsTitle: "Technical Data and Compliance Profile",
     specs: [
       { label: "Botanical Source", value: "Argania spinosa L. Skeels" },
-      { label: "Organic Credentials", value: "USDA NOP, ECOCERT Organic (EC 834/2007 & Cosmos Standard)" },
+      { label: "Organic Credentials", value: "USDA NOP, ECOCERT Organic (EC 834/2007 and Cosmos Standard)" },
       { label: "Purity", value: "100.0% Single-Ingredient Virgin Organic Argan Oil" },
       { label: "Packaging Formats", value: "30 ml (1 fl oz), 50 ml (1.7 fl oz), 100 ml (3.4 fl oz) Glass" },
       { label: "Bottle Protection", value: "Miron deep violet glass or pharmaceutical-grade amber glass" },
@@ -1532,7 +1532,7 @@ export const PRODUCTS: Product[] = [
     applicationsTitle: "Target Retail Distribution",
     applications: [
       {
-        title: "Clean & Organic Supermarket Chains",
+        title: "Clean and Organic Supermarket Chains",
         body: "Meets strict intake requirements for retailers like Whole Foods Market, Sprouts, and Planet Organic.",
       },
       {
@@ -1540,7 +1540,7 @@ export const PRODUCTS: Product[] = [
         body: "Formulate or bottle under your name with USDA Organic seal authorization on primary and secondary cartons.",
       },
       {
-        title: "Dermatology & Sensitive Skin Clinics",
+        title: "Dermatology and Sensitive Skin Clinics",
         body: "Trusted recommendation for patients recovering from eczema, dermatitis, or sensitive skin reactions.",
       },
     ],

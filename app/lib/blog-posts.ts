@@ -310,7 +310,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
     slug: "souks-and-medina-shops",
     category: "buy",
     tag: "Markets",
-    cardTitle: "Souks & Medina Shops",
+    cardTitle: "Souks and Medina Shops",
     cardSummary:
       "Marrakech and Fes medinas are vibrant but require caution. Ask for certification and avoid heavily perfumed oils.",
     image: "/assets/img/argan-oil-morocco.jpg",
@@ -377,7 +377,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
     slug: "pharmacies-and-beauty-stores",
     category: "buy",
     tag: "Retail",
-    cardTitle: "Pharmacies & Beauty Stores",
+    cardTitle: "Pharmacies and Beauty Stores",
     cardSummary:
       "Casablanca and Rabat pharmacies stock regulated cosmetic oils with clear labeling and hygienic handling.",
     image: "/assets/img/cosmetic-argan-bottles.jpg",
@@ -577,7 +577,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
     slug: "wholesale-and-private-label",
     category: "buy",
     tag: "B2B",
-    cardTitle: "Wholesale & Private Label",
+    cardTitle: "Wholesale and Private Label",
     cardSummary:
       "Launch your brand without visiting Morocco. Custom labeling, drums, IBC containers, and export documentation included.",
     image: "/assets/img/private-label-argan.jpg",
@@ -618,7 +618,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
       { title: "Packs", body: "Droppers, pumps, drums, and IBC totes." },
       { title: "Docs", body: "COA, SDS, and certificates travel with the lot." },
     ],
-    faqTitle: "Wholesale & private label — FAQs",
+    faqTitle: "Wholesale and private label — FAQs",
     faq: [
       {
         question: "Can I start with private label and later buy drums?",
@@ -842,7 +842,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
     slug: "argan-oil-nails-and-cuticles",
     category: "use",
     tag: "Nails",
-    cardTitle: "Nails & Cuticles",
+    cardTitle: "Nails and Cuticles",
     cardSummary:
       "One small drop per nail, massaged into cuticles. Best used at night for softer, cleaner-looking nails.",
     image: "/assets/img/argan-oil-bottles.jpg",

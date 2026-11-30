@@ -3,9 +3,9 @@ import type { Dictionary } from "./en";
 export const fr: Dictionary = {
   meta: {
     // Backward compatibility for HomeClient
-    title: "Huile d'Argan en Gros | Vrac & Marque Blanche | Maroc",
+    title: "Huile d'Argan en Gros | Vrac et Marque Blanche | Maroc",
     description:
-      "Huile d'argan bio marocaine en gros. Fûts en vrac & marque blanche depuis Marrakech. Certifiée ECOCERT & USDA Organic avec COA. Expédition mondiale.",
+      "Huile d'argan bio marocaine en gros. Fûts en vrac et marque blanche depuis Marrakech. Certifiée ECOCERT et USDA Organic avec COA. Expédition mondiale.",
     keywords: [
       "huile d'argan en gros",
       "huile d'argan vrac",
@@ -18,7 +18,7 @@ export const fr: Dictionary = {
       "huile d'argan cosmétique",
       "huile d'argan alimentaire en gros",
     ],
-    ogTitle: "Huile d'Argan en Gros | Vrac & Marque Blanche | Maroc",
+    ogTitle: "Huile d'Argan en Gros | Vrac et Marque Blanche | Maroc",
     ogDescription:
       "Huile d'argan marocaine bio en gros. Pressée à froid, vrac et marque blanche depuis Marrakech. ECOCERT, USDA Organic, COA, expédition mondiale.",
     twitterTitle: "Huile d'Argan en Gros | Vrac et Marque Blanche du Maroc",
@@ -26,9 +26,9 @@ export const fr: Dictionary = {
       "Huile d'argan marocaine 100 % pure, pressée à froid. ECOCERT, USDA Organic, fûts en vrac, marque blanche, départ usine à Marrakech.",
 
     home: {
-      title: "Huile d'Argan en Gros | Vrac & Marque Blanche | Maroc",
+      title: "Huile d'Argan en Gros | Vrac et Marque Blanche | Maroc",
       description:
-        "Huile d'argan bio marocaine en gros. Fûts en vrac & marque blanche depuis Marrakech. Certifiée ECOCERT & USDA Organic avec COA. Expédition mondiale.",
+        "Huile d'argan bio marocaine en gros. Fûts en vrac et marque blanche depuis Marrakech. Certifiée ECOCERT et USDA Organic avec COA. Expédition mondiale.",
       keywords: [
         "huile d'argan en gros",
         "huile d'argan vrac",
@@ -41,7 +41,7 @@ export const fr: Dictionary = {
         "huile d'argan cosmétique",
         "huile d'argan alimentaire en gros",
       ],
-      ogTitle: "Huile d'Argan en Gros | Vrac & Marque Blanche | Maroc",
+      ogTitle: "Huile d'Argan en Gros | Vrac et Marque Blanche | Maroc",
       ogDescription:
         "Huile d'argan marocaine bio en gros. Pressée à froid, vrac et marque blanche depuis Marrakech. ECOCERT, USDA Organic, COA, expédition mondiale.",
       twitterTitle: "Huile d'Argan en Gros | Vrac et Marque Blanche du Maroc",
@@ -51,7 +51,7 @@ export const fr: Dictionary = {
     about: {
       title: "Fournisseur Huile d'Argan Maroc | Coopératives d'Agadir",
       description:
-        "Fournisseur d'huile d'argan marocaine en gros à Marrakech. Huile pure en vrac en direct des coopératives berbères du Souss-Massa, certifiée ECOCERT & USDA Organic.",
+        "Fournisseur d'huile d'argan marocaine en gros à Marrakech. Huile pure en vrac en direct des coopératives berbères du Souss-Massa, certifiée ECOCERT et USDA Organic.",
       keywords: [
         "fournisseur huile d'argan Maroc",
         "huile d'argan wholesale Agadir",
@@ -66,10 +66,10 @@ export const fr: Dictionary = {
         "Export direct d'huile d'argan marocaine depuis les coopératives du Souss-Massa. Vrac cosmétique et alimentaire, marque blanche, ECOCERT, USDA Organic et documents d'export.",
       twitterTitle: "Fournisseur Huile d'Argan Maroc | Coopératives d'Agadir",
       twitterDescription:
-        "Huile d'argan en gros directement des coopératives d'Agadir. Fûts en vrac, marque blanche, certifications ECOCERT & USDA Organic.",
+        "Huile d'argan en gros directement des coopératives d'Agadir. Fûts en vrac, marque blanche, certifications ECOCERT et USDA Organic.",
     },
     products: {
-      title: "Huile d'Argan Vrac & Gros | Cosmétique, Bio & Marque Blanche",
+      title: "Huile d'Argan Vrac et Gros | Cosmétique, Bio et Marque Blanche",
       description:
         "Catalogue d'huile d'argan en gros du Maroc : huile cosmétique pressée à froid, lots bio ECOCERT et USDA Organic, huile alimentaire, fûts et cuves IBC.",
       keywords: [
@@ -81,7 +81,7 @@ export const fr: Dictionary = {
         "huile d'argan alimentaire vrac",
         "façonnage marque blanche argan",
       ],
-      ogTitle: "Huile d'Argan Vrac & Gros | Cosmétique, Bio & Marque Blanche",
+      ogTitle: "Huile d'Argan Vrac et Gros | Cosmétique, Bio et Marque Blanche",
       ogDescription:
         "Pressée à froid, certifiée bio, conditionnée en vrac, documentée et issue des coopératives marocaines pour l'exportation mondiale.",
       twitterTitle: "Catalogue Huile d'Argan en Gros | Exportateur Maroc",
@@ -89,7 +89,7 @@ export const fr: Dictionary = {
         "Catalogue d'huile d'argan marocaine wholesale : cosmétique, alimentaire, bio ECOCERT, fûts, IBC et conditionnement sur-mesure.",
     },
     privateLabel: {
-      title: "Huile d'Argan Marque Blanche | Façonnage & Grossiste Maroc",
+      title: "Huile d'Argan Marque Blanche | Façonnage et Grossiste Maroc",
       description:
         "Lancez votre marque d'huile d'argan au Maroc : flacons personnalisés, compte-gouttes, faible MOQ, certification ECOCERT et USDA, prête à l'exportation.",
       keywords: [
@@ -101,7 +101,7 @@ export const fr: Dictionary = {
         "conditionnement huile d'argan Maroc",
         "huile d'argan private label",
       ],
-      ogTitle: "Huile d'Argan Marque Blanche | Façonnage & Grossiste Maroc",
+      ogTitle: "Huile d'Argan Marque Blanche | Façonnage et Grossiste Maroc",
       ogDescription:
         "Service clé en main de fabrication en marque blanche au Maroc. Flacons en verre de luxe, étiquetage conforme, faible MOQ, départ usine à Marrakech.",
       twitterTitle: "Fabrication d'Huile d'Argan Marque Blanche | Maroc",
@@ -123,14 +123,14 @@ export const fr: Dictionary = {
       ogTitle: "Bienfaits de l'Huile d'Argan | Huile Cosmétique en Gros Maroc",
       ogDescription:
         "Pourquoi les marques de cosmétiques formulent avec l'huile d'argan : réparation de la barrière cutanée, hydratation profonde, éclat capillaire et anti-âge.",
-      twitterTitle: "Bienfaits de l'Huile d'Argan Marocaine pour la Peau & Cheveux",
+      twitterTitle: "Bienfaits de l'Huile d'Argan Marocaine pour la Peau et Cheveux",
       twitterDescription:
         "100 % pure pressée à froid : riche en vitamine E, acides oléique et linoléique. Le profil nutritionnel incontournable des formulateurs.",
     },
     faq: {
-      title: "FAQ Huile d'Argan en Gros | MOQ, Analyses, ECOCERT & Export",
+      title: "FAQ Huile d'Argan en Gros | MOQ, Analyses, ECOCERT et Export",
       description:
-        "Réponses à toutes vos questions B2B : MOQ dès 5 litres, tarifs dégressifs, certifications ECOCERT & USDA Organic, marque blanche, COA, FDS et transport mondial.",
+        "Réponses à toutes vos questions B2B : MOQ dès 5 litres, tarifs dégressifs, certifications ECOCERT et USDA Organic, marque blanche, COA, FDS et transport mondial.",
       keywords: [
         "FAQ huile d'argan gros",
         "MOQ huile d'argan vrac",
@@ -139,12 +139,12 @@ export const fr: Dictionary = {
         "minimum commande marque blanche argan",
         "expédition huile d'argan Maroc",
       ],
-      ogTitle: "FAQ Huile d'Argan en Gros | MOQ, Qualité & Réponses Export",
+      ogTitle: "FAQ Huile d'Argan en Gros | MOQ, Qualité et Réponses Export",
       ogDescription:
         "Toutes les réponses pour les acheteurs B2B : quantités minimales, certificats de laboratoire (COA), Incoterms (FOB, CIF, DDP) et délais marque blanche.",
       twitterTitle: "FAQ B2B Huile d'Argan en Gros | Tout ce qu'il faut savoir",
       twitterDescription:
-        "Réponses complètes aux acheteurs B2B sur les MOQ en vrac, analyses en laboratoire, certifications bio USDA & ECOCERT et logistique.",
+        "Réponses complètes aux acheteurs B2B sur les MOQ en vrac, analyses en laboratoire, certifications bio USDA et ECOCERT et logistique.",
     },
     contact: {
       title: "Acheter Huile d'Argan en Gros | Devis Export Direct Maroc",
@@ -165,7 +165,7 @@ export const fr: Dictionary = {
         "Contactez notre division export commerciale pour vos cotations en vrac et marque blanche. Échantillons rapides et livraison mondiale.",
     },
     blog: {
-      title: "Blog Huile d'Argan en Gros | Guides Achat, Pureté & Utilisation",
+      title: "Blog Huile d'Argan en Gros | Guides Achat, Pureté et Utilisation",
       description:
         "Guides experts sur l'huile d'argan du Maroc : où acheter de l'huile authentique, repérer la pureté, coopératives vs souks, et utilisation visage, cheveux et barbe.",
       keywords: [
@@ -176,7 +176,7 @@ export const fr: Dictionary = {
         "huile argan agadir",
         "guide achat huile argan gros",
       ],
-      ogTitle: "Blog Huile d'Argan en Gros | Guides Achat, Pureté & Utilisation",
+      ogTitle: "Blog Huile d'Argan en Gros | Guides Achat, Pureté et Utilisation",
       ogDescription:
         "Guides pour acheter de l'huile d'argan marocaine authentique en gros, vérifier la pureté, et l'utiliser pour la peau, les cheveux et la barbe.",
       twitterTitle: "Blog Huile d'Argan en Gros | Guides et Conseils Export Maroc",
@@ -231,7 +231,7 @@ export const fr: Dictionary = {
     },
     stats: [
       { strong: "100 %", label: "Huile pure non raffinée" },
-      { strong: "USDA & ECOCERT", label: "Bio certifié" },
+      { strong: "USDA et ECOCERT", label: "Bio certifié" },
       { strong: "Départ usine", label: "Marrakech, Maroc" },
     ],
     benefits: {
@@ -441,7 +441,7 @@ export const fr: Dictionary = {
     },
     facts: [
       { strong: "Pressée à froid", label: "Extraction mécanique sans chaleur" },
-      { strong: "USDA & ECOCERT", label: "Certification biologique disponible" },
+      { strong: "USDA et ECOCERT", label: "Certification biologique disponible" },
       { strong: "Achat direct", label: "Coopératives d'Agadir, Maroc" },
       { strong: "Prêt à l'export", label: "COA, FDS et documents douaniers" },
     ],
@@ -469,10 +469,10 @@ export const fr: Dictionary = {
       h2: "Comment notre huile est produite",
       imageAlt: "Production d'huile d'argan dans une coopérative marocaine",
       steps: [
-        { title: "Récolte & sélection", body: "Les fruits mûrs sont cueillis dans des vergers certifiés de la région d'Agadir et triés à la main." },
-        { title: "Dépulpage & concassage", body: "Les fruits sont séchés, les coques cassées pour isoler les amandons, sans aucune élévation de température." },
+        { title: "Récolte et sélection", body: "Les fruits mûrs sont cueillis dans des vergers certifiés de la région d'Agadir et triés à la main." },
+        { title: "Dépulpage et concassage", body: "Les fruits sont séchés, les coques cassées pour isoler les amandons, sans aucune élévation de température." },
         { title: "Pression à froid", body: "Les amandons sont pressés mécaniquement pour préserver la vitamine E, les antioxydants et la robe dorée naturelle." },
-        { title: "Filtration, tests & expédition", body: "L'huile est décantée, analysée, conditionnée selon votre cahier des charges et expédiée avec les certificats requis." },
+        { title: "Filtration, tests et expédition", body: "L'huile est décantée, analysée, conditionnée selon votre cahier des charges et expédiée avec les certificats requis." },
       ],
     },
     community: {
@@ -554,7 +554,7 @@ export const fr: Dictionary = {
       imageAlt: "Flacon compte-gouttes ambré d'huile d'argan bio prêt pour étiquetage personnalisé",
       steps: [
         {
-          step: "1. Choix du Produit & Formule",
+          step: "1. Choix du Produit et Formule",
           body: "Sélectionnez votre formule : huile d'argan 100 % pure ou synergies précieuses avec pépins de figue de barbarie, jojoba, ricin ou vitamine E.",
         },
         {
@@ -570,7 +570,7 @@ export const fr: Dictionary = {
           body: "Nous fabriquons un prototype physique pour valider texture, arôme, prise en main et rendu visuel avant le lancement en série.",
         },
         {
-          step: "5. Production & Expédition",
+          step: "5. Production et Expédition",
           body: "Après validation, nous lançons le remplissage, le contrôle qualité et l'expédition par coursier express, fret aérien ou maritime avec documents douaniers.",
         },
       ],
@@ -601,7 +601,7 @@ export const fr: Dictionary = {
       },
       {
         tag: "Anti-Âge",
-        title: "Élixir Visage Argan & Figue de Barbarie",
+        title: "Élixir Visage Argan et Figue de Barbarie",
         description: "Synergie d'exception associant l'huile d'argan bio et l'huile rare de pépins de figue de barbarie pour une régénération cellulaire intense.",
         sizes: "30ml, 50ml",
         packaging: "Compte-gouttes noir mat ou doré",
@@ -619,7 +619,7 @@ export const fr: Dictionary = {
       },
       {
         tag: "Soin Corps",
-        title: "Huile Sublime Corps & Massage",
+        title: "Huile Sublime Corps et Massage",
         description: "Huile nourrissante sublimatrice pour sceller l'hydratation après la douche ou offrir une glisse idéale en soin spa.",
         sizes: "100ml, 200ml, 250ml",
         packaging: "Flacon pompe ou aluminium",
@@ -628,7 +628,7 @@ export const fr: Dictionary = {
       },
       {
         tag: "Certifié Bio",
-        title: "Huile d'Argan Bio Certifiée ECOCERT & USDA",
+        title: "Huile d'Argan Bio Certifiée ECOCERT et USDA",
         description: "Lot 100 % certifié avec traçabilité complète de récolte en coopérative. Répond aux labels clean beauty les plus stricts.",
         sizes: "30ml, 50ml, 100ml",
         packaging: "Verre violet Miron ou ambré",
@@ -712,7 +712,7 @@ export const fr: Dictionary = {
     },
     hydration: {
       eyebrow: "Hydratation Thérapeutique",
-      h2: "Hydratation & Nutrition Intense",
+      h2: "Hydratation et Nutrition Intense",
       p1: "L'huile d'argan est mondialement reconnue pour son pouvoir hydratant. Sa texture fine, non grasse et hautement biomimétique pénètre rapidement pour laisser une peau souple et satinée.",
       items: [
         "Nourrit intensément les peaux sèches et sensibles",
@@ -725,7 +725,7 @@ export const fr: Dictionary = {
     },
     antiAging: {
       eyebrow: "Régénération",
-      h2: "Propriétés Anti-Âge & Antioxydantes",
+      h2: "Propriétés Anti-Âge et Antioxydantes",
       p1: "Grâce à sa concentration remarquable en vitamine E (tocophérols) et en polyphénols, l'huile d'argan constitue un puissant bouclier contre le vieillissement cellulaire prématuré.",
       items: [
         "Estompe l'apparence des ridules et ridules d'expression",
@@ -737,8 +737,8 @@ export const fr: Dictionary = {
       imageAlt: "Sérum d'huile d'argan appliqué sur le visage pour action anti-rides",
     },
     hairHealth: {
-      eyebrow: "Bouclier & Vitalité Capillaire",
-      h2: "Protection Antioxydante & Santé des Cheveux",
+      eyebrow: "Bouclier et Vitalité Capillaire",
+      h2: "Protection Antioxydante et Santé des Cheveux",
       p1: "Les polyphénols, caroténoïdes et acides gras de l'argan créent un film protecteur autour de la tige capillaire contre la chaleur, les rayons UV et les agressions extérieures.",
       subhead: "Pour les Cheveux et le Cuir Chevelu :",
       items: [
@@ -751,7 +751,7 @@ export const fr: Dictionary = {
       imageAlt: "Chevelure saine et brillante traitée à l'huile d'argan marocaine",
     },
     nails: {
-      eyebrow: "Soin Ongles & Cuticules",
+      eyebrow: "Soin Ongles et Cuticules",
       h2: "Renforcement des Ongles et Cuticules",
       p1: "L'huile d'argan fortifie les ongles mous, cassants ou dédoublés et assouplit durablement les cuticules lors des rituels de manucure en institut.",
       p2: "Cette polyvalence permet aux marques de la décliner en huiles polyvalentes mains-ongles ou en formats roll-on de voyage.",
@@ -759,7 +759,7 @@ export const fr: Dictionary = {
     },
     b2bValue: {
       eyebrow: "Valeur Ajoutée B2B",
-      h2: "Atouts pour les Marques Wholesale & Marque Blanche",
+      h2: "Atouts pour les Marques Wholesale et Marque Blanche",
       lede: "Pour les formulateurs et marques privées, l'huile d'argan marocaine combine un attrait marketing unique et d'excellentes marges commerciales.",
       cards: [
         {
@@ -790,9 +790,9 @@ export const fr: Dictionary = {
     },
     categories: {
       all: "Toutes les Questions",
-      quality: "Qualité & Bio",
+      quality: "Qualité et Bio",
       private: "Marque Blanche",
-      shipping: "Vrac & Logistique",
+      shipping: "Vrac et Logistique",
     },
     items: [
       {
@@ -881,7 +881,7 @@ export const fr: Dictionary = {
   },
 
   blog: {
-    heroTitle: "Guides Huile d'Argan en Gros pour Acheteurs & Marques",
+    heroTitle: "Guides Huile d'Argan en Gros pour Acheteurs et Marques",
     heroLede:
       "Comment acheter de l'huile d'argan marocaine authentique en gros, comment l'utiliser pour le visage, les cheveux et la barbe, et comment vérifier pureté, COA et fiches techniques.",
     intro:
@@ -895,7 +895,7 @@ export const fr: Dictionary = {
       title: "Comment Reconnaître la Vraie Huile d'Argan",
       items: [
         { strong: "Ingrédients :", text: "Uniquement Argania Spinosa Kernel Oil — aucun additif ni conservateur." },
-        { strong: "Odeur & texture :", text: "Légère note de noisette, soyeuse et pénétration rapide. Évitez les huiles parfumées ou rances." },
+        { strong: "Odeur et texture :", text: "Légère note de noisette, soyeuse et pénétration rapide. Évitez les huiles parfumées ou rances." },
         { strong: "Emballage :", text: "Verre teinté ambré ou cobalt. Le plastique transparent est à proscrire." },
         { strong: "Prix :", text: "Production artisanale exigeante — un prix anormalement bas cache souvent une huile diluée." },
       ],
